@@ -1,7 +1,8 @@
 {
- "generatedAt": "2026-10-16T20:22:01Z",
+ "generatedAt": "2026-10-16T21:04:05Z",
  "families": [
   "ae-studio",
+  "aeg",
   "career",
   "chibotle",
   "crunchbutton",
@@ -22,6 +23,113 @@
   "tracknfield"
  ],
  "projects": [
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "aeg-elvis",
+   "title": "Elvis",
+   "family": "aeg",
+   "kind": "tool",
+   "status": "active",
+   "description": "The internal marketing and finance tool AEG Presents uses to plan its festivals, tours and events. I started on it when I joined AEG in November 2023.",
+   "url": null,
+   "repos": [],
+   "privateRepos": 0,
+   "start": "2023-11-01",
+   "end": null,
+   "lastActivity": "2026-10-16",
+   "attachTo": null,
+   "tags": [
+    "aeg",
+    "marketing",
+    "finance",
+    "live-events",
+    "internal"
+   ],
+   "commits": 0,
+   "source": "manual"
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "aeg-reggie",
+   "title": "Reggie",
+   "family": "aeg",
+   "kind": "app",
+   "status": "active",
+   "description": "A scalable, embeddable ticket presale and reporting platform I built for AEG Presents, about a year after I joined.",
+   "url": null,
+   "repos": [],
+   "privateRepos": 0,
+   "start": "2024-11-01",
+   "end": null,
+   "lastActivity": "2026-10-16",
+   "attachTo": null,
+   "tags": [
+    "aeg",
+    "ticketing",
+    "presale",
+    "reporting",
+    "embeddable",
+    "live-events"
+   ],
+   "commits": 0,
+   "source": "manual"
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "aeg-strata",
+   "title": "Strata",
+   "family": "aeg",
+   "kind": "app",
+   "status": "active",
+   "description": "A festival and event back-office platform I built for AEG Presents that manages credentials for on-site staff and guests. I started it about three months after joining.",
+   "url": null,
+   "repos": [],
+   "privateRepos": 0,
+   "start": "2024-02-01",
+   "end": null,
+   "lastActivity": "2026-10-16",
+   "attachTo": null,
+   "tags": [
+    "aeg",
+    "festivals",
+    "events",
+    "back-office",
+    "credentials",
+    "live-events"
+   ],
+   "commits": 0,
+   "source": "manual"
+  },
   {
    "packages": {
     "npm": [],
@@ -4722,43 +4830,6 @@
    "descriptionConfidence": 0.75,
    "commits": 0,
    "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "TypeScript"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "strata-turbo",
-   "title": "strata-turbo",
-   "family": "personal",
-   "kind": "experiment",
-   "status": "archived",
-   "description": "A Turborepo monorepo started from the official starter (two Next.js apps and a shared UI package), with its docs app deployed to Vercel. May 2024.",
-   "url": "https://strata-turbo-docs.vercel.app",
-   "repos": [
-    "spacedevin/strata-turbo"
-   ],
-   "privateRepos": 1,
-   "start": "2024-05-28",
-   "end": "2024-05-28",
-   "lastActivity": "2024-05-28",
-   "attachTo": null,
-   "tags": [
-    "turborepo",
-    "nextjs"
-   ],
-   "descriptionConfidence": 0.3,
-   "commits": 1,
-   "source": "github"
   },
   {
    "packages": {
@@ -38792,6 +38863,19 @@
    "url": null
   },
   {
+   "projectId": "aeg-elvis",
+   "repo": null,
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2023-11-01",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "Elvis: started with my hire at AEG Presents",
+   "url": null
+  },
+  {
    "projectId": "work-aeg-presents",
    "repo": null,
    "type": "work",
@@ -39104,6 +39188,19 @@
    "url": null
   },
   {
+   "projectId": "aeg-strata",
+   "repo": null,
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2024-02-01",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "Strata: started the festival back-office and credentialing platform at AEG Presents",
+   "url": null
+  },
+  {
    "projectId": "hypery",
    "repo": null,
    "type": "created",
@@ -39115,19 +39212,6 @@
    "count": 1,
    "summary": "hypery.ai first captured by the Wayback Machine",
    "url": "https://web.archive.org/web/20240403/http://hypery.ai/"
-  },
-  {
-   "projectId": "strata-turbo",
-   "repo": "spacedevin/strata-turbo",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2024-05-28",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "strata-turbo started (1 commits)",
-   "url": null
   },
   {
    "projectId": "drive-web-devin-smith",
@@ -39180,6 +39264,19 @@
    "count": 1,
    "summary": "nanana.ai first captured by the Wayback Machine as \"Nanana - AI Personalized Recipes\"",
    "url": "https://web.archive.org/web/20240904/http://nanana.ai/"
+  },
+  {
+   "projectId": "aeg-reggie",
+   "repo": null,
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2024-11-01",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "Reggie: started the ticket presale and reporting platform at AEG Presents",
+   "url": null
   },
   {
    "projectId": "cana",
