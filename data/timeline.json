@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-16T21:04:05Z",
+ "generatedAt": "2026-10-17T01:12:27Z",
  "families": [
   "ae-studio",
   "aeg",
@@ -23,6 +23,72 @@
   "tracknfield"
  ],
  "projects": [
+  {
+   "id": "work-aeg-presents",
+   "title": "AEG Presents",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Principal Software Architect",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2023-11-01",
+   "end": null,
+   "lastActivity": "2026-10-17",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": [],
+   "lines": {
+    "added": 0,
+    "deleted": 0,
+    "commits": 0,
+    "estimated": 6731484
+   }
+  },
+  {
+   "id": "work-agency-enterprise-aka-ae-studio",
+   "title": "Agency Enterprise aka ae.studio",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & CTO, Lead Architect, Director of Technology Innovation, Chief Swag Officer",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2014-01-01",
+   "end": null,
+   "lastActivity": "2026-10-17",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-my-house",
+   "title": "My House",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Freelance Super Hero",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "1999-12-31",
+   "end": null,
+   "lastActivity": "2026-10-17",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
   {
    "packages": {
     "npm": [],
@@ -168,7 +234,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 50,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 47989,
+    "deleted": 5310,
+    "commits": 58
+   }
   },
   {
    "id": "deckard",
@@ -197,7 +268,12 @@
    ],
    "releases": 0,
    "majors": 0,
-   "latestRelease": null
+   "latestRelease": null,
+   "lines": {
+    "added": 96212,
+    "deleted": 35811,
+    "commits": 194
+   }
   },
   {
    "packages": {
@@ -240,7 +316,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 180,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 184344,
+    "deleted": 55657,
+    "commits": 245
+   }
   },
   {
    "packages": {
@@ -298,7 +379,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 2365,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 671080,
+    "deleted": 117964,
+    "commits": 1578
+   }
   },
   {
    "packages": {
@@ -348,67 +434,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 91,
-   "source": "github"
-  },
-  {
-   "id": "work-aeg-presents",
-   "title": "AEG Presents",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Principal Software Architect",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2023-11-01",
-   "end": null,
-   "lastActivity": "2026-10-16",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-agency-enterprise-aka-ae-studio",
-   "title": "Agency Enterprise aka ae.studio",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Founder & CTO, Lead Architect, Director of Technology Innovation, Chief Swag Officer",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2014-01-01",
-   "end": null,
-   "lastActivity": "2026-10-16",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-my-house",
-   "title": "My House",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Freelance Super Hero",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "1999-12-31",
-   "end": null,
-   "lastActivity": "2026-10-16",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
+   "source": "github",
+   "lines": {
+    "added": 24511,
+    "deleted": 5030,
+    "commits": 104
+   }
   },
   {
    "id": "tish",
@@ -430,6 +461,8 @@
     "tishlang/tish-tailwind",
     "tishlang/tish-vscode",
     "tishlang/tish-docs",
+    "tishlang/tish-pg",
+    "tishlang/.github",
     "tishlang/orbit",
     "tishlang/tish-ms",
     "tishlang/tish-syntax-highlight",
@@ -563,6 +596,11 @@
     "tag": "v4.2.5",
     "date": "2026-10-14",
     "repo": "tishlang/tish"
+   },
+   "lines": {
+    "added": 289358,
+    "deleted": 54721,
+    "commits": 969
    }
   },
   {
@@ -602,6 +640,11 @@
     "tag": "v2.1.0",
     "date": "2026-10-14",
     "repo": "hyperyai/hypery-sdk"
+   },
+   "lines": {
+    "added": 363811,
+    "deleted": 97193,
+    "commits": 669
    }
   },
   {
@@ -654,7 +697,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 128,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 87997,
+    "deleted": 37883,
+    "commits": 124
+   }
   },
   {
    "packages": {
@@ -695,7 +743,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 6639,
+    "deleted": 665,
+    "commits": 19
+   }
   },
   {
    "id": "tishdoc",
@@ -771,6 +824,11 @@
     "tag": "v5.0.0",
     "date": "2026-10-07",
     "repo": "tishlang/lattish"
+   },
+   "lines": {
+    "added": 7497,
+    "deleted": 1546,
+    "commits": 48
    }
   },
   {
@@ -806,6 +864,11 @@
     "tag": "v1.3.3",
     "date": "2026-08-10",
     "repo": "tishlang/sem"
+   },
+   "lines": {
+    "added": 6629,
+    "deleted": 1193,
+    "commits": 21
    }
   },
   {
@@ -850,7 +913,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 53,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 16081,
+    "deleted": 2739,
+    "commits": 95
+   }
   },
   {
    "packages": {
@@ -888,7 +956,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 11,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 8264,
+    "deleted": 354,
+    "commits": 11
+   }
   },
   {
    "id": "chuggie",
@@ -929,6 +1002,11 @@
     "tag": "v0.3.4",
     "date": "2026-08-29",
     "repo": "schlopai/chuggie"
+   },
+   "lines": {
+    "added": 454945,
+    "deleted": 143330,
+    "commits": 584
    }
   },
   {
@@ -967,7 +1045,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -1004,7 +1087,12 @@
    ],
    "descriptionConfidence": 0.3,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3000,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -1044,7 +1132,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 64,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 40241,
+    "deleted": 5911,
+    "commits": 64
+   }
   },
   {
    "id": "dune",
@@ -1061,6 +1154,7 @@
     "duneyou/dune-ide",
     "duneyou/dune-ide-old",
     "duneyou/dune-web",
+    "duneyou/dune-assets",
     "duneyou/dune-fastlane",
     "duneyou/desert-vscode-theme"
    ],
@@ -1086,6 +1180,11 @@
     "tag": "v1.10.0",
     "date": "2026-09-13",
     "repo": "duneyou/dune"
+   },
+   "lines": {
+    "added": 371796,
+    "deleted": 147998,
+    "commits": 952
    }
   },
   {
@@ -1164,6 +1263,11 @@
     "tag": "v1.10.0",
     "date": "2026-09-02",
     "repo": "spacedevin/deck"
+   },
+   "lines": {
+    "added": 19257,
+    "deleted": 4896,
+    "commits": 32
    }
   },
   {
@@ -1204,7 +1308,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 7,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 719,
+    "deleted": 3079,
+    "commits": 6
+   }
   },
   {
    "packages": {
@@ -1244,7 +1353,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 128,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 60220,
+    "deleted": 12636,
+    "commits": 134
+   }
   },
   {
    "id": "chuggie-ci",
@@ -1273,7 +1387,12 @@
    ],
    "releases": 0,
    "majors": 0,
-   "latestRelease": null
+   "latestRelease": null,
+   "lines": {
+    "added": 254,
+    "deleted": 82,
+    "commits": 10
+   }
   },
   {
    "packages": {
@@ -1312,7 +1431,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 14,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 39669,
+    "deleted": 25637,
+    "commits": 37
+   }
   },
   {
    "packages": {
@@ -1352,7 +1476,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 13,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 10513,
+    "deleted": 3565,
+    "commits": 13
+   }
   },
   {
    "packages": {
@@ -1398,7 +1527,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 85,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 7291,
+    "deleted": 1651,
+    "commits": 82
+   }
   },
   {
    "packages": {
@@ -1438,7 +1572,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 7,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 13938,
+    "deleted": 1762,
+    "commits": 7
+   }
   },
   {
    "packages": {
@@ -1483,7 +1622,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 33,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 209,
+    "deleted": 58,
+    "commits": 33
+   }
   },
   {
    "packages": {
@@ -1524,7 +1668,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 73,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 9713,
+    "deleted": 1467,
+    "commits": 73
+   }
   },
   {
    "packages": {
@@ -1564,7 +1713,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 31,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2076,
+    "deleted": 497,
+    "commits": 31
+   }
   },
   {
    "packages": {
@@ -1608,7 +1762,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 45,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1948,
+    "deleted": 264,
+    "commits": 45
+   }
   },
   {
    "packages": {
@@ -1647,7 +1806,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 6,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 685,
+    "deleted": 38,
+    "commits": 6
+   }
   },
   {
    "id": "tipsy",
@@ -1691,6 +1855,11 @@
     "tag": "v2.0.0",
     "date": "2026-08-07",
     "repo": "tipsyphp/tipsy"
+   },
+   "lines": {
+    "added": 30198,
+    "deleted": 12710,
+    "commits": 1107
    }
   },
   {
@@ -1718,7 +1887,12 @@
    "languages": [],
    "releases": 0,
    "majors": 0,
-   "latestRelease": null
+   "latestRelease": null,
+   "lines": {
+    "added": 13063,
+    "deleted": 4805,
+    "commits": 25
+   }
   },
   {
    "id": "juke",
@@ -1747,7 +1921,12 @@
    ],
    "releases": 0,
    "majors": 0,
-   "latestRelease": null
+   "latestRelease": null,
+   "lines": {
+    "added": 10250,
+    "deleted": 3940,
+    "commits": 44
+   }
   },
   {
    "packages": {
@@ -1787,7 +1966,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 188,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 158216,
+    "deleted": 59346,
+    "commits": 185
+   }
   },
   {
    "packages": {
@@ -1827,7 +2011,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 88,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 648143,
+    "deleted": 117213,
+    "commits": 1524
+   }
   },
   {
    "id": "tish-audio",
@@ -1856,7 +2045,12 @@
    ],
    "releases": 0,
    "majors": 0,
-   "latestRelease": null
+   "latestRelease": null,
+   "lines": {
+    "added": 41752,
+    "deleted": 13162,
+    "commits": 52
+   }
   },
   {
    "packages": {
@@ -1893,7 +2087,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 63,
+    "deleted": 1,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -1903,7 +2102,8 @@
    },
    "stars": 0,
    "languages": [
-    "Rust"
+    "Rust",
+    "TypeScript"
    ],
    "items": [],
    "releases": 0,
@@ -1917,9 +2117,10 @@
    "description": "A JavaScript-to-Rust transpiler in Rust organised as a cargo workspace (core, runtime, CLI, examples, test262 integration) that aimed to compile ECMAScript-compliant JS to native code; over 1,100 commits from May 2025 before it was abandoned in favour of Tish because of JavaScript scoping complexity. tumeric-web was a Builder.io-generated Vite/Express marketing site for it.",
    "url": "https://tishlang.com",
    "repos": [
-    "spacedevin/tumeric"
+    "spacedevin/tumeric",
+    "spacedevin/tumeric-web"
    ],
-   "privateRepos": 0,
+   "privateRepos": 1,
    "start": "2025-05-24",
    "end": null,
    "lastActivity": "2026-06-05",
@@ -1932,8 +2133,13 @@
     "test262"
    ],
    "descriptionConfidence": 0.9,
-   "commits": 1136,
-   "source": "github"
+   "commits": 1184,
+   "source": "github",
+   "lines": {
+    "added": 681719,
+    "deleted": 105352,
+    "commits": 1181
+   }
   },
   {
    "id": "schlop",
@@ -1963,7 +2169,12 @@
    ],
    "releases": 0,
    "majors": 0,
-   "latestRelease": null
+   "latestRelease": null,
+   "lines": {
+    "added": 4653,
+    "deleted": 794,
+    "commits": 15
+   }
   },
   {
    "packages": {
@@ -2003,7 +2214,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 28,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 27278,
+    "deleted": 7309,
+    "commits": 28
+   }
   },
   {
    "packages": {
@@ -2043,7 +2259,12 @@
    ],
    "descriptionConfidence": 0.55,
    "commits": 100,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 75236,
+    "deleted": 19527,
+    "commits": 99
+   }
   },
   {
    "packages": {
@@ -2083,7 +2304,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 63,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 170644,
+    "deleted": 160833,
+    "commits": 63
+   }
   },
   {
    "packages": {
@@ -2107,10 +2333,11 @@
    "description": "The Schlop monorepo and website: schlop-web renders a hidden HTML micro-DOM onto a 2D canvas with a WebGL CRT pass, alongside schlop-ui (canvas/WebGL engine), schlop-mini (microgames, libraries, archetypes) and schlop-mcp (AI MCP tools), all compiled with Tish. 48 commits, April-May 2026.",
    "url": "https://schlop-ai.vercel.app",
    "repos": [
-    "schlopai/schlop.ai"
+    "schlopai/schlop.ai",
+    "knoeone/schlop.ai-v0"
    ],
    "privateRepos": 1,
-   "start": "2026-04-15",
+   "start": "2026-01-26",
    "end": null,
    "lastActivity": "2026-05-06",
    "attachTo": null,
@@ -2124,7 +2351,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 48,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 17850,
+    "deleted": 5630,
+    "commits": 48
+   }
   },
   {
    "id": "tish-dark-matter",
@@ -2159,6 +2391,11 @@
     "tag": "v1.0.1",
     "date": "2026-05-06",
     "repo": "schlopai/tish-dark-matter"
+   },
+   "lines": {
+    "added": 1310,
+    "deleted": 62,
+    "commits": 9
    }
   },
   {
@@ -2238,7 +2475,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 24,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 11810,
+    "deleted": 2369,
+    "commits": 24
+   }
   },
   {
    "packages": {
@@ -2278,7 +2520,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 742,
+    "deleted": 27,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -2318,7 +2565,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 5555,
+    "deleted": 320,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -2358,7 +2610,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 13,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 6259,
+    "deleted": 231,
+    "commits": 13
+   }
   },
   {
    "packages": {
@@ -2401,7 +2658,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 76,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 71548,
+    "deleted": 11556,
+    "commits": 152
+   }
   },
   {
    "packages": {
@@ -2441,7 +2703,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 521,
+    "deleted": 8,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -2480,7 +2747,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 12,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 14031,
+    "deleted": 2825,
+    "commits": 16
+   }
   },
   {
    "id": "tish-polars",
@@ -2509,7 +2781,12 @@
    ],
    "releases": 0,
    "majors": 0,
-   "latestRelease": null
+   "latestRelease": null,
+   "lines": {
+    "added": 1321,
+    "deleted": 5,
+    "commits": 5
+   }
   },
   {
    "packages": {
@@ -2549,7 +2826,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 12,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2366,
+    "deleted": 1635,
+    "commits": 13
+   }
   },
   {
    "packages": {
@@ -2589,7 +2871,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 7,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3608,
+    "deleted": 1124,
+    "commits": 7
+   }
   },
   {
    "packages": {
@@ -2630,7 +2917,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 4422,
+    "deleted": 146,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -2669,7 +2961,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 17,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 10772,
+    "deleted": 759,
+    "commits": 17
+   }
   },
   {
    "packages": {
@@ -2709,7 +3006,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 57,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 39749,
+    "deleted": 5813,
+    "commits": 57
+   }
   },
   {
    "id": "react-mui-multi-range-picker",
@@ -2744,6 +3046,11 @@
     "tag": "v0.11.6",
     "date": "2025-11-07",
     "repo": "spacedevin/react-mui-multi-range-picker"
+   },
+   "lines": {
+    "added": 15738,
+    "deleted": 10055,
+    "commits": 64
    }
   },
   {
@@ -2785,7 +3092,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1380,
+    "deleted": 54,
+    "commits": 3
+   }
   },
   {
    "id": "osfilemanager",
@@ -2819,6 +3131,11 @@
     "tag": "v1.1.0",
     "date": "2016-05-17",
     "repo": "spacedevin/osFileManager"
+   },
+   "lines": {
+    "added": 2309,
+    "deleted": 27,
+    "commits": 4
    }
   },
   {
@@ -2898,7 +3215,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 491,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -2938,7 +3260,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3000,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -2978,7 +3305,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 92,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 64228,
+    "deleted": 15013,
+    "commits": 92
+   }
   },
   {
    "packages": {
@@ -3018,7 +3350,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 7,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 9119,
+    "deleted": 732,
+    "commits": 7
+   }
   },
   {
    "packages": {
@@ -3059,7 +3396,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 6416,
+    "deleted": 3134,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -3099,7 +3441,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1469,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -3140,7 +3487,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 6000,
+    "deleted": 3,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -3181,7 +3533,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 31,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 20301,
+    "deleted": 5364,
+    "commits": 31
+   }
   },
   {
    "packages": {
@@ -3220,7 +3577,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 491,
+    "deleted": 0,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -3260,7 +3622,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 25,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 32416,
+    "deleted": 11015,
+    "commits": 25
+   }
   },
   {
    "packages": {
@@ -3338,7 +3705,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 5753,
+    "deleted": 0,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -3378,7 +3750,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 15,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 22937,
+    "deleted": 4525,
+    "commits": 15
+   }
   },
   {
    "packages": {
@@ -3418,7 +3795,12 @@
    ],
    "descriptionConfidence": 0.65,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 6000,
+    "deleted": 0,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -3458,7 +3840,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 9094,
+    "deleted": 55,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -3498,7 +3885,12 @@
    ],
    "descriptionConfidence": 0.45,
    "commits": 8,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 17932,
+    "deleted": 8006,
+    "commits": 274
+   }
   },
   {
    "packages": {
@@ -3578,7 +3970,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 9543,
+    "deleted": 1618,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -3618,7 +4015,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 7,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 8262,
+    "deleted": 4522,
+    "commits": 12
+   }
   },
   {
    "packages": {
@@ -3658,7 +4060,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 6000,
+    "deleted": 1,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -3698,7 +4105,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 15,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 16375,
+    "deleted": 4422,
+    "commits": 15
+   }
   },
   {
    "packages": {
@@ -3738,7 +4150,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3035,
+    "deleted": 29,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -3778,7 +4195,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 118,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 39951,
+    "deleted": 14554,
+    "commits": 118
+   }
   },
   {
    "packages": {
@@ -3818,7 +4240,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 6,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 5496,
+    "deleted": 188,
+    "commits": 6
+   }
   },
   {
    "packages": {
@@ -3858,7 +4285,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 7,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2695,
+    "deleted": 99,
+    "commits": 7
+   }
   },
   {
    "packages": {
@@ -3899,7 +4331,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3172,
+    "deleted": 10,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -3938,7 +4375,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 9,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 5103,
+    "deleted": 504,
+    "commits": 9
+   }
   },
   {
    "packages": {
@@ -3978,7 +4420,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2038,
+    "deleted": 9,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -4017,7 +4464,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2694,
+    "deleted": 117,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -4057,7 +4509,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 7,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 4713,
+    "deleted": 295,
+    "commits": 7
+   }
   },
   {
    "packages": {
@@ -4097,7 +4554,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1219,
+    "deleted": 3,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -4138,7 +4600,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3016,
+    "deleted": 29,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -4178,7 +4645,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 33,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 8900,
+    "deleted": 4697,
+    "commits": 33
+   }
   },
   {
    "packages": {
@@ -4265,7 +4737,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 41,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 7118,
+    "deleted": 1119,
+    "commits": 39
+   }
   },
   {
    "packages": {
@@ -4308,7 +4785,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 80,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 5727,
+    "deleted": 1581,
+    "commits": 78
+   }
   },
   {
    "packages": {
@@ -4389,7 +4871,12 @@
    ],
    "descriptionConfidence": 0.45,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 3001,
+    "deleted": 0,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -4428,7 +4915,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 452,
+    "deleted": 0,
+    "commits": 9
+   }
   },
   {
    "packages": {
@@ -4503,7 +4995,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3079,
+    "deleted": 49,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -4555,7 +5052,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 77,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 27841,
+    "deleted": 7176,
+    "commits": 134
+   }
   },
   {
    "packages": {
@@ -4593,7 +5095,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2096,
+    "deleted": 94,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -4669,7 +5176,12 @@
    "start": "2016-10-28",
    "end": "2024-09-19",
    "lastActivity": "2024-09-19",
-   "commits": 120
+   "commits": 120,
+   "lines": {
+    "added": 3858,
+    "deleted": 1932,
+    "commits": 35
+   }
   },
   {
    "packages": {
@@ -4712,7 +5224,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 489,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 53726,
+    "deleted": 30957,
+    "commits": 487
+   }
   },
   {
    "packages": {
@@ -4750,7 +5267,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 95,
+    "deleted": 75,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -4830,6 +5352,49 @@
    "descriptionConfidence": 0.75,
    "commits": 0,
    "source": "drive"
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [
+    "Rust"
+   ],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "fullstack-rust-vercel",
+   "title": "fullstack-rust-vercel",
+   "family": "personal",
+   "kind": "experiment",
+   "status": "archived",
+   "description": "An April 2024 experiment running Rust serverless functions on Vercel with the vercel_runtime crate: catch-all and dynamic-path API routes bundled into one function, sharing a small Rust library.",
+   "url": null,
+   "repos": [
+    "spacedevin/fullstack-rust-vercel"
+   ],
+   "privateRepos": 1,
+   "start": "2024-04-13",
+   "end": "2024-04-13",
+   "lastActivity": "2024-04-13",
+   "attachTo": null,
+   "tags": [
+    "rust",
+    "vercel",
+    "serverless"
+   ],
+   "descriptionConfidence": 0.8,
+   "commits": 2,
+   "source": "github",
+   "lines": {
+    "added": 281,
+    "deleted": 114,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -4949,7 +5514,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 1075,
+    "deleted": 334,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -4996,7 +5566,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 77,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 10445,
+    "deleted": 3111,
+    "commits": 99
+   }
   },
   {
    "packages": {
@@ -5035,7 +5610,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 17,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3679,
+    "deleted": 3815,
+    "commits": 16
+   }
   },
   {
    "packages": {
@@ -5075,7 +5655,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3442,
+    "deleted": 1,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -5115,7 +5700,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 137,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1337,
+    "deleted": 513,
+    "commits": 109
+   }
   },
   {
    "packages": {
@@ -5198,7 +5788,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 21,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 4406,
+    "deleted": 1345,
+    "commits": 26
+   }
   },
   {
    "packages": {
@@ -5238,7 +5833,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 20,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 16693,
+    "deleted": 9374,
+    "commits": 22
+   }
   },
   {
    "packages": {
@@ -5319,7 +5919,12 @@
    ],
    "descriptionConfidence": 0.55,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3542,
+    "deleted": 0,
+    "commits": 5
+   }
   },
   {
    "packages": {
@@ -5359,7 +5964,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 589,
+    "deleted": 4,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -5399,7 +6009,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 531,
+    "deleted": 120,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -5439,7 +6054,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 1,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 2234,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -5566,7 +6186,12 @@
    ],
    "descriptionConfidence": 0.65,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 801,
+    "deleted": 146,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -5607,7 +6232,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 801,
+    "deleted": 146,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -5841,7 +6471,12 @@
    "start": "2020-12-23",
    "end": "2021-10-07",
    "lastActivity": "2023-03-24",
-   "commits": 885
+   "commits": 885,
+   "lines": {
+    "added": 405,
+    "deleted": 35,
+    "commits": 2
+   }
   },
   {
    "id": "work-friendbot",
@@ -5901,7 +6536,12 @@
    ],
    "descriptionConfidence": 0.55,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1498,
+    "deleted": 28,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -6048,7 +6688,12 @@
    "start": "2016-01-07",
    "end": "2022-10-19",
    "lastActivity": "2022-10-19",
-   "commits": 251
+   "commits": 251,
+   "lines": {
+    "added": 1289,
+    "deleted": 575,
+    "commits": 28
+   }
   },
   {
    "packages": {
@@ -6099,7 +6744,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 179,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 31358,
+    "deleted": 10170,
+    "commits": 185
+   }
   },
   {
    "packages": {
@@ -6138,7 +6788,12 @@
    ],
    "descriptionConfidence": 0.45,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 88,
+    "deleted": 2,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -6180,7 +6835,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 8,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 23922,
+    "deleted": 0,
+    "commits": 50
+   }
   },
   {
    "packages": {
@@ -6259,7 +6919,12 @@
    ],
    "descriptionConfidence": 0.45,
    "commits": 4,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 202,
+    "deleted": 5,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -6299,7 +6964,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 5,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 658,
+    "deleted": 9,
+    "commits": 5
+   }
   },
   {
    "packages": {
@@ -6472,7 +7142,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 177,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 15675,
+    "deleted": 3898,
+    "commits": 199
+   }
   },
   {
    "packages": {
@@ -6512,7 +7187,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 12,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 893,
+    "deleted": 456,
+    "commits": 12
+   }
   },
   {
    "packages": {
@@ -6723,7 +7403,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 184,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 88,
+    "deleted": 13,
+    "commits": 6
+   }
   },
   {
    "packages": {
@@ -6874,8 +7559,13 @@
     "startup"
    ],
    "descriptionConfidence": 0.95,
-   "commits": 5149,
-   "source": "github"
+   "commits": 5150,
+   "source": "github",
+   "lines": {
+    "added": 453027,
+    "deleted": 260621,
+    "commits": 4896
+   }
   },
   {
    "packages": {
@@ -6988,7 +7678,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 9,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 174,
+    "deleted": 29,
+    "commits": 9
+   }
   },
   {
    "packages": {
@@ -7071,7 +7766,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 66,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 11749,
+    "deleted": 8504,
+    "commits": 70
+   }
   },
   {
    "packages": {
@@ -7116,7 +7816,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 122,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 5863,
+    "deleted": 4035,
+    "commits": 118
+   }
   },
   {
    "packages": {
@@ -7194,7 +7899,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 333,
+    "deleted": 209,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -7317,7 +8027,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 8,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1332,
+    "deleted": 569,
+    "commits": 8
+   }
   },
   {
    "id": "legacy-portfolio",
@@ -7376,7 +8091,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 5,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 21,
+    "deleted": 3,
+    "commits": 5
+   }
   },
   {
    "packages": {
@@ -7448,7 +8168,12 @@
    ],
    "descriptionConfidence": 0.65,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3000,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -7489,7 +8214,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 94,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 5425,
+    "deleted": 2489,
+    "commits": 94
+   }
   },
   {
    "packages": {
@@ -7569,7 +8299,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 115,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -7653,7 +8388,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 93,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 22526,
+    "deleted": 8472,
+    "commits": 97
+   }
   },
   {
    "packages": {
@@ -7720,7 +8460,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 5,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3456,
+    "deleted": 73,
+    "commits": 5
+   }
   },
   {
    "packages": {
@@ -7801,7 +8546,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 37,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 12953,
+    "deleted": 4640,
+    "commits": 37
+   }
   },
   {
    "packages": {
@@ -7843,7 +8593,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 479,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 53527,
+    "deleted": 27266,
+    "commits": 479
+   }
   },
   {
    "packages": {
@@ -7960,7 +8715,12 @@
    "start": "2017-11-01",
    "end": "2019-12-19",
    "lastActivity": "2019-12-19",
-   "commits": 87
+   "commits": 87,
+   "lines": {
+    "added": 4251,
+    "deleted": 156,
+    "commits": 29
+   }
   },
   {
    "packages": {
@@ -8045,7 +8805,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 379,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 438315,
+    "deleted": 206815,
+    "commits": 385
+   }
   },
   {
    "packages": {
@@ -8084,7 +8849,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3075,
+    "deleted": 1687,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -8125,7 +8895,12 @@
    ],
    "descriptionConfidence": 0.65,
    "commits": 6,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 148,
+    "deleted": 1,
+    "commits": 6
+   }
   },
   {
    "packages": {
@@ -8167,7 +8942,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3267,
+    "deleted": 0,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -8211,7 +8991,12 @@
    ],
    "descriptionConfidence": 0.55,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 3267,
+    "deleted": 0,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -8290,7 +9075,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2846,
+    "deleted": 22,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -8331,7 +9121,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 2846,
+    "deleted": 22,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -8455,7 +9250,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 9000,
+    "deleted": 3000,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -8496,7 +9296,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 9000,
+    "deleted": 3000,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -8536,7 +9341,12 @@
    ],
    "descriptionConfidence": 0.45,
    "commits": 1,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 3000,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -8575,7 +9385,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3000,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -8615,7 +9430,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 3006,
+    "deleted": 79,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -8655,7 +9475,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3006,
+    "deleted": 79,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -8737,7 +9562,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 351,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -8778,7 +9608,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 1,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 351,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -8824,7 +9659,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 4479,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 4271,
+    "deleted": 1724,
+    "commits": 30
+   }
   },
   {
    "packages": {
@@ -8895,7 +9735,12 @@
    "start": "2016-01-01",
    "end": "2018-10-15",
    "lastActivity": "2018-10-15",
-   "commits": 477
+   "commits": 477,
+   "lines": {
+    "added": 1026,
+    "deleted": 208,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -9019,7 +9864,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 12,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 5188,
+    "deleted": 823,
+    "commits": 12
+   }
   },
   {
    "packages": {
@@ -9058,7 +9908,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 226,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 14962,
+    "deleted": 11380,
+    "commits": 166
+   }
   },
   {
    "packages": {
@@ -9098,7 +9953,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 40,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 10089,
+    "deleted": 3041,
+    "commits": 36
+   }
   },
   {
    "packages": {
@@ -9139,7 +9999,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 1,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 945,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -9289,7 +10154,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 893,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 77388,
+    "deleted": 35079,
+    "commits": 316
+   }
   },
   {
    "packages": {
@@ -9329,7 +10199,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 10,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2944,
+    "deleted": 1144,
+    "commits": 10
+   }
   },
   {
    "packages": {
@@ -9370,7 +10245,12 @@
    ],
    "descriptionConfidence": 0.55,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 1704,
+    "deleted": 113,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -9410,7 +10290,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1704,
+    "deleted": 113,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -9450,7 +10335,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 12,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1832,
+    "deleted": 293,
+    "commits": 12
+   }
   },
   {
    "packages": {
@@ -9489,7 +10379,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3816,
+    "deleted": 228,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -9529,7 +10424,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 3816,
+    "deleted": 228,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -9569,7 +10469,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 169,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -9609,7 +10514,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 24,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 19936,
+    "deleted": 10005,
+    "commits": 24
+   }
   },
   {
    "packages": {
@@ -9771,7 +10681,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 95,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 8606,
+    "deleted": 5739,
+    "commits": 94
+   }
   },
   {
    "packages": {
@@ -9853,7 +10768,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 43,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 15750,
+    "deleted": 2112,
+    "commits": 45
+   }
   },
   {
    "packages": {
@@ -10067,7 +10987,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 165,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 45420,
+    "deleted": 28720,
+    "commits": 166
+   }
   },
   {
    "packages": {
@@ -10108,7 +11033,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 24,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 11075,
+    "deleted": 969,
+    "commits": 24
+   }
   },
   {
    "packages": {
@@ -10185,7 +11115,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 6000,
+    "deleted": 209,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -10227,7 +11162,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 4,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 6000,
+    "deleted": 209,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -10268,7 +11208,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 122,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 13222,
+    "deleted": 3150,
+    "commits": 123
+   }
   },
   {
    "packages": {
@@ -10392,7 +11337,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 7,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 907,
+    "deleted": 26,
+    "commits": 7
+   }
   },
   {
    "packages": {
@@ -10471,7 +11421,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 218,
+    "deleted": 7,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -10549,7 +11504,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2,
+    "deleted": 0,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -10673,7 +11633,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 170,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 16927,
+    "deleted": 3485,
+    "commits": 329
+   }
   },
   {
    "packages": {
@@ -10712,7 +11677,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 59,
+    "deleted": 2,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -10751,7 +11721,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 59,
+    "deleted": 2,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -10828,7 +11803,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 54,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -10868,7 +11848,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 211,
+    "deleted": 53,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -10907,7 +11892,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 211,
+    "deleted": 53,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -11087,7 +12077,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3086,
+    "deleted": 40,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -11126,7 +12121,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 6,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 126,
+    "deleted": 59,
+    "commits": 6
+   }
   },
   {
    "packages": {
@@ -11204,7 +12204,12 @@
    ],
    "descriptionConfidence": 0.5,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3000,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -11283,7 +12288,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 15,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2346,
+    "deleted": 310,
+    "commits": 15
+   }
   },
   {
    "packages": {
@@ -11362,7 +12372,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 92,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 18852,
+    "deleted": 1469,
+    "commits": 92
+   }
   },
   {
    "packages": {
@@ -11480,7 +12495,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 67,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 4980,
+    "deleted": 1370,
+    "commits": 69
+   }
   },
   {
    "packages": {
@@ -11721,7 +12741,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 93,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 137,
+    "deleted": 1,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -11882,7 +12907,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 1,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 162,
+    "deleted": 0,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -11922,7 +12952,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 63,
+    "deleted": 1,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -12001,7 +13036,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 1870,
+    "deleted": 333,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -12041,7 +13081,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 311,
+    "deleted": 0,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -12121,7 +13166,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 54,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 27548,
+    "deleted": 19005,
+    "commits": 75
+   }
   },
   {
    "packages": {
@@ -12199,7 +13249,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 266,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -12240,7 +13295,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 1,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 266,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -12280,7 +13340,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 123,
+    "deleted": 4,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -12320,7 +13385,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 123,
+    "deleted": 4,
+    "commits": 3
+   }
   },
   {
    "id": "legacy-drink",
@@ -12380,7 +13450,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 52,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 4037,
+    "deleted": 831,
+    "commits": 52
+   }
   },
   {
    "packages": {
@@ -12421,7 +13496,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 52,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 4037,
+    "deleted": 831,
+    "commits": 52
+   }
   },
   {
    "packages": {
@@ -12463,7 +13543,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 1943,
+    "deleted": 70,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -12503,7 +13588,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1943,
+    "deleted": 70,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -12742,7 +13832,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 20,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1294,
+    "deleted": 125,
+    "commits": 20
+   }
   },
   {
    "packages": {
@@ -12781,7 +13876,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 6,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 118,
+    "deleted": 32,
+    "commits": 6
+   }
   },
   {
    "packages": {
@@ -12822,7 +13922,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 157,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 8210,
+    "deleted": 4102,
+    "commits": 156
+   }
   },
   {
    "packages": {
@@ -12862,7 +13967,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1224,
+    "deleted": 4,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -12902,7 +14012,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 1224,
+    "deleted": 4,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -12981,7 +14096,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 82,
+    "deleted": 3,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -13025,7 +14145,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 76,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 26029,
+    "deleted": 12657,
+    "commits": 75
+   }
   },
   {
    "id": "work-crunchbutton",
@@ -13185,7 +14310,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 32,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 439,
+    "deleted": 114,
+    "commits": 32
+   }
   },
   {
    "packages": {
@@ -13225,7 +14355,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 166,
+    "deleted": 12,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -13265,7 +14400,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 166,
+    "deleted": 12,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -13309,7 +14449,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 27,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1085,
+    "deleted": 510,
+    "commits": 27
+   }
   },
   {
    "packages": {
@@ -13349,7 +14494,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 348,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 38,
+    "deleted": 1,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -13469,7 +14619,12 @@
    ],
    "descriptionConfidence": 0.7,
    "commits": 19,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 27,
+    "deleted": 10,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -13509,7 +14664,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 9,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 27,
+    "deleted": 13,
+    "commits": 9
+   }
   },
   {
    "packages": {
@@ -13593,7 +14753,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 56,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 583,
+    "deleted": 243,
+    "commits": 56
+   }
   },
   {
    "packages": {
@@ -13713,7 +14878,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 7,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 44,
+    "deleted": 12,
+    "commits": 7
+   }
   },
   {
    "packages": {
@@ -13989,7 +15159,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 45,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 15722,
+    "deleted": 6701,
+    "commits": 45
+   }
   },
   {
    "packages": {
@@ -14029,7 +15204,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 20,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3715,
+    "deleted": 537,
+    "commits": 18
+   }
   },
   {
    "packages": {
@@ -14109,7 +15289,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 102,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -14150,7 +15335,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 1,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 102,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -14190,7 +15380,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 177,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -14230,7 +15425,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 1,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 177,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -14307,7 +15507,12 @@
    ],
    "descriptionConfidence": 0.8,
    "commits": 20,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 4386,
+    "deleted": 3852,
+    "commits": 20
+   }
   },
   {
    "packages": {
@@ -14424,7 +15629,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 420,
+    "deleted": 7,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -14503,7 +15713,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 30,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 647,
+    "deleted": 996,
+    "commits": 5
+   }
   },
   {
    "packages": {
@@ -14544,7 +15759,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 4,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 420,
+    "deleted": 7,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -14587,7 +15807,12 @@
    ],
    "descriptionConfidence": 0.75,
    "commits": 68,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 11119,
+    "deleted": 5442,
+    "commits": 79
+   }
   },
   {
    "packages": {
@@ -14626,7 +15851,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 8,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 336,
+    "deleted": 14,
+    "commits": 7
+   }
   },
   {
    "packages": {
@@ -14707,7 +15937,12 @@
    ],
    "descriptionConfidence": 0.85,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3245,
+    "deleted": 1043,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -14787,7 +16022,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 3245,
+    "deleted": 1043,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -15101,7 +16341,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 2936,
+    "deleted": 11,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -15140,7 +16385,12 @@
    ],
    "descriptionConfidence": 0.6,
    "commits": 3,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 2936,
+    "deleted": 11,
+    "commits": 3
+   }
   },
   {
    "packages": {
@@ -15295,7 +16545,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 134,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -15334,7 +16589,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 1,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 134,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -15455,7 +16715,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 2,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1037,
+    "deleted": 387,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -15495,7 +16760,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 4,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 465,
+    "deleted": 2,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -15535,7 +16805,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 4,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 465,
+    "deleted": 2,
+    "commits": 4
+   }
   },
   {
    "packages": {
@@ -15738,7 +17013,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 15,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 3951,
+    "deleted": 3261,
+    "commits": 13
+   }
   },
   {
    "packages": {
@@ -15856,7 +17136,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 5,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 115,
+    "deleted": 11,
+    "commits": 5
+   }
   },
   {
    "packages": {
@@ -15896,7 +17181,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 22,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 754,
+    "deleted": 249,
+    "commits": 20
+   }
   },
   {
    "packages": {
@@ -16013,7 +17303,12 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 2,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 3093,
+    "deleted": 0,
+    "commits": 2
+   }
   },
   {
    "packages": {
@@ -16093,7 +17388,12 @@
    ],
    "descriptionConfidence": 0.9,
    "commits": 3,
-   "source": "drive"
+   "source": "drive",
+   "lines": {
+    "added": 772,
+    "deleted": 246,
+    "commits": 7
+   }
   },
   {
    "packages": {
@@ -16328,7 +17628,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 1535,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -16368,7 +17673,12 @@
    ],
    "descriptionConfidence": 0.95,
    "commits": 1,
-   "source": "github"
+   "source": "github",
+   "lines": {
+    "added": 435,
+    "deleted": 0,
+    "commits": 1
+   }
   },
   {
    "packages": {
@@ -28318,7 +29628,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "crunchbutton started (creator, 4627 commits)",
+   "summary": "crunchbutton started (creator, 4628 commits)",
    "url": "https://github.com/crunchbutton/crunchbutton"
   },
   {
@@ -31564,6 +32874,19 @@
   },
   {
    "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-mvc",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2015-12-04",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tipsy-mvc started (creator, 28 commits)",
+   "url": "https://github.com/tipsyphp/tipsy-mvc"
+  },
+  {
+   "projectId": "tipsy",
    "repo": "tipsyphp/tipsy-example-mvc",
    "type": "tag",
    "tag": null,
@@ -31587,6 +32910,32 @@
    "count": 2,
    "summary": null,
    "url": "https://github.com/tipsyphp/tipsy-example-mvc/releases/tag/v1.0.0"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-mvc",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2015-12-05",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-mvc/releases/tag/undefined"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-mvc",
+   "type": "release",
+   "tag": "v1.0.0",
+   "name": "v1.0.0",
+   "date": "2015-12-05",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-mvc/releases/tag/v1.0.0"
   },
   {
    "projectId": "tipsy",
@@ -31785,6 +33134,19 @@
   },
   {
    "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-doctrine",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2015-12-09",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tipsy-doctrine started (creator, 8 commits)",
+   "url": "https://github.com/tipsyphp/tipsy-doctrine"
+  },
+  {
+   "projectId": "tipsy",
    "repo": "tipsyphp/tipsy-example-doctrine",
    "type": "created",
    "tag": null,
@@ -31795,6 +33157,19 @@
    "count": 1,
    "summary": "tipsy-example-doctrine started (creator, 31 commits)",
    "url": "https://github.com/tipsyphp/tipsy-example-doctrine"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-doctrine",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2015-12-09",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-doctrine/releases/tag/undefined"
   },
   {
    "projectId": "tipsy",
@@ -31838,6 +33213,19 @@
   {
    "projectId": "tipsy",
    "repo": "tipsyphp/tipsy-doctrine",
+   "type": "release",
+   "tag": "v1.0.0",
+   "name": "v1.0.0",
+   "date": "2015-12-09",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-doctrine/releases/tag/v1.0.0"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-doctrine",
    "type": "publish",
    "tag": "v1.0.1",
    "name": null,
@@ -31860,6 +33248,32 @@
    "count": 1,
    "summary": "hackathon-starter started (creator, 31 commits)",
    "url": "https://github.com/spacedevin/hackathon-starter"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-mvc",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2015-12-10",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-mvc/releases/tag/undefined"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-doctrine",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2015-12-10",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-doctrine/releases/tag/undefined"
   },
   {
    "projectId": "tipsy",
@@ -31886,6 +33300,32 @@
    "count": 1,
    "summary": null,
    "url": "https://packagist.org/packages/arzynik/tipsy-doctrine"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-mvc",
+   "type": "release",
+   "tag": "v1.0.1",
+   "name": "v1.0.1",
+   "date": "2015-12-10",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-mvc/releases/tag/v1.0.1"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-doctrine",
+   "type": "release",
+   "tag": "v1.0.1",
+   "name": "v1.0.1",
+   "date": "2015-12-10",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-doctrine/releases/tag/v1.0.1"
   },
   {
    "projectId": "github-wiki-single-page",
@@ -33811,6 +35251,19 @@
   },
   {
    "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-mvc",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2016-10-21",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-mvc/releases/tag/undefined"
+  },
+  {
+   "projectId": "tipsy",
    "repo": "arzynik/tipsy-mvc",
    "type": "publish",
    "tag": "v1.0.2",
@@ -33821,6 +35274,19 @@
    "count": 1,
    "summary": null,
    "url": "https://packagist.org/packages/arzynik/tipsy-mvc"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-mvc",
+   "type": "release",
+   "tag": "v1.0.2",
+   "name": "v1.0.2",
+   "date": "2016-10-21",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-mvc/releases/tag/v1.0.2"
   },
   {
    "projectId": "drive-give-mobi",
@@ -39214,6 +40680,19 @@
    "url": "https://web.archive.org/web/20240403/http://hypery.ai/"
   },
   {
+   "projectId": "fullstack-rust-vercel",
+   "repo": "spacedevin/fullstack-rust-vercel",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2024-04-13",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "fullstack-rust-vercel started (creator, 2 commits)",
+   "url": null
+  },
+  {
    "projectId": "drive-web-devin-smith",
    "repo": null,
    "type": "created",
@@ -39679,6 +41158,19 @@
    "major": false,
    "count": 1,
    "summary": "simple-framework started (creator, 2 commits)",
+   "url": null
+  },
+  {
+   "projectId": "tumeric",
+   "repo": "spacedevin/tumeric-web",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2025-07-15",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tumeric-web started (creator, 48 commits)",
    "url": null
   },
   {
@@ -40215,6 +41707,19 @@
    "major": false,
    "count": 1,
    "summary": "bullet-hell-dungeon started (creator, 57 commits)",
+   "url": null
+  },
+  {
+   "projectId": "schlopai-schlop-ai",
+   "repo": "knoeone/schlop.ai-v0",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-01-26",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "schlop.ai-v0 started (creator, 1 commits)",
    "url": null
   },
   {
@@ -41198,6 +42703,32 @@
    "count": 2,
    "summary": null,
    "url": "https://www.npmjs.com/package/create-tish-app"
+  },
+  {
+   "projectId": "tish",
+   "repo": "tishlang/tish-pg",
+   "type": "archived",
+   "tag": null,
+   "name": null,
+   "date": "2026-05-04",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tish-pg archived",
+   "url": null
+  },
+  {
+   "projectId": "tish",
+   "repo": "tishlang/tish-pg",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-05-04",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tish-pg started (creator, 2 commits)",
+   "url": null
   },
   {
    "projectId": "tish",
@@ -42466,6 +43997,19 @@
    ],
    "summary": "feat: add readFileBytes for binary file reads (#120) (#121) (77c1b6d)",
    "url": "https://github.com/tishlang/tish/releases/tag/v2.2.0"
+  },
+  {
+   "projectId": "tish",
+   "repo": "tishlang/.github",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-06-13",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": ".github started (creator, 2 commits)",
+   "url": "https://github.com/tishlang/.github"
   },
   {
    "projectId": "tish",
@@ -44304,6 +45848,32 @@
   },
   {
    "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-mvc",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-08-07",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-mvc/releases/tag/undefined"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-doctrine",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-08-07",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-doctrine/releases/tag/undefined"
+  },
+  {
+   "projectId": "tipsy",
    "repo": "tipsyphp/tipsy-example-doctrine",
    "type": "tag",
    "tag": null,
@@ -44405,6 +45975,32 @@
    "count": 1,
    "summary": null,
    "url": "https://github.com/tipsyphp/tipsy-example-mvc/releases/tag/v2.0.0"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-mvc",
+   "type": "release",
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "date": "2026-08-07",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-mvc/releases/tag/v2.0.0"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-doctrine",
+   "type": "release",
+   "tag": "v2.0.0",
+   "name": "v2.0.0",
+   "date": "2026-08-07",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-doctrine/releases/tag/v2.0.0"
   },
   {
    "projectId": "tipsy",
@@ -44806,6 +46402,19 @@
    "count": 2,
    "summary": null,
    "url": "https://www.npmjs.com/package/create-tish-app"
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-assets",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-08-25",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "dune-assets started (creator, 1 commits)",
+   "url": null
   },
   {
    "projectId": "tish",
@@ -49781,5 +51390,100 @@
    "summary": null,
    "url": null
   }
- ]
+ ],
+ "lines": {
+  "measured": 6995468,
+  "deleted": 2179676,
+  "estimated": 6731484,
+  "total": 13726952,
+  "byYear": {
+   "2010": {
+    "measured": 22485,
+    "estimated": 0
+   },
+   "2011": {
+    "measured": 68372,
+    "estimated": 0
+   },
+   "2012": {
+    "measured": 121012,
+    "estimated": 0
+   },
+   "2013": {
+    "measured": 210936,
+    "estimated": 0
+   },
+   "2014": {
+    "measured": 180859,
+    "estimated": 0
+   },
+   "2015": {
+    "measured": 219118,
+    "estimated": 0
+   },
+   "2016": {
+    "measured": 88906,
+    "estimated": 0
+   },
+   "2017": {
+    "measured": 146610,
+    "estimated": 0
+   },
+   "2018": {
+    "measured": 37625,
+    "estimated": 0
+   },
+   "2019": {
+    "measured": 491152,
+    "estimated": 0
+   },
+   "2020": {
+    "measured": 55027,
+    "estimated": 0
+   },
+   "2021": {
+    "measured": 14954,
+    "estimated": 0
+   },
+   "2022": {
+    "measured": 13734,
+    "estimated": 0
+   },
+   "2023": {
+    "measured": 107511,
+    "estimated": 337662
+   },
+   "2024": {
+    "measured": 11350,
+    "estimated": 2025972
+   },
+   "2025": {
+    "measured": 1234534,
+    "estimated": 2025972
+   },
+   "2026": {
+    "measured": 3971283,
+    "estimated": 2341878
+   }
+  },
+  "estimate": {
+   "project": "work-aeg-presents",
+   "linesPerCommit": 349,
+   "commitShare": 0.64,
+   "linesPerContribution": 222,
+   "workContributionsPerMonth": 760.5,
+   "periods": [
+    {
+     "from": "2023-11",
+     "to": "2026-02",
+     "note": "separate work account; assumes the median monthly rate of the visible period"
+    },
+    {
+     "from": "2026-03",
+     "note": "restricted (private org) contributions above my personal baseline",
+     "to": "2026-10"
+    }
+   ]
+  }
+ }
 }

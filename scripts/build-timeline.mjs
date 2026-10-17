@@ -153,6 +153,36 @@ function legacyEvents() {
   return { events, legacyProjects };
 }
 
+// data/lines.json (scripts/build-lines.mjs): measured lines per project, the hidden-work estimate on its host, totals by year.
+function linesOf(projects) {
+  const file = join(ROOT, "data/lines.json");
+  if (!existsSync(file)) return null;
+  const L = JSON.parse(readFileSync(file, "utf8"));
+  const byYear = {};
+  const year = (y) => (byYear[y] ||= { measured: 0, estimated: 0 });
+  const seen = new Set();
+  let added = 0, deleted = 0;
+  for (const p of projects.values()) {
+    let a = 0, d = 0, c = 0;
+    for (const r of p.repos || []) {
+      if (seen.has(r) || !L.repos[r]) continue;
+      seen.add(r);
+      for (const [m, [ma, md, mc]] of Object.entries(L.repos[r].months)) { a += ma; d += md; c += mc; year(m.slice(0, 4)).measured += ma; }
+    }
+    if (a || d) p.lines = { added: a, deleted: d, commits: c };
+    added += a; deleted += d;
+  }
+  const e = L.estimate;
+  const host = e && projects.get(e.project);
+  if (host) host.lines = { ...(host.lines || { added: 0, deleted: 0, commits: 0 }), estimated: e.added };
+  for (const [m, n] of Object.entries(e?.months || {})) year(m.slice(0, 4)).estimated += n;
+  const estimated = e?.added || 0;
+  return {
+    measured: added, deleted, estimated, total: added + estimated, byYear,
+    estimate: e && { project: e.project, linesPerCommit: e.linesPerCommit, commitShare: e.commitShare, linesPerContribution: e.linesPerContribution, workContributionsPerMonth: e.workContributionsPerMonth, periods: e.periods },
+  };
+}
+
 async function main() {
   const repos = [...new Set(items.filter((i) => i.github).map((i) => i.github))];
   process.stderr.write(`catalog: ${items.length} items, ${repos.length} repos\n`);
@@ -230,6 +260,8 @@ async function main() {
     projects: [...projects.values()].sort((a, b) => (b.lastActivity || "").localeCompare(a.lastActivity || "") || a.id.localeCompare(b.id)),
     events,
   };
+  const lines = linesOf(projects);
+  if (lines) out.lines = lines;
   mkdirSync(dirname(OUT), { recursive: true });
   writeFileSync(OUT, JSON.stringify(out, null, 1) + "\n");
   const byType = {};

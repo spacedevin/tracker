@@ -1,0 +1,9040 @@
+{
+ "generatedAt": "2026-10-17T01:12:15Z",
+ "logins": [
+  "spacedevin",
+  "arzynik",
+  "knoeone",
+  "space-aeg"
+ ],
+ "capPerCommit": 3000,
+ "estimate": {
+  "project": "work-aeg-presents",
+  "linesPerCommit": 349,
+  "commitShare": 0.64,
+  "linesPerContribution": 222,
+  "restrictedBaseline": 59,
+  "workContributionsPerMonth": 760.5,
+  "periods": [
+   {
+    "from": "2023-11",
+    "to": "2026-02",
+    "note": "separate work account; assumes the median monthly rate of the visible period"
+   },
+   {
+    "from": "2026-03",
+    "note": "restricted (private org) contributions above my personal baseline",
+    "to": "2026-10"
+   }
+  ],
+  "restricted": {
+   "2023-11": 631,
+   "2023-12": 40,
+   "2024-01": 59,
+   "2024-02": 57,
+   "2024-03": 86,
+   "2024-04": 43,
+   "2024-05": 22,
+   "2024-06": 35,
+   "2024-07": 45,
+   "2024-08": 48,
+   "2024-09": 38,
+   "2024-10": 14,
+   "2024-11": 56,
+   "2024-12": 49,
+   "2025-01": 85,
+   "2025-02": 74,
+   "2025-03": 143,
+   "2025-04": 141,
+   "2025-05": 604,
+   "2025-06": 107,
+   "2025-07": 92,
+   "2025-08": 235,
+   "2025-09": 77,
+   "2025-10": 151,
+   "2025-11": 63,
+   "2025-12": 6,
+   "2026-01": 53,
+   "2026-02": 54,
+   "2026-03": 200,
+   "2026-04": 140,
+   "2026-05": 557,
+   "2026-06": 769,
+   "2026-07": 1693,
+   "2026-08": 870,
+   "2026-09": 2827,
+   "2026-10": 2444
+  },
+  "months": {
+   "2023-11": 168831,
+   "2023-12": 168831,
+   "2024-01": 168831,
+   "2024-02": 168831,
+   "2024-03": 168831,
+   "2024-04": 168831,
+   "2024-05": 168831,
+   "2024-06": 168831,
+   "2024-07": 168831,
+   "2024-08": 168831,
+   "2024-09": 168831,
+   "2024-10": 168831,
+   "2024-11": 168831,
+   "2024-12": 168831,
+   "2025-01": 168831,
+   "2025-02": 168831,
+   "2025-03": 168831,
+   "2025-04": 168831,
+   "2025-05": 168831,
+   "2025-06": 168831,
+   "2025-07": 168831,
+   "2025-08": 168831,
+   "2025-09": 168831,
+   "2025-10": 168831,
+   "2025-11": 168831,
+   "2025-12": 168831,
+   "2026-01": 168831,
+   "2026-02": 168831,
+   "2026-03": 31302,
+   "2026-04": 17982,
+   "2026-05": 110556,
+   "2026-06": 157620,
+   "2026-07": 362748,
+   "2026-08": 180042,
+   "2026-09": 614496,
+   "2026-10": 529470
+  },
+  "added": 6731484
+ },
+ "repos": {
+  "agencyenterprise/abstract-next": {
+   "fetchedAt": "2026-10-17T00:44:18.094Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/anotter": {
+   "fetchedAt": "2026-10-17T00:44:17.890Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/apibtc": {
+   "fetchedAt": "2026-10-17T00:44:19.087Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-11": [
+     315,
+     1,
+     2
+    ]
+   }
+  },
+  "agencyenterprise/badbot-api": {
+   "fetchedAt": "2026-10-17T00:44:18.198Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/beclear-backend": {
+   "fetchedAt": "2026-10-17T00:44:17.906Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/billbox": {
+   "fetchedAt": "2026-10-17T00:44:18.149Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/bitfax": {
+   "fetchedAt": "2026-10-17T00:44:17.829Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/bound-backend": {
+   "fetchedAt": "2026-10-17T00:44:18.079Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/caloreat-app": {
+   "fetchedAt": "2026-10-17T00:44:19.753Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/caloreat-web": {
+   "fetchedAt": "2026-10-17T00:44:19.790Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/clickwheel-js": {
+   "fetchedAt": "2026-10-17T00:44:22.471Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {}
+  },
+  "agencyenterprise/coscrape": {
+   "fetchedAt": "2026-10-17T00:44:19.798Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/cryptoportfolio": {
+   "fetchedAt": "2026-10-17T00:44:22.432Z",
+   "source": "git",
+   "status": 200,
+   "total": 23,
+   "months": {
+    "2018-01": [
+     133,
+     23,
+     16
+    ]
+   }
+  },
+  "agencyenterprise/filecoin-explorer-lotus": {
+   "fetchedAt": "2026-10-17T00:44:30.737Z",
+   "source": "git",
+   "status": 200,
+   "total": 207,
+   "months": {
+    "2019-12": [
+     3803,
+     132,
+     11
+    ]
+   }
+  },
+  "agencyenterprise/getsomeagency": {
+   "fetchedAt": "2026-10-17T00:44:19.919Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/git-swipe": {
+   "fetchedAt": "2026-10-17T00:44:19.810Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/grats": {
+   "fetchedAt": "2026-10-17T00:44:39.963Z",
+   "source": "git",
+   "status": 200,
+   "total": 1739,
+   "months": {
+    "2022-06": [
+     36,
+     3,
+     2
+    ],
+    "2022-05": [
+     20,
+     2,
+     3
+    ],
+    "2022-04": [
+     32,
+     8,
+     1
+    ]
+   }
+  },
+  "agencyenterprise/hackathonwaste": {
+   "fetchedAt": "2026-10-17T00:44:31.962Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/headphonesrule": {
+   "fetchedAt": "2026-10-17T00:44:32.007Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/homey-points": {
+   "fetchedAt": "2026-10-17T00:44:33.139Z",
+   "source": "git",
+   "status": 200,
+   "total": 53,
+   "months": {}
+  },
+  "agencyenterprise/illroots-stream": {
+   "fetchedAt": "2026-10-17T00:44:31.613Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/instill-losangelena-landing": {
+   "fetchedAt": "2026-10-17T00:44:31.965Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/lotus": {
+   "fetchedAt": "2026-10-17T00:44:37.269Z",
+   "source": "git",
+   "status": 200,
+   "total": 1667,
+   "months": {}
+  },
+  "agencyenterprise/maleprincess.com": {
+   "fetchedAt": "2026-10-17T00:44:33.472Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2016-05": [
+     1026,
+     208,
+     4
+    ]
+   }
+  },
+  "agencyenterprise/meat": {
+   "fetchedAt": "2026-10-17T00:44:40.639Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/much-better-chat": {
+   "fetchedAt": "2026-10-17T00:44:42.890Z",
+   "source": "git",
+   "status": 200,
+   "total": 169,
+   "months": {}
+  },
+  "agencyenterprise/nody": {
+   "fetchedAt": "2026-10-17T00:44:40.753Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/octofriendly": {
+   "fetchedAt": "2026-10-17T00:44:42.415Z",
+   "source": "git",
+   "status": 200,
+   "total": 22,
+   "months": {
+    "2024-09": [
+     45,
+     39,
+     3
+    ],
+    "2023-05": [
+     574,
+     161,
+     8
+    ]
+   }
+  },
+  "agencyenterprise/onebuttonwenzel-app": {
+   "fetchedAt": "2026-10-17T00:44:40.941Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/point-client": {
+   "fetchedAt": "2026-10-17T00:44:40.897Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/quokka-app": {
+   "fetchedAt": "2026-10-17T00:44:40.924Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/react-native-health": {
+   "fetchedAt": "2026-10-17T00:44:43.653Z",
+   "source": "git",
+   "status": 200,
+   "total": 708,
+   "months": {}
+  },
+  "agencyenterprise/rg-nft-platform": {
+   "fetchedAt": "2026-10-17T00:44:44.422Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/sds-ghostlystock": {
+   "fetchedAt": "2026-10-17T00:44:44.398Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/shirt-app-mobile": {
+   "fetchedAt": "2026-10-17T00:44:44.586Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/shirt-app-web": {
+   "fetchedAt": "2026-10-17T00:44:44.603Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/spacex-shopify": {
+   "fetchedAt": "2026-10-17T00:44:44.579Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/spacex-shopify-theme": {
+   "fetchedAt": "2026-10-17T00:44:44.680Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/studio.youbeo.com": {
+   "fetchedAt": "2026-10-17T00:44:45.757Z",
+   "source": "git",
+   "status": 200,
+   "total": 36,
+   "months": {
+    "2016-03": [
+     33,
+     17,
+     9
+    ],
+    "2016-02": [
+     351,
+     488,
+     14
+    ],
+    "2016-01": [
+     905,
+     70,
+     5
+    ]
+   }
+  },
+  "agencyenterprise/tacoboutbot-pdg-hackathon-2021": {
+   "fetchedAt": "2026-10-17T00:44:44.573Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/tactile-app": {
+   "fetchedAt": "2026-10-17T00:44:46.658Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/vrad": {
+   "fetchedAt": "2026-10-17T00:44:46.415Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/weather-next": {
+   "fetchedAt": "2026-10-17T00:44:46.702Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/wireless-app": {
+   "fetchedAt": "2026-10-17T00:44:46.561Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/wireless-server": {
+   "fetchedAt": "2026-10-17T00:44:46.431Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "agencyenterprise/woodpecker": {
+   "fetchedAt": "2026-10-17T00:44:47.171Z",
+   "source": "git",
+   "status": 200,
+   "total": 24,
+   "months": {
+    "2017-10": [
+     3239,
+     1732,
+     24
+    ]
+   }
+  },
+  "arzynik/20x20": {
+   "fetchedAt": "2026-10-17T00:44:47.257Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2016-04": [
+     1224,
+     4,
+     3
+    ]
+   }
+  },
+  "arzynik/app-resgen": {
+   "fetchedAt": "2026-10-17T00:44:47.721Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2013-11": [
+     102,
+     0,
+     1
+    ]
+   }
+  },
+  "arzynik/buildstep": {
+   "fetchedAt": "2026-10-17T00:44:50.130Z",
+   "source": "git",
+   "status": 200,
+   "total": 18,
+   "months": {
+    "2015-11": [
+     27,
+     10,
+     3
+    ]
+   }
+  },
+  "arzynik/caffeine": {
+   "fetchedAt": "2026-10-17T00:44:48.990Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "arzynik/cana": {
+   "fetchedAt": "2026-10-17T00:44:49.975Z",
+   "source": "git",
+   "status": 200,
+   "total": 48,
+   "months": {
+    "2016-01": [
+     3,
+     4,
+     3
+    ],
+    "2015-12": [
+     9,
+     9,
+     1
+    ],
+    "2015-11": [
+     3043,
+     713,
+     13
+    ],
+    "2012-05": [
+     67,
+     26,
+     6
+    ],
+    "2012-04": [
+     4284,
+     2765,
+     21
+    ],
+    "2012-03": [
+     3287,
+     30,
+     4
+    ]
+   }
+  },
+  "arzynik/cana-sample": {
+   "fetchedAt": "2026-10-17T00:44:49.994Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2012-12": [
+     162,
+     0,
+     1
+    ],
+    "2012-11": [
+     3083,
+     1043,
+     3
+    ]
+   }
+  },
+  "arzynik/functionalprototype-web": {
+   "fetchedAt": "2026-10-17T00:44:50.031Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2019-10": [
+     91,
+     0,
+     2
+    ]
+   }
+  },
+  "arzynik/github-auto-release": {
+   "fetchedAt": "2026-10-17T00:44:50.355Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2012-02": [
+     465,
+     2,
+     4
+    ]
+   }
+  },
+  "arzynik/github-to-hipchat": {
+   "fetchedAt": "2026-10-17T00:44:50.423Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2013-11": [
+     177,
+     0,
+     1
+    ]
+   }
+  },
+  "arzynik/jquery-storescrolloffset": {
+   "fetchedAt": "2026-10-17T00:44:50.397Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2012-04": [
+     134,
+     0,
+     1
+    ]
+   }
+  },
+  "arzynik/lazycache.js": {
+   "fetchedAt": "2026-10-17T00:44:51.746Z",
+   "source": "git",
+   "status": 200,
+   "total": 29,
+   "months": {
+    "2013-04": [
+     647,
+     996,
+     5
+    ]
+   }
+  },
+  "arzynik/lazyorm.js": {
+   "fetchedAt": "2026-10-17T00:44:51.718Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2013-04": [
+     420,
+     7,
+     4
+    ]
+   }
+  },
+  "arzynik/paypalcheckout": {
+   "fetchedAt": "2026-10-17T00:44:51.131Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "arzynik/php-framework-benchmark": {
+   "fetchedAt": "2026-10-17T00:44:55.982Z",
+   "source": "git",
+   "status": 200,
+   "total": 316,
+   "months": {
+    "2015-11": [
+     38,
+     1,
+     3
+    ]
+   }
+  },
+  "arzynik/tipsy": {
+   "fetchedAt": "2026-10-17T00:44:52.337Z",
+   "source": "git",
+   "status": 200,
+   "total": 287,
+   "months": {
+    "2018-02": [
+     3,
+     0,
+     1
+    ],
+    "2018-01": [
+     15,
+     14,
+     9
+    ],
+    "2016-05": [
+     29,
+     4,
+     5
+    ],
+    "2016-02": [
+     1,
+     1,
+     1
+    ],
+    "2016-01": [
+     100,
+     32,
+     5
+    ],
+    "2015-12": [
+     2731,
+     1215,
+     122
+    ],
+    "2015-11": [
+     327,
+     319,
+     24
+    ],
+    "2015-10": [
+     1626,
+     692,
+     28
+    ],
+    "2015-09": [
+     662,
+     369,
+     25
+    ],
+    "2015-05": [
+     8,
+     3,
+     3
+    ],
+    "2015-01": [
+     1522,
+     1117,
+     3
+    ],
+    "2014-08": [
+     791,
+     366,
+     25
+    ],
+    "2014-07": [
+     3095,
+     507,
+     35
+    ]
+   }
+  },
+  "arzynik/tipsy-doctrine": {
+   "fetchedAt": "2026-10-17T00:44:51.924Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2026-08": [
+     100,
+     156,
+     1
+    ],
+    "2015-12": [
+     270,
+     20,
+     7
+    ]
+   }
+  },
+  "arzynik/tipsy-mvc": {
+   "fetchedAt": "2026-10-17T00:44:52.195Z",
+   "source": "git",
+   "status": 200,
+   "total": 28,
+   "months": {
+    "2026-08": [
+     96,
+     89,
+     1
+    ],
+    "2016-10": [
+     1,
+     1,
+     1
+    ],
+    "2015-12": [
+     329,
+     97,
+     26
+    ]
+   }
+  },
+  "arzynik/tipsy.wiki": {
+   "fetchedAt": "2026-10-17T00:44:51.174Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "arzynik/wowstat-cache": {
+   "fetchedAt": "2026-10-17T00:53:07.127Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2016-07": [
+     10,
+     4,
+     2
+    ],
+    "2016-06": [
+     113,
+     0,
+     1
+    ]
+   }
+  },
+  "chibotle/chibotle": {
+   "fetchedAt": "2026-10-17T00:53:07.949Z",
+   "source": "git",
+   "status": 200,
+   "total": 94,
+   "months": {
+    "2020-09": [
+     5425,
+     2489,
+     94
+    ]
+   }
+  },
+  "crunchbutton/api-example": {
+   "fetchedAt": "2026-10-17T00:53:06.817Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/cluckbutton": {
+   "fetchedAt": "2026-10-17T00:53:37.537Z",
+   "source": "git",
+   "status": 200,
+   "total": 72,
+   "months": {
+    "2017-04": [
+     21,
+     0,
+     1
+    ],
+    "2016-10": [
+     451,
+     331,
+     4
+    ],
+    "2016-05": [
+     386,
+     1,
+     2
+    ],
+    "2015-11": [
+     130,
+     6,
+     3
+    ],
+    "2015-10": [
+     13,
+     0,
+     4
+    ],
+    "2014-08": [
+     0,
+     0,
+     1
+    ],
+    "2014-06": [
+     237,
+     3000,
+     23
+    ],
+    "2013-03": [
+     9049,
+     2087,
+     33
+    ],
+    "2012-08": [
+     232,
+     0,
+     1
+    ]
+   }
+  },
+  "crunchbutton/cluckbutton-flappy": {
+   "fetchedAt": "2026-10-17T00:53:29.003Z",
+   "source": "git",
+   "status": 200,
+   "total": 27,
+   "months": {
+    "2017-04": [
+     21,
+     0,
+     1
+    ],
+    "2017-02": [
+     5,
+     0,
+     2
+    ],
+    "2015-11": [
+     3000,
+     3000,
+     1
+    ],
+    "2014-06": [
+     4486,
+     1533,
+     19
+    ],
+    "2014-05": [
+     3023,
+     81,
+     4
+    ]
+   }
+  },
+  "crunchbutton/cluckbutton-flappy-web": {
+   "fetchedAt": "2026-10-17T00:53:13.245Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2017-04": [
+     21,
+     0,
+     1
+    ],
+    "2017-02": [
+     5,
+     0,
+     1
+    ],
+    "2016-10": [
+     1,
+     13,
+     1
+    ],
+    "2015-11": [
+     573,
+     4,
+     4
+    ]
+   }
+  },
+  "crunchbutton/cluckbutton-unity": {
+   "fetchedAt": "2026-10-17T00:53:29.633Z",
+   "source": "git",
+   "status": 200,
+   "total": 27,
+   "months": {
+    "2017-04": [
+     21,
+     0,
+     1
+    ],
+    "2017-02": [
+     5,
+     0,
+     2
+    ],
+    "2015-11": [
+     3000,
+     3000,
+     1
+    ],
+    "2014-06": [
+     4486,
+     1533,
+     19
+    ],
+    "2014-05": [
+     3023,
+     81,
+     4
+    ]
+   }
+  },
+  "crunchbutton/cluckbutton-web": {
+   "fetchedAt": "2026-10-17T00:53:37.835Z",
+   "source": "git",
+   "status": 200,
+   "total": 72,
+   "months": {
+    "2017-04": [
+     21,
+     0,
+     1
+    ],
+    "2016-10": [
+     451,
+     331,
+     4
+    ],
+    "2016-05": [
+     386,
+     1,
+     2
+    ],
+    "2015-11": [
+     130,
+     6,
+     3
+    ],
+    "2015-10": [
+     13,
+     0,
+     4
+    ],
+    "2014-08": [
+     0,
+     0,
+     1
+    ],
+    "2014-06": [
+     237,
+     3000,
+     23
+    ],
+    "2013-03": [
+     9049,
+     2087,
+     33
+    ],
+    "2012-08": [
+     232,
+     0,
+     1
+    ]
+   }
+  },
+  "crunchbutton/cluckbutton-webgl": {
+   "fetchedAt": "2026-10-17T00:53:41.985Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2017-04": [
+     21,
+     0,
+     1
+    ],
+    "2017-02": [
+     5,
+     0,
+     1
+    ],
+    "2016-10": [
+     1,
+     13,
+     1
+    ],
+    "2015-11": [
+     573,
+     4,
+     4
+    ]
+   }
+  },
+  "crunchbutton/cockpit-app": {
+   "fetchedAt": "2026-10-17T00:53:44.210Z",
+   "source": "git",
+   "status": 200,
+   "total": 98,
+   "months": {
+    "2017-04": [
+     201,
+     0,
+     2
+    ],
+    "2017-02": [
+     3008,
+     6215,
+     7
+    ],
+    "2015-09": [
+     8,
+     5,
+     3
+    ],
+    "2015-08": [
+     4762,
+     3433,
+     6
+    ],
+    "2015-07": [
+     39,
+     2,
+     3
+    ],
+    "2015-03": [
+     10,
+     0,
+     1
+    ],
+    "2015-02": [
+     3001,
+     6,
+     2
+    ],
+    "2015-01": [
+     3003,
+     1997,
+     3
+    ],
+    "2014-10": [
+     4734,
+     1761,
+     15
+    ],
+    "2014-09": [
+     9237,
+     6231,
+     7
+    ],
+    "2014-08": [
+     17723,
+     3590,
+     42
+    ]
+   }
+  },
+  "crunchbutton/cockpit-native": {
+   "fetchedAt": "2026-10-17T00:53:44.280Z",
+   "source": "git",
+   "status": 200,
+   "total": 98,
+   "months": {
+    "2017-04": [
+     201,
+     0,
+     2
+    ],
+    "2017-02": [
+     3008,
+     6215,
+     7
+    ],
+    "2015-09": [
+     8,
+     5,
+     3
+    ],
+    "2015-08": [
+     4762,
+     3433,
+     6
+    ],
+    "2015-07": [
+     39,
+     2,
+     3
+    ],
+    "2015-03": [
+     10,
+     0,
+     1
+    ],
+    "2015-02": [
+     3001,
+     6,
+     2
+    ],
+    "2015-01": [
+     3003,
+     1997,
+     3
+    ],
+    "2014-10": [
+     4734,
+     1761,
+     15
+    ],
+    "2014-09": [
+     9237,
+     6231,
+     7
+    ],
+    "2014-08": [
+     17723,
+     3590,
+     42
+    ]
+   }
+  },
+  "crunchbutton/cordova-plugin-balanced": {
+   "fetchedAt": "2026-10-17T00:53:38.254Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/cron": {
+   "fetchedAt": "2026-10-17T00:53:38.987Z",
+   "source": "git",
+   "status": 200,
+   "total": 15,
+   "months": {
+    "2016-10": [
+     4,
+     3,
+     3
+    ],
+    "2015-12": [
+     78,
+     16,
+     12
+    ]
+   }
+  },
+  "crunchbutton/crunchbutton": {
+   "fetchedAt": "2026-10-17T00:54:13.235Z",
+   "source": "git",
+   "status": 200,
+   "total": 10758,
+   "months": {
+    "2017-06": [
+     1,
+     1,
+     1
+    ],
+    "2017-05": [
+     6,
+     7,
+     2
+    ],
+    "2017-04": [
+     1065,
+     2112,
+     25
+    ],
+    "2017-03": [
+     0,
+     0,
+     1
+    ],
+    "2017-02": [
+     29,
+     22,
+     2
+    ],
+    "2017-01": [
+     56,
+     1,
+     1
+    ],
+    "2016-12": [
+     6,
+     1,
+     1
+    ],
+    "2016-11": [
+     0,
+     0,
+     1
+    ],
+    "2016-10": [
+     4208,
+     1953,
+     98
+    ],
+    "2016-09": [
+     0,
+     0,
+     1
+    ],
+    "2016-08": [
+     10,
+     7,
+     3
+    ],
+    "2016-02": [
+     44,
+     30,
+     7
+    ],
+    "2016-01": [
+     6147,
+     9821,
+     176
+    ],
+    "2015-12": [
+     519,
+     268,
+     35
+    ],
+    "2015-11": [
+     1267,
+     25087,
+     95
+    ],
+    "2015-10": [
+     1795,
+     290,
+     64
+    ],
+    "2015-09": [
+     1491,
+     820,
+     157
+    ],
+    "2015-08": [
+     1690,
+     1018,
+     130
+    ],
+    "2015-07": [
+     2392,
+     12307,
+     208
+    ],
+    "2015-06": [
+     3135,
+     2550,
+     124
+    ],
+    "2015-05": [
+     14734,
+     5246,
+     298
+    ],
+    "2015-04": [
+     10211,
+     5835,
+     136
+    ],
+    "2015-03": [
+     2246,
+     1432,
+     161
+    ],
+    "2015-02": [
+     8492,
+     3086,
+     169
+    ],
+    "2015-01": [
+     3010,
+     1397,
+     85
+    ],
+    "2014-12": [
+     4674,
+     1036,
+     55
+    ],
+    "2014-11": [
+     20306,
+     10193,
+     370
+    ],
+    "2014-10": [
+     2912,
+     1733,
+     109
+    ],
+    "2014-09": [
+     5254,
+     2240,
+     98
+    ],
+    "2014-08": [
+     610,
+     244,
+     67
+    ],
+    "2014-07": [
+     5,
+     1,
+     2
+    ],
+    "2014-06": [
+     568,
+     173,
+     12
+    ],
+    "2014-05": [
+     2180,
+     1253,
+     55
+    ],
+    "2014-04": [
+     10890,
+     1415,
+     142
+    ],
+    "2014-03": [
+     7034,
+     3478,
+     130
+    ],
+    "2014-02": [
+     118,
+     29,
+     12
+    ],
+    "2014-01": [
+     2,
+     2,
+     2
+    ],
+    "2013-12": [
+     4460,
+     1595,
+     29
+    ],
+    "2013-11": [
+     17810,
+     8777,
+     271
+    ],
+    "2013-10": [
+     6511,
+     2248,
+     76
+    ],
+    "2013-09": [
+     1219,
+     650,
+     73
+    ],
+    "2013-08": [
+     4611,
+     1576,
+     104
+    ],
+    "2013-07": [
+     5478,
+     4006,
+     30
+    ],
+    "2013-06": [
+     3735,
+     6201,
+     21
+    ],
+    "2013-05": [
+     8114,
+     4499,
+     19
+    ],
+    "2013-04": [
+     5376,
+     635,
+     32
+    ],
+    "2013-03": [
+     2609,
+     629,
+     18
+    ],
+    "2013-02": [
+     5212,
+     2646,
+     45
+    ],
+    "2013-01": [
+     8593,
+     132,
+     23
+    ],
+    "2012-12": [
+     924,
+     91,
+     30
+    ],
+    "2012-11": [
+     3865,
+     208,
+     52
+    ],
+    "2012-10": [
+     2790,
+     591,
+     79
+    ],
+    "2012-09": [
+     9642,
+     1994,
+     122
+    ],
+    "2012-08": [
+     2657,
+     1171,
+     123
+    ],
+    "2012-07": [
+     15701,
+     6780,
+     180
+    ],
+    "2012-06": [
+     8987,
+     1142,
+     31
+    ]
+   }
+  },
+  "crunchbutton/crunchbutton-cron": {
+   "fetchedAt": "2026-10-17T00:53:38.840Z",
+   "source": "git",
+   "status": 200,
+   "total": 15,
+   "months": {
+    "2016-10": [
+     4,
+     3,
+     3
+    ],
+    "2015-12": [
+     78,
+     16,
+     12
+    ]
+   }
+  },
+  "crunchbutton/crunchbutton-down": {
+   "fetchedAt": "2026-10-17T00:53:38.738Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2016-01": [
+     217,
+     9,
+     7
+    ]
+   }
+  },
+  "crunchbutton/crunchbutton-event": {
+   "fetchedAt": "2026-10-17T00:54:13.956Z",
+   "source": "git",
+   "status": 200,
+   "total": 25,
+   "months": {
+    "2017-04": [
+     201,
+     0,
+     1
+    ],
+    "2017-02": [
+     2,
+     2,
+     2
+    ],
+    "2015-06": [
+     46,
+     27,
+     10
+    ],
+    "2015-05": [
+     392,
+     125,
+     12
+    ]
+   }
+  },
+  "crunchbutton/crunchbutton-giftcard-generator": {
+   "fetchedAt": "2026-10-17T00:54:16.370Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2017-02": [
+     1,
+     6,
+     1
+    ]
+   }
+  },
+  "crunchbutton/crunchbutton-landing": {
+   "fetchedAt": "2026-10-17T00:54:14.256Z",
+   "source": "git",
+   "status": 200,
+   "total": 12,
+   "months": {
+    "2018-07": [
+     182,
+     229,
+     3
+    ],
+    "2017-04": [
+     336,
+     34,
+     9
+    ]
+   }
+  },
+  "crunchbutton/crunchbutton-log": {
+   "fetchedAt": "2026-10-17T00:54:14.114Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2017-04": [
+     201,
+     0,
+     1
+    ],
+    "2017-02": [
+     0,
+     0,
+     1
+    ],
+    "2016-01": [
+     8,
+     6,
+     2
+    ],
+    "2015-11": [
+     196,
+     13,
+     2
+    ]
+   }
+  },
+  "crunchbutton/crunchbutton-native": {
+   "fetchedAt": "2026-10-17T00:54:53.992Z",
+   "source": "git",
+   "status": 200,
+   "total": 246,
+   "months": {
+    "2017-04": [
+     201,
+     0,
+     2
+    ],
+    "2017-02": [
+     3697,
+     6704,
+     13
+    ],
+    "2016-01": [
+     6000,
+     3006,
+     2
+    ],
+    "2015-10": [
+     3000,
+     301,
+     1
+    ],
+    "2015-09": [
+     11314,
+     14061,
+     10
+    ],
+    "2015-08": [
+     13469,
+     6896,
+     7
+    ],
+    "2015-05": [
+     1930,
+     402,
+     2
+    ],
+    "2015-04": [
+     4,
+     0,
+     1
+    ],
+    "2015-03": [
+     1228,
+     1438,
+     2
+    ],
+    "2015-02": [
+     20310,
+     6537,
+     29
+    ],
+    "2015-01": [
+     9000,
+     9000,
+     3
+    ],
+    "2014-05": [
+     3067,
+     3214,
+     5
+    ],
+    "2014-04": [
+     46,
+     105,
+     7
+    ],
+    "2014-03": [
+     5438,
+     2375,
+     19
+    ],
+    "2014-02": [
+     3000,
+     3000,
+     1
+    ],
+    "2013-11": [
+     14810,
+     10288,
+     19
+    ],
+    "2013-10": [
+     2097,
+     398,
+     9
+    ],
+    "2013-09": [
+     8811,
+     3683,
+     11
+    ],
+    "2013-08": [
+     28084,
+     10542,
+     38
+    ],
+    "2013-07": [
+     3000,
+     3000,
+     1
+    ],
+    "2013-01": [
+     376,
+     76,
+     2
+    ],
+    "2012-12": [
+     4572,
+     195,
+     5
+    ]
+   }
+  },
+  "crunchbutton/db-dev": {
+   "fetchedAt": "2026-10-17T00:54:14.276Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2015-11": [
+     111,
+     94,
+     4
+    ]
+   }
+  },
+  "crunchbutton/devinanddaniel.com": {
+   "fetchedAt": "2026-10-17T00:54:14.123Z",
+   "source": "git",
+   "status": 200,
+   "total": 36,
+   "months": {
+    "2016-03": [
+     33,
+     17,
+     9
+    ],
+    "2016-02": [
+     351,
+     488,
+     14
+    ],
+    "2016-01": [
+     905,
+     70,
+     5
+    ]
+   }
+  },
+  "crunchbutton/dispatch.la": {
+   "fetchedAt": "2026-10-17T00:54:14.617Z",
+   "source": "git",
+   "status": 200,
+   "total": 65,
+   "months": {
+    "2017-12": [
+     4,
+     4,
+     1
+    ],
+    "2016-05": [
+     11,
+     11,
+     2
+    ],
+    "2016-04": [
+     122,
+     84,
+     8
+    ],
+    "2016-02": [
+     2966,
+     205,
+     8
+    ]
+   }
+  },
+  "crunchbutton/down": {
+   "fetchedAt": "2026-10-17T00:54:54.780Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2016-01": [
+     217,
+     9,
+     7
+    ]
+   }
+  },
+  "crunchbutton/event": {
+   "fetchedAt": "2026-10-17T00:54:54.895Z",
+   "source": "git",
+   "status": 200,
+   "total": 25,
+   "months": {
+    "2017-04": [
+     201,
+     0,
+     1
+    ],
+    "2017-02": [
+     2,
+     2,
+     2
+    ],
+    "2015-06": [
+     46,
+     27,
+     10
+    ],
+    "2015-05": [
+     392,
+     125,
+     12
+    ]
+   }
+  },
+  "crunchbutton/fallback": {
+   "fetchedAt": "2026-10-17T00:54:54.457Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/image": {
+   "fetchedAt": "2026-10-17T00:54:56.747Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2017-02": [
+     1,
+     0,
+     1
+    ],
+    "2015-07": [
+     3,
+     0,
+     1
+    ],
+    "2012-12": [
+     0,
+     0,
+     1
+    ],
+    "2012-11": [
+     975,
+     584,
+     4
+    ]
+   }
+  },
+  "crunchbutton/jobs": {
+   "fetchedAt": "2026-10-17T00:54:54.479Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/landing": {
+   "fetchedAt": "2026-10-17T00:54:54.472Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/launch.cockpit.la": {
+   "fetchedAt": "2026-10-17T00:54:55.283Z",
+   "source": "git",
+   "status": 200,
+   "total": 65,
+   "months": {
+    "2017-12": [
+     4,
+     4,
+     1
+    ],
+    "2016-05": [
+     11,
+     11,
+     2
+    ],
+    "2016-04": [
+     122,
+     84,
+     8
+    ],
+    "2016-02": [
+     2966,
+     205,
+     8
+    ]
+   }
+  },
+  "crunchbutton/log": {
+   "fetchedAt": "2026-10-17T00:54:54.970Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2017-04": [
+     201,
+     0,
+     1
+    ],
+    "2017-02": [
+     0,
+     0,
+     1
+    ],
+    "2016-01": [
+     8,
+     6,
+     2
+    ],
+    "2015-11": [
+     196,
+     13,
+     2
+    ]
+   }
+  },
+  "crunchbutton/mariadb": {
+   "fetchedAt": "2026-10-17T00:54:57.437Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2017-02": [
+     8,
+     4,
+     1
+    ],
+    "2015-11": [
+     257,
+     56,
+     7
+    ]
+   }
+  },
+  "crunchbutton/nodebalancer": {
+   "fetchedAt": "2026-10-17T00:54:57.168Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/nody": {
+   "fetchedAt": "2026-10-17T00:54:57.155Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/nody-docker": {
+   "fetchedAt": "2026-10-17T00:54:57.165Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/onebuttonwenzel": {
+   "fetchedAt": "2026-10-17T00:54:57.589Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2016-10": [
+     1,
+     14,
+     1
+    ],
+    "2015-10": [
+     3001,
+     1,
+     2
+    ]
+   }
+  },
+  "crunchbutton/onebuttonwenzel.com": {
+   "fetchedAt": "2026-10-17T00:54:57.517Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2017-03": [
+     178,
+     4,
+     4
+    ]
+   }
+  },
+  "crunchbutton/onebuttonwenzel2": {
+   "fetchedAt": "2026-10-17T00:54:57.145Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/pantepic": {
+   "fetchedAt": "2026-10-17T00:54:57.185Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/secure": {
+   "fetchedAt": "2026-10-17T00:54:57.977Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/tacoloco": {
+   "fetchedAt": "2026-10-17T00:54:57.953Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/thumbnail": {
+   "fetchedAt": "2026-10-17T00:54:59.858Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2017-02": [
+     1,
+     0,
+     1
+    ],
+    "2015-07": [
+     3,
+     0,
+     1
+    ],
+    "2012-12": [
+     0,
+     0,
+     1
+    ],
+    "2012-11": [
+     975,
+     584,
+     4
+    ]
+   }
+  },
+  "crunchbutton/twilio-fallback": {
+   "fetchedAt": "2026-10-17T00:54:57.980Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/weedbutton": {
+   "fetchedAt": "2026-10-17T00:54:58.006Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "crunchbutton/youbeo.com": {
+   "fetchedAt": "2026-10-17T00:54:58.382Z",
+   "source": "git",
+   "status": 200,
+   "total": 18,
+   "months": {
+    "2021-08": [
+     1,
+     1,
+     2
+    ],
+    "2017-12": [
+     36,
+     21,
+     4
+    ],
+    "2017-02": [
+     0,
+     0,
+     1
+    ],
+    "2016-06": [
+     3,
+     0,
+     1
+    ],
+    "2016-05": [
+     56,
+     2,
+     2
+    ],
+    "2016-04": [
+     19,
+     4,
+     3
+    ],
+    "2016-02": [
+     467,
+     5,
+     5
+    ]
+   }
+  },
+  "devin-la/blankbox": {
+   "fetchedAt": "2026-10-17T00:54:58.709Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-11": [
+     3000,
+     209,
+     1
+    ],
+    "2017-10": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "devin-la/bundle": {
+   "fetchedAt": "2026-10-17T00:54:58.005Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/cheryl.io": {
+   "fetchedAt": "2026-10-17T00:55:00.195Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/cluckbutton": {
+   "fetchedAt": "2026-10-17T00:55:06.574Z",
+   "source": "git",
+   "status": 200,
+   "total": 72,
+   "months": {
+    "2017-04": [
+     21,
+     0,
+     1
+    ],
+    "2016-10": [
+     451,
+     331,
+     4
+    ],
+    "2016-05": [
+     386,
+     1,
+     2
+    ],
+    "2015-11": [
+     130,
+     6,
+     3
+    ],
+    "2015-10": [
+     13,
+     0,
+     4
+    ],
+    "2014-08": [
+     0,
+     0,
+     1
+    ],
+    "2014-06": [
+     237,
+     3000,
+     23
+    ],
+    "2013-03": [
+     9049,
+     2087,
+     33
+    ],
+    "2012-08": [
+     232,
+     0,
+     1
+    ]
+   }
+  },
+  "devin-la/coup": {
+   "fetchedAt": "2026-10-17T00:55:00.908Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2018-07": [
+     945,
+     0,
+     1
+    ]
+   }
+  },
+  "devin-la/crowdfund": {
+   "fetchedAt": "2026-10-17T00:55:00.231Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/cruise": {
+   "fetchedAt": "2026-10-17T00:55:00.792Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2018-05": [
+     3816,
+     228,
+     2
+    ]
+   }
+  },
+  "devin-la/crypto-stats": {
+   "fetchedAt": "2026-10-17T00:55:00.884Z",
+   "source": "git",
+   "status": 200,
+   "total": 36,
+   "months": {
+    "2018-07": [
+     477,
+     361,
+     4
+    ],
+    "2018-04": [
+     19,
+     1,
+     2
+    ],
+    "2018-03": [
+     398,
+     137,
+     4
+    ],
+    "2018-02": [
+     6421,
+     1766,
+     18
+    ],
+    "2018-01": [
+     2774,
+     776,
+     8
+    ]
+   }
+  },
+  "devin-la/diet-server": {
+   "fetchedAt": "2026-10-17T00:55:00.848Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-11": [
+     352,
+     5,
+     2
+    ]
+   }
+  },
+  "devin-la/dontcomeknocking": {
+   "fetchedAt": "2026-10-17T00:55:00.602Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-05": [
+     59,
+     2,
+     2
+    ]
+   }
+  },
+  "devin-la/friendbot": {
+   "fetchedAt": "2026-10-17T00:55:07.810Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {}
+  },
+  "devin-la/ftrack_deliv_matrix": {
+   "fetchedAt": "2026-10-17T00:55:07.615Z",
+   "source": "git",
+   "status": 200,
+   "total": 164,
+   "months": {
+    "2017-05": [
+     3040,
+     25,
+     12
+    ],
+    "2017-04": [
+     238,
+     65,
+     9
+    ],
+    "2017-03": [
+     426,
+     219,
+     7
+    ],
+    "2016-09": [
+     886,
+     295,
+     29
+    ],
+    "2016-07": [
+     15,
+     4,
+     1
+    ],
+    "2016-06": [
+     849,
+     165,
+     19
+    ],
+    "2016-05": [
+     25,
+     9,
+     2
+    ],
+    "2016-04": [
+     246,
+     61,
+     10
+    ],
+    "2016-03": [
+     682,
+     243,
+     37
+    ],
+    "2016-02": [
+     2053,
+     656,
+     37
+    ]
+   }
+  },
+  "devin-la/functionalprototype-api": {
+   "fetchedAt": "2026-10-17T00:55:07.406Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2019-10": [
+     57,
+     1,
+     4
+    ]
+   }
+  },
+  "devin-la/functionalprototype-game": {
+   "fetchedAt": "2026-10-17T00:55:10.891Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2019-11": [
+     73,
+     1687,
+     1
+    ],
+    "2019-10": [
+     3002,
+     0,
+     2
+    ]
+   }
+  },
+  "devin-la/give": {
+   "fetchedAt": "2026-10-17T00:55:06.963Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/give-mobi-node": {
+   "fetchedAt": "2026-10-17T00:55:06.969Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/go-map-ar": {
+   "fetchedAt": "2026-10-17T00:55:07.584Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2018-07": [
+     997,
+     74,
+     1
+    ],
+    "2018-06": [
+     707,
+     39,
+     2
+    ]
+   }
+  },
+  "devin-la/haunted-scraper": {
+   "fetchedAt": "2026-10-17T00:55:07.393Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2015-12": [
+     166,
+     12,
+     3
+    ]
+   }
+  },
+  "devin-la/isuck-widget": {
+   "fetchedAt": "2026-10-17T00:55:11.794Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2012-05": [
+     2936,
+     11,
+     3
+    ]
+   }
+  },
+  "devin-la/juryoku-web": {
+   "fetchedAt": "2026-10-17T00:55:11.731Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2015-10": [
+     181,
+     0,
+     1
+    ]
+   }
+  },
+  "devin-la/magy": {
+   "fetchedAt": "2026-10-17T00:55:11.336Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/moonbase": {
+   "fetchedAt": "2026-10-17T00:55:11.920Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2016-08": [
+     1870,
+     333,
+     3
+    ]
+   }
+  },
+  "devin-la/mousemingle-native": {
+   "fetchedAt": "2026-10-17T00:55:11.852Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-02": [
+     211,
+     53,
+     2
+    ]
+   }
+  },
+  "devin-la/nomad": {
+   "fetchedAt": "2026-10-17T00:55:11.880Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2016-08": [
+     266,
+     0,
+     1
+    ]
+   }
+  },
+  "devin-la/osfilemanager.com": {
+   "fetchedAt": "2026-10-17T00:55:11.344Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/pie": {
+   "fetchedAt": "2026-10-17T00:55:11.333Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/piphany": {
+   "fetchedAt": "2026-10-17T00:55:12.329Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/platformer": {
+   "fetchedAt": "2026-10-17T00:55:16.024Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2019-04": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "devin-la/pokeloc": {
+   "fetchedAt": "2026-10-17T00:55:12.825Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2016-07": [
+     1943,
+     70,
+     2
+    ]
+   }
+  },
+  "devin-la/puppy-api": {
+   "fetchedAt": "2026-10-17T00:55:12.915Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2018-11": [
+     351,
+     0,
+     1
+    ]
+   }
+  },
+  "devin-la/react-video-chat": {
+   "fetchedAt": "2026-10-17T00:55:21.117Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2019-08": [
+     2846,
+     22,
+     3
+    ]
+   }
+  },
+  "devin-la/softshop": {
+   "fetchedAt": "2026-10-17T00:55:13.109Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2019-10": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "devin-la/softshop-api": {
+   "fetchedAt": "2026-10-17T00:55:12.848Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2019-10": [
+     267,
+     0,
+     1
+    ]
+   }
+  },
+  "devin-la/solitarymann": {
+   "fetchedAt": "2026-10-17T00:55:13.497Z",
+   "source": "git",
+   "status": 200,
+   "total": 52,
+   "months": {
+    "2016-07": [
+     0,
+     0,
+     2
+    ],
+    "2016-05": [
+     80,
+     34,
+     8
+    ],
+    "2016-03": [
+     0,
+     0,
+     1
+    ],
+    "2016-01": [
+     0,
+     0,
+     1
+    ],
+    "2015-12": [
+     1,
+     1,
+     1
+    ],
+    "2015-11": [
+     209,
+     87,
+     5
+    ],
+    "2015-10": [
+     3747,
+     709,
+     34
+    ]
+   }
+  },
+  "devin-la/tds": {
+   "fetchedAt": "2026-10-17T00:55:23.990Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2019-04": [
+     3006,
+     79,
+     2
+    ]
+   }
+  },
+  "devin-la/textsupport": {
+   "fetchedAt": "2026-10-17T00:55:21.460Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/weather-next": {
+   "fetchedAt": "2026-10-17T00:55:21.497Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/weather-server": {
+   "fetchedAt": "2026-10-17T00:55:22.115Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2017-11": [
+     626,
+     156,
+     4
+    ]
+   }
+  },
+  "devin-la/workspacemobile": {
+   "fetchedAt": "2026-10-17T00:55:21.530Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "devin-la/zombie": {
+   "fetchedAt": "2026-10-17T00:55:23.842Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2019-05": [
+     6000,
+     3000,
+     2
+    ]
+   }
+  },
+  "devin-la/zombie2": {
+   "fetchedAt": "2026-10-17T00:55:24.994Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2019-05": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "duneyou/desert-vscode-theme": {
+   "fetchedAt": "2026-10-17T00:55:22.377Z",
+   "source": "git",
+   "status": 200,
+   "total": 25,
+   "months": {}
+  },
+  "duneyou/dune": {
+   "fetchedAt": "2026-10-17T00:55:25.732Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2026-08": [
+     16,
+     339,
+     1
+    ],
+    "2026-06": [
+     511,
+     0,
+     3
+    ]
+   }
+  },
+  "duneyou/dune-assets": {
+   "fetchedAt": "2026-10-17T00:55:26.731Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2026-08": [
+     708,
+     0,
+     1
+    ]
+   }
+  },
+  "duneyou/dune-extensions": {
+   "fetchedAt": "2026-10-17T00:55:25.724Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2026-08": [
+     395,
+     0,
+     1
+    ]
+   }
+  },
+  "duneyou/dune-fastlane": {
+   "fetchedAt": "2026-10-17T00:55:26.039Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2026-08": [
+     847,
+     445,
+     8
+    ]
+   }
+  },
+  "duneyou/dune-ide": {
+   "fetchedAt": "2026-10-17T00:55:29.075Z",
+   "source": "git",
+   "status": 200,
+   "total": 750,
+   "months": {
+    "2026-10": [
+     28983,
+     7275,
+     117
+    ],
+    "2026-09": [
+     9000,
+     1985,
+     36
+    ],
+    "2026-08": [
+     19004,
+     6354,
+     79
+    ],
+    "2026-07": [
+     62458,
+     17018,
+     408
+    ],
+    "2026-06": [
+     81542,
+     39669,
+     89
+    ],
+    "2026-05": [
+     27248,
+     13519,
+     19
+    ],
+    "2026-04": [
+     6000,
+     323,
+     2
+    ]
+   }
+  },
+  "duneyou/dune-ide-old": {
+   "fetchedAt": "2026-10-17T00:55:27.805Z",
+   "source": "git",
+   "status": 200,
+   "total": 148,
+   "months": {
+    "2026-07": [
+     9225,
+     5538,
+     38
+    ],
+    "2026-06": [
+     81542,
+     39673,
+     89
+    ],
+    "2026-05": [
+     27260,
+     13519,
+     19
+    ],
+    "2026-04": [
+     6000,
+     323,
+     2
+    ]
+   }
+  },
+  "duneyou/dune-web": {
+   "fetchedAt": "2026-10-17T00:55:26.341Z",
+   "source": "git",
+   "status": 200,
+   "total": 33,
+   "months": {
+    "2026-10": [
+     4417,
+     679,
+     26
+    ],
+    "2026-08": [
+     6056,
+     1188,
+     7
+    ]
+   }
+  },
+  "duneyou/homebrew-dune": {
+   "fetchedAt": "2026-10-17T00:55:25.921Z",
+   "source": "git",
+   "status": 200,
+   "total": 27,
+   "months": {
+    "2026-08": [
+     195,
+     136,
+     5
+    ],
+    "2026-06": [
+     389,
+     15,
+     2
+    ]
+   }
+  },
+  "elioarmato/sunnyswap": {
+   "fetchedAt": "2026-10-17T00:55:29.392Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "filecoin-project/lotus": {
+   "fetchedAt": "2026-10-17T00:55:55.083Z",
+   "source": "git",
+   "status": 200,
+   "total": 16818,
+   "months": {}
+  },
+  "getpopcraft/eps-io": {
+   "fetchedAt": "2026-10-17T00:55:29.976Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2026-09": [
+     3034,
+     32,
+     3
+    ]
+   }
+  },
+  "getpopcraft/examples": {
+   "fetchedAt": "2026-10-17T00:55:29.913Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2026-10": [
+     8956,
+     1295,
+     8
+    ]
+   }
+  },
+  "getpopcraft/homebrew-popcraft": {
+   "fetchedAt": "2026-10-17T00:55:29.732Z",
+   "source": "git",
+   "status": 200,
+   "total": 96,
+   "months": {
+    "2026-10": [
+     241,
+     30,
+     4
+    ]
+   }
+  },
+  "getpopcraft/illustrator-io": {
+   "fetchedAt": "2026-10-17T00:55:30.037Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2026-09": [
+     2950,
+     0,
+     1
+    ]
+   }
+  },
+  "getpopcraft/plugins": {
+   "fetchedAt": "2026-10-17T00:55:30.067Z",
+   "source": "git",
+   "status": 200,
+   "total": 28,
+   "months": {
+    "2026-10": [
+     916,
+     31,
+     11
+    ],
+    "2026-09": [
+     5533,
+     476,
+     10
+    ]
+   }
+  },
+  "getpopcraft/popcraft": {
+   "fetchedAt": "2026-10-17T00:55:29.889Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2026-09": [
+     135,
+     3,
+     3
+    ]
+   }
+  },
+  "getpopcraft/popcraft-fastlane": {
+   "fetchedAt": "2026-10-17T00:55:56.227Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2026-09": [
+     1332,
+     2,
+     7
+    ]
+   }
+  },
+  "getpopcraft/popprint": {
+   "fetchedAt": "2026-10-17T00:55:56.341Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2026-09": [
+     4216,
+     126,
+     2
+    ]
+   }
+  },
+  "getpopcraft/publisher-import": {
+   "fetchedAt": "2026-10-17T00:55:56.359Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {
+    "2026-09": [
+     1756,
+     95,
+     1
+    ]
+   }
+  },
+  "hyperyai/hypery": {
+   "fetchedAt": "2026-10-17T00:56:05.460Z",
+   "source": "git",
+   "status": 200,
+   "total": 627,
+   "months": {
+    "2026-10": [
+     82480,
+     21125,
+     170
+    ],
+    "2026-09": [
+     15183,
+     1973,
+     41
+    ],
+    "2026-08": [
+     7334,
+     1355,
+     11
+    ],
+    "2026-07": [
+     38566,
+     13592,
+     146
+    ],
+    "2026-06": [
+     12132,
+     5523,
+     40
+    ],
+    "2026-05": [
+     2106,
+     79,
+     2
+    ],
+    "2026-04": [
+     3000,
+     3000,
+     1
+    ],
+    "2025-11": [
+     54157,
+     11995,
+     59
+    ],
+    "2025-10": [
+     121953,
+     27682,
+     149
+    ],
+    "2025-08": [
+     7563,
+     3212,
+     8
+    ]
+   }
+  },
+  "hyperyai/hypery-examples": {
+   "fetchedAt": "2026-10-17T00:55:56.286Z",
+   "source": "git",
+   "status": 200,
+   "total": 14,
+   "months": {
+    "2026-10": [
+     1425,
+     1095,
+     1
+    ],
+    "2026-07": [
+     3827,
+     2407,
+     13
+    ]
+   }
+  },
+  "hyperyai/hypery-sdk": {
+   "fetchedAt": "2026-10-17T00:55:56.375Z",
+   "source": "git",
+   "status": 200,
+   "total": 34,
+   "months": {
+    "2026-10": [
+     6609,
+     2648,
+     8
+    ],
+    "2026-09": [
+     4157,
+     1248,
+     9
+    ],
+    "2026-07": [
+     3319,
+     259,
+     11
+    ]
+   }
+  },
+  "kidadmit/api": {
+   "fetchedAt": "2026-10-17T00:55:55.738Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "kidadmit/frontend": {
+   "fetchedAt": "2026-10-17T00:57:02.490Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "knoeone/ai-gateway-hub-landing": {
+   "fetchedAt": "2026-10-17T00:57:02.931Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2025-11": [
+     27,
+     54,
+     2
+    ],
+    "2025-10": [
+     1353,
+     0,
+     1
+    ]
+   }
+  },
+  "knoeone/beerplease": {
+   "fetchedAt": "2026-10-17T00:57:03.131Z",
+   "source": "git",
+   "status": 200,
+   "total": 27,
+   "months": {
+    "2012-05": [
+     5463,
+     1286,
+     27
+    ]
+   }
+  },
+  "knoeone/blankbox": {
+   "fetchedAt": "2026-10-17T00:57:03.072Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-11": [
+     3000,
+     209,
+     1
+    ],
+    "2017-10": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "knoeone/bovanova": {
+   "fetchedAt": "2026-10-17T00:57:03.458Z",
+   "source": "git",
+   "status": 200,
+   "total": 58,
+   "months": {
+    "2026-10": [
+     31524,
+     3604,
+     50
+    ],
+    "2026-09": [
+     16465,
+     1706,
+     8
+    ]
+   }
+  },
+  "knoeone/chuchulu": {
+   "fetchedAt": "2026-10-17T00:57:03.212Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2026-09": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "knoeone/colos.io": {
+   "fetchedAt": "2026-10-17T00:57:03.831Z",
+   "source": "git",
+   "status": 200,
+   "total": 54,
+   "months": {
+    "2015-09": [
+     6009,
+     9000,
+     3
+    ],
+    "2014-02": [
+     3000,
+     1,
+     1
+    ],
+    "2014-01": [
+     6,
+     4,
+     1
+    ],
+    "2013-12": [
+     18210,
+     9933,
+     49
+    ]
+   }
+  },
+  "knoeone/diet": {
+   "fetchedAt": "2026-10-17T00:57:04.585Z",
+   "source": "git",
+   "status": 200,
+   "total": 41,
+   "months": {
+    "2017-11": [
+     15046,
+     2102,
+     41
+    ]
+   }
+  },
+  "knoeone/diet-server": {
+   "fetchedAt": "2026-10-17T00:57:05.244Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-11": [
+     352,
+     5,
+     2
+    ]
+   }
+  },
+  "knoeone/droplet": {
+   "fetchedAt": "2026-10-17T00:57:07.132Z",
+   "source": "git",
+   "status": 200,
+   "total": 26,
+   "months": {
+    "2012-05": [
+     941,
+     243,
+     11
+    ],
+    "2012-04": [
+     7532,
+     6207,
+     15
+    ]
+   }
+  },
+  "knoeone/droplet-api": {
+   "fetchedAt": "2026-10-17T00:57:05.546Z",
+   "source": "git",
+   "status": 200,
+   "total": 10,
+   "months": {
+    "2013-03": [
+     4323,
+     4042,
+     10
+    ]
+   }
+  },
+  "knoeone/droplet-app": {
+   "fetchedAt": "2026-10-17T00:57:06.022Z",
+   "source": "git",
+   "status": 200,
+   "total": 26,
+   "months": {
+    "2013-04": [
+     52,
+     22,
+     1
+    ],
+    "2013-03": [
+     9554,
+     1708,
+     25
+    ]
+   }
+  },
+  "knoeone/droplet-web": {
+   "fetchedAt": "2026-10-17T00:57:07.598Z",
+   "source": "git",
+   "status": 200,
+   "total": 13,
+   "months": {
+    "2012-05": [
+     75,
+     15,
+     2
+    ],
+    "2012-04": [
+     3552,
+     420,
+     11
+    ]
+   }
+  },
+  "knoeone/e338": {
+   "fetchedAt": "2026-10-17T00:57:11.529Z",
+   "source": "git",
+   "status": 200,
+   "total": 24,
+   "months": {
+    "2011-09": [
+     593,
+     462,
+     3
+    ],
+    "2011-04": [
+     4147,
+     5841,
+     3
+    ],
+    "2011-02": [
+     3000,
+     0,
+     1
+    ],
+    "2010-10": [
+     3000,
+     3000,
+     1
+    ],
+    "2010-05": [
+     9196,
+     702,
+     16
+    ]
+   }
+  },
+  "knoeone/expo-ai-images": {
+   "fetchedAt": "2026-10-17T00:57:05.700Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2023-10": [
+     531,
+     120,
+     4
+    ]
+   }
+  },
+  "knoeone/expo-ai-images-router": {
+   "fetchedAt": "2026-10-17T00:57:12.810Z",
+   "source": "git",
+   "status": 200,
+   "total": 21,
+   "months": {
+    "2023-10": [
+     3596,
+     1279,
+     21
+    ]
+   }
+  },
+  "knoeone/functionalprototype-game": {
+   "fetchedAt": "2026-10-17T00:57:18.765Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2019-11": [
+     73,
+     1687,
+     1
+    ],
+    "2019-10": [
+     3002,
+     0,
+     2
+    ]
+   }
+  },
+  "knoeone/gamewiz": {
+   "fetchedAt": "2026-10-17T00:57:13.897Z",
+   "source": "git",
+   "status": 200,
+   "total": 64,
+   "months": {
+    "2026-09": [
+     40241,
+     5911,
+     64
+    ]
+   }
+  },
+  "knoeone/give-mobi": {
+   "fetchedAt": "2026-10-17T00:57:27.892Z",
+   "source": "git",
+   "status": 200,
+   "total": 576,
+   "months": {
+    "2020-03": [
+     303,
+     303,
+     2
+    ],
+    "2016-10": [
+     141,
+     174,
+     1
+    ],
+    "2015-08": [
+     48,
+     2,
+     4
+    ],
+    "2015-07": [
+     3741,
+     603,
+     48
+    ],
+    "2015-02": [
+     3,
+     2,
+     1
+    ],
+    "2014-05": [
+     54,
+     50,
+     3
+    ],
+    "2014-04": [
+     44,
+     14,
+     2
+    ],
+    "2013-08": [
+     5,
+     4,
+     3
+    ],
+    "2013-07": [
+     8394,
+     303,
+     9
+    ],
+    "2013-06": [
+     15,
+     9,
+     2
+    ],
+    "2013-05": [
+     38,
+     20,
+     2
+    ],
+    "2012-10": [
+     1181,
+     82,
+     2
+    ],
+    "2012-09": [
+     23,
+     18,
+     1
+    ],
+    "2012-05": [
+     136,
+     10,
+     4
+    ],
+    "2012-04": [
+     782,
+     50,
+     2
+    ],
+    "2012-02": [
+     418,
+     61,
+     13
+    ],
+    "2012-01": [
+     3558,
+     3082,
+     7
+    ],
+    "2011-12": [
+     291,
+     9,
+     6
+    ],
+    "2011-10": [
+     39,
+     5,
+     2
+    ],
+    "2011-09": [
+     339,
+     49,
+     9
+    ],
+    "2011-08": [
+     4156,
+     5244,
+     35
+    ],
+    "2011-07": [
+     82,
+     23,
+     1
+    ],
+    "2011-05": [
+     9,
+     9,
+     1
+    ],
+    "2011-04": [
+     190,
+     48,
+     9
+    ],
+    "2011-03": [
+     5411,
+     2653,
+     124
+    ],
+    "2011-02": [
+     16090,
+     5670,
+     134
+    ],
+    "2011-01": [
+     8035,
+     8769,
+     40
+    ]
+   }
+  },
+  "knoeone/give-mobi-content": {
+   "fetchedAt": "2026-10-17T00:57:13.711Z",
+   "source": "git",
+   "status": 200,
+   "total": 27,
+   "months": {
+    "2011-03": [
+     0,
+     0,
+     2
+    ],
+    "2011-02": [
+     1,
+     0,
+     10
+    ]
+   }
+  },
+  "knoeone/give-next": {
+   "fetchedAt": "2026-10-17T00:57:13.906Z",
+   "source": "git",
+   "status": 200,
+   "total": 37,
+   "months": {
+    "2020-03": [
+     12953,
+     4640,
+     37
+    ]
+   }
+  },
+  "knoeone/haunted-scraper": {
+   "fetchedAt": "2026-10-17T00:57:13.479Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2015-12": [
+     166,
+     12,
+     3
+    ]
+   }
+  },
+  "knoeone/hosts": {
+   "fetchedAt": "2026-10-17T00:57:13.830Z",
+   "source": "git",
+   "status": 200,
+   "total": 15,
+   "months": {
+    "2017-01": [
+     333,
+     96,
+     3
+    ],
+    "2016-12": [
+     2013,
+     214,
+     12
+    ]
+   }
+  },
+  "knoeone/imwinning.ai": {
+   "fetchedAt": "2026-10-17T00:57:13.969Z",
+   "source": "git",
+   "status": 200,
+   "total": 16,
+   "months": {
+    "2026-03": [
+     14031,
+     2825,
+     16
+    ]
+   }
+  },
+  "knoeone/ionic-go-maps": {
+   "fetchedAt": "2026-10-17T00:57:29.289Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-01": [
+     3086,
+     40,
+     2
+    ]
+   }
+  },
+  "knoeone/ionic-video-chat": {
+   "fetchedAt": "2026-10-17T00:57:29.975Z",
+   "source": "git",
+   "status": 200,
+   "total": 69,
+   "months": {
+    "2017-11": [
+     4,
+     93,
+     1
+    ],
+    "2017-01": [
+     17710,
+     5012,
+     68
+    ]
+   }
+  },
+  "knoeone/ionic-video-chat-server": {
+   "fetchedAt": "2026-10-17T00:57:28.996Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2017-02": [
+     446,
+     306,
+     7
+    ],
+    "2017-01": [
+     540,
+     0,
+     1
+    ]
+   }
+  },
+  "knoeone/ionic-video-chat-support": {
+   "fetchedAt": "2026-10-17T00:57:28.514Z",
+   "source": "git",
+   "status": 200,
+   "total": 10,
+   "months": {
+    "2017-11": [
+     5,
+     3,
+     4
+    ],
+    "2017-02": [
+     34,
+     5,
+     5
+    ]
+   }
+  },
+  "knoeone/ionic-video-chat-v2": {
+   "fetchedAt": "2026-10-17T00:57:29.821Z",
+   "source": "git",
+   "status": 200,
+   "total": 92,
+   "months": {
+    "2017-11": [
+     429,
+     1763,
+     6
+    ],
+    "2017-06": [
+     1,
+     1,
+     1
+    ],
+    "2017-02": [
+     5191,
+     1050,
+     48
+    ],
+    "2017-01": [
+     5940,
+     1932,
+     37
+    ]
+   }
+  },
+  "knoeone/ionic-video-chat-web": {
+   "fetchedAt": "2026-10-17T00:57:28.682Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2017-11": [
+     1058,
+     5,
+     7
+    ]
+   }
+  },
+  "knoeone/isuck-widget": {
+   "fetchedAt": "2026-10-17T00:57:28.873Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2012-05": [
+     2936,
+     11,
+     3
+    ]
+   }
+  },
+  "knoeone/juryoku": {
+   "fetchedAt": "2026-10-17T00:57:33.715Z",
+   "source": "git",
+   "status": 200,
+   "total": 135,
+   "months": {
+    "2017-10": [
+     210,
+     0,
+     1
+    ],
+    "2017-09": [
+     9781,
+     11785,
+     58
+    ],
+    "2017-08": [
+     2224,
+     1715,
+     17
+    ],
+    "2016-05": [
+     311,
+     176,
+     1
+    ],
+    "2015-11": [
+     156,
+     39,
+     2
+    ],
+    "2015-10": [
+     23548,
+     13063,
+     49
+    ],
+    "2014-07": [
+     3170,
+     1088,
+     2
+    ],
+    "2014-06": [
+     3898,
+     554,
+     5
+    ]
+   }
+  },
+  "knoeone/juryoku-node": {
+   "fetchedAt": "2026-10-17T00:57:34.437Z",
+   "source": "git",
+   "status": 200,
+   "total": 29,
+   "months": {
+    "2017-11": [
+     3,
+     4,
+     1
+    ],
+    "2017-10": [
+     220,
+     27,
+     1
+    ],
+    "2017-09": [
+     1338,
+     263,
+     25
+    ],
+    "2017-08": [
+     199,
+     6,
+     2
+    ]
+   }
+  },
+  "knoeone/juryoku-web": {
+   "fetchedAt": "2026-10-17T00:57:34.562Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2015-10": [
+     181,
+     0,
+     1
+    ]
+   }
+  },
+  "knoeone/karma": {
+   "fetchedAt": "2026-10-17T00:57:35.126Z",
+   "source": "git",
+   "status": 200,
+   "total": 158,
+   "months": {
+    "2016-05": [
+     2088,
+     2237,
+     3
+    ],
+    "2016-03": [
+     636,
+     227,
+     28
+    ],
+    "2016-02": [
+     5486,
+     1638,
+     125
+    ]
+   }
+  },
+  "knoeone/knoeone": {
+   "fetchedAt": "2026-10-17T00:57:35.228Z",
+   "source": "git",
+   "status": 200,
+   "total": 40,
+   "months": {
+    "2023-03": [
+     567,
+     371,
+     24
+    ],
+    "2023-02": [
+     3538,
+     165,
+     16
+    ]
+   }
+  },
+  "knoeone/knoeone-ai": {
+   "fetchedAt": "2026-10-17T00:57:34.612Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2023-11": [
+     1,
+     0,
+     1
+    ],
+    "2023-10": [
+     770,
+     423,
+     4
+    ]
+   }
+  },
+  "knoeone/knoeone-brand": {
+   "fetchedAt": "2026-10-17T00:57:38.675Z",
+   "source": "git",
+   "status": 200,
+   "total": 40,
+   "months": {
+    "2026-10": [
+     11004,
+     1775,
+     40
+    ]
+   }
+  },
+  "knoeone/knoeone-landing": {
+   "fetchedAt": "2026-10-17T00:57:34.732Z",
+   "source": "git",
+   "status": 200,
+   "total": 10,
+   "months": {
+    "2023-10": [
+     201,
+     5,
+     10
+    ]
+   }
+  },
+  "knoeone/moo": {
+   "fetchedAt": "2026-10-17T00:57:34.898Z",
+   "source": "git",
+   "status": 200,
+   "total": 47,
+   "months": {
+    "2026-10": [
+     38476,
+     15999,
+     47
+    ]
+   }
+  },
+  "knoeone/moonbase": {
+   "fetchedAt": "2026-10-17T00:57:39.552Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2016-08": [
+     1870,
+     333,
+     3
+    ]
+   }
+  },
+  "knoeone/moonshyne-api": {
+   "fetchedAt": "2026-10-17T00:57:39.769Z",
+   "source": "git",
+   "status": 200,
+   "total": 74,
+   "months": {
+    "2017-06": [
+     378,
+     184,
+     14
+    ],
+    "2017-05": [
+     1756,
+     554,
+     45
+    ],
+    "2017-04": [
+     623,
+     81,
+     11
+    ],
+    "2017-03": [
+     297,
+     25,
+     4
+    ]
+   }
+  },
+  "knoeone/moonshyne-assets": {
+   "fetchedAt": "2026-10-17T00:57:41.040Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2017-03": [
+     54,
+     0,
+     1
+    ]
+   }
+  },
+  "knoeone/moonshyne-native": {
+   "fetchedAt": "2026-10-17T00:57:40.147Z",
+   "source": "git",
+   "status": 200,
+   "total": 101,
+   "months": {
+    "2017-06": [
+     1058,
+     497,
+     19
+    ],
+    "2017-05": [
+     4133,
+     1566,
+     50
+    ],
+    "2017-04": [
+     1091,
+     367,
+     14
+    ],
+    "2017-03": [
+     5588,
+     528,
+     18
+    ]
+   }
+  },
+  "knoeone/moonshyne-socket": {
+   "fetchedAt": "2026-10-17T00:57:39.575Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2017-06": [
+     3,
+     0,
+     1
+    ],
+    "2017-05": [
+     212,
+     54,
+     7
+    ]
+   }
+  },
+  "knoeone/moonshyne.co": {
+   "fetchedAt": "2026-10-17T00:57:40.117Z",
+   "source": "git",
+   "status": 200,
+   "total": 15,
+   "months": {
+    "2017-03": [
+     482,
+     42,
+     15
+    ]
+   }
+  },
+  "knoeone/mootropic": {
+   "fetchedAt": "2026-10-17T00:57:43.356Z",
+   "source": "git",
+   "status": 200,
+   "total": 19,
+   "months": {
+    "2026-10": [
+     6639,
+     665,
+     19
+    ]
+   }
+  },
+  "knoeone/mousemingle-native": {
+   "fetchedAt": "2026-10-17T00:57:39.673Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-02": [
+     211,
+     53,
+     2
+    ]
+   }
+  },
+  "knoeone/mud": {
+   "fetchedAt": "2026-10-17T00:57:44.340Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2023-12": [
+     3442,
+     1,
+     2
+    ]
+   }
+  },
+  "knoeone/nanana-app": {
+   "fetchedAt": "2026-10-17T00:57:46.585Z",
+   "source": "git",
+   "status": 200,
+   "total": 311,
+   "months": {
+    "2024-01": [
+     1220,
+     3965,
+     8
+    ],
+    "2023-11": [
+     16115,
+     11037,
+     130
+    ],
+    "2023-10": [
+     28085,
+     11729,
+     173
+    ]
+   }
+  },
+  "knoeone/nanana-web": {
+   "fetchedAt": "2026-10-17T00:57:44.634Z",
+   "source": "git",
+   "status": 200,
+   "total": 176,
+   "months": {
+    "2023-11": [
+     3898,
+     2375,
+     99
+    ],
+    "2023-10": [
+     4408,
+     1851,
+     77
+    ]
+   }
+  },
+  "knoeone/next-ai-images": {
+   "fetchedAt": "2026-10-17T00:57:44.513Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2023-10": [
+     810,
+     66,
+     5
+    ]
+   }
+  },
+  "knoeone/next-social": {
+   "fetchedAt": "2026-10-17T00:57:44.546Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2023-10": [
+     589,
+     4,
+     2
+    ]
+   }
+  },
+  "knoeone/nihmbus": {
+   "fetchedAt": "2026-10-17T00:57:46.946Z",
+   "source": "git",
+   "status": 200,
+   "total": 240,
+   "months": {
+    "2026-10": [
+     26468,
+     12232,
+     55
+    ],
+    "2026-09": [
+     221,
+     55,
+     3
+    ],
+    "2026-07": [
+     18028,
+     5618,
+     65
+    ],
+    "2026-06": [
+     31524,
+     4729,
+     16
+    ],
+    "2026-05": [
+     106023,
+     32863,
+     101
+    ]
+   }
+  },
+  "knoeone/nihmbus-extension": {
+   "fetchedAt": "2026-10-17T00:57:44.183Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2026-10": [
+     2080,
+     160,
+     5
+    ]
+   }
+  },
+  "knoeone/nova": {
+   "fetchedAt": "2026-10-17T00:57:46.453Z",
+   "source": "git",
+   "status": 200,
+   "total": 92,
+   "months": {
+    "2016-12": [
+     18852,
+     1469,
+     92
+    ]
+   }
+  },
+  "knoeone/popcraft-desktop": {
+   "fetchedAt": "2026-10-17T00:57:49.835Z",
+   "source": "git",
+   "status": 200,
+   "total": 57,
+   "months": {
+    "2026-10": [
+     1244,
+     139,
+     21
+    ],
+    "2026-09": [
+     7036,
+     442,
+     36
+    ]
+   }
+  },
+  "knoeone/pr-test": {
+   "fetchedAt": "2026-10-17T00:57:47.877Z",
+   "source": "git",
+   "status": 200,
+   "total": 109,
+   "months": {
+    "2023-12": [
+     102,
+     66,
+     6
+    ],
+    "2023-11": [
+     1235,
+     447,
+     103
+    ]
+   }
+  },
+  "knoeone/puppy-api": {
+   "fetchedAt": "2026-10-17T00:57:47.813Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2018-11": [
+     351,
+     0,
+     1
+    ]
+   }
+  },
+  "knoeone/react-video-chat": {
+   "fetchedAt": "2026-10-17T00:57:53.753Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2019-08": [
+     2846,
+     22,
+     3
+    ]
+   }
+  },
+  "knoeone/regpuppy": {
+   "fetchedAt": "2026-10-17T00:57:47.982Z",
+   "source": "git",
+   "status": 200,
+   "total": 45,
+   "months": {
+    "2014-03": [
+     5131,
+     4924,
+     9
+    ],
+    "2011-08": [
+     10591,
+     1777,
+     36
+    ]
+   }
+  },
+  "knoeone/schlop.ai-v0": {
+   "fetchedAt": "2026-10-17T00:57:47.907Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2026-01": [
+     1164,
+     0,
+     1
+    ]
+   }
+  },
+  "knoeone/shirt-app-expo": {
+   "fetchedAt": "2026-10-17T00:57:48.100Z",
+   "source": "git",
+   "status": 200,
+   "total": 30,
+   "months": {
+    "2018-09": [
+     1733,
+     431,
+     7
+    ],
+    "2018-05": [
+     1752,
+     932,
+     17
+    ],
+    "2018-04": [
+     786,
+     361,
+     6
+    ]
+   }
+  },
+  "knoeone/soundsetr": {
+   "fetchedAt": "2026-10-17T00:57:48.662Z",
+   "source": "git",
+   "status": 200,
+   "total": 72,
+   "months": {
+    "2023-12": [
+     961,
+     839,
+     20
+    ],
+    "2023-11": [
+     8713,
+     2196,
+     52
+    ]
+   }
+  },
+  "knoeone/soundsetr-auth-edge": {
+   "fetchedAt": "2026-10-17T00:57:54.477Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2023-11": [
+     49,
+     4,
+     4
+    ]
+   }
+  },
+  "knoeone/soundsetr-soundsets": {
+   "fetchedAt": "2026-10-17T00:57:54.883Z",
+   "source": "git",
+   "status": 200,
+   "total": 19,
+   "months": {
+    "2023-12": [
+     166,
+     55,
+     12
+    ],
+    "2023-11": [
+     368,
+     3,
+     7
+    ]
+   }
+  },
+  "knoeone/soundsetr.com": {
+   "fetchedAt": "2026-10-17T00:57:54.516Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2023-12": [
+     188,
+     14,
+     4
+    ]
+   }
+  },
+  "knoeone/space-core": {
+   "fetchedAt": "2026-10-17T00:57:54.813Z",
+   "source": "git",
+   "status": 200,
+   "total": 17,
+   "months": {
+    "2026-02": [
+     10772,
+     759,
+     17
+    ]
+   }
+  },
+  "knoeone/tish-egui": {
+   "fetchedAt": "2026-10-17T00:57:54.649Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2026-04": [
+     42,
+     13,
+     1
+    ],
+    "2026-03": [
+     700,
+     14,
+     2
+    ]
+   }
+  },
+  "knoeone/tissue-nexpo": {
+   "fetchedAt": "2026-10-17T00:57:55.464Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2020-03": [
+     3456,
+     73,
+     5
+    ]
+   }
+  },
+  "knoeone/tmaui": {
+   "fetchedAt": "2026-10-17T00:58:00.375Z",
+   "source": "git",
+   "status": 200,
+   "total": 18,
+   "months": {
+    "2014-03": [
+     220,
+     43,
+     8
+    ],
+    "2012-06": [
+     2,
+     3,
+     1
+    ],
+    "2012-05": [
+     3151,
+     473,
+     5
+    ],
+    "2012-03": [
+     342,
+     18,
+     4
+    ]
+   }
+  },
+  "knoeone/ublue-os-template": {
+   "fetchedAt": "2026-10-17T00:57:54.543Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2025-04": [
+     1219,
+     3,
+     3
+    ]
+   }
+  },
+  "knoeone/wear3": {
+   "fetchedAt": "2026-10-17T00:58:01.188Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2023-09": [
+     801,
+     146,
+     2
+    ]
+   }
+  },
+  "knoeone/weather-app": {
+   "fetchedAt": "2026-10-17T00:58:01.515Z",
+   "source": "git",
+   "status": 200,
+   "total": 20,
+   "months": {
+    "2017-11": [
+     10449,
+     813,
+     20
+    ]
+   }
+  },
+  "knoeone/weather-server": {
+   "fetchedAt": "2026-10-17T00:58:01.261Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2017-11": [
+     626,
+     156,
+     4
+    ]
+   }
+  },
+  "knoeone/wowstat-web": {
+   "fetchedAt": "2026-10-17T00:58:01.451Z",
+   "source": "git",
+   "status": 200,
+   "total": 10,
+   "months": {
+    "2012-04": [
+     1063,
+     623,
+     10
+    ]
+   }
+  },
+  "knoeone/zectre-cli": {
+   "fetchedAt": "2026-10-17T00:58:01.468Z",
+   "source": "git",
+   "status": 200,
+   "total": 15,
+   "months": {
+    "2026-03": [
+     2245,
+     751,
+     14
+    ],
+    "2026-02": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "knoeone/zectre-desktop": {
+   "fetchedAt": "2026-10-17T00:58:01.494Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2026-04": [
+     521,
+     8,
+     2
+    ]
+   }
+  },
+  "knoeone/zectre-platform": {
+   "fetchedAt": "2026-10-17T00:58:01.920Z",
+   "source": "git",
+   "status": 200,
+   "total": 128,
+   "months": {
+    "2026-10": [
+     24639,
+     2773,
+     53
+    ],
+    "2026-04": [
+     979,
+     42,
+     5
+    ],
+    "2026-03": [
+     28578,
+     6398,
+     67
+    ],
+    "2026-02": [
+     5993,
+     910,
+     3
+    ]
+   }
+  },
+  "knoeone/zectre-web": {
+   "fetchedAt": "2026-10-17T00:59:14.776Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2026-04": [
+     19,
+     32,
+     2
+    ],
+    "2026-03": [
+     6095,
+     650,
+     7
+    ]
+   }
+  },
+  "lumapictures/colaby-bb": {
+   "fetchedAt": "2026-10-17T00:59:14.333Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "lumapictures/ftrack_deliv_matrix": {
+   "fetchedAt": "2026-10-17T00:59:14.869Z",
+   "source": "git",
+   "status": 200,
+   "total": 188,
+   "months": {
+    "2017-05": [
+     3047,
+     26,
+     15
+    ],
+    "2017-04": [
+     238,
+     65,
+     9
+    ],
+    "2017-03": [
+     426,
+     219,
+     7
+    ],
+    "2016-09": [
+     886,
+     295,
+     29
+    ],
+    "2016-07": [
+     15,
+     4,
+     1
+    ],
+    "2016-06": [
+     849,
+     165,
+     19
+    ],
+    "2016-05": [
+     25,
+     9,
+     2
+    ],
+    "2016-04": [
+     246,
+     61,
+     10
+    ],
+    "2016-03": [
+     682,
+     243,
+     37
+    ],
+    "2016-02": [
+     2053,
+     656,
+     37
+    ]
+   }
+  },
+  "lumapictures/luma-web": {
+   "fetchedAt": "2026-10-17T00:59:14.427Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "lumapictures/lumanukegizmos": {
+   "fetchedAt": "2026-10-17T00:59:14.622Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {
+    "2011-02": [
+     3093,
+     0,
+     2
+    ]
+   }
+  },
+  "moomoi/.github": {
+   "fetchedAt": "2026-10-17T00:59:14.839Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {
+    "2026-10": [
+     651,
+     42,
+     6
+    ]
+   }
+  },
+  "moomoi/homebrew-moo": {
+   "fetchedAt": "2026-10-17T00:59:14.613Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {
+    "2026-10": [
+     177,
+     0,
+     1
+    ]
+   }
+  },
+  "moomoi/moo": {
+   "fetchedAt": "2026-10-17T00:59:14.917Z",
+   "source": "git",
+   "status": 200,
+   "total": 60,
+   "months": {
+    "2026-10": [
+     44472,
+     18820,
+     60
+    ]
+   }
+  },
+  "moomoi/plugins": {
+   "fetchedAt": "2026-10-17T00:59:15.589Z",
+   "source": "git",
+   "status": 200,
+   "total": 10,
+   "months": {
+    "2026-10": [
+     4221,
+     3022,
+     10
+    ]
+   }
+  },
+  "moonshyne/assets": {
+   "fetchedAt": "2026-10-17T00:59:17.666Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2017-03": [
+     54,
+     0,
+     1
+    ]
+   }
+  },
+  "obw/wenzelme": {
+   "fetchedAt": "2026-10-17T00:59:15.256Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "piffoundation/payitforward": {
+   "fetchedAt": "2026-10-17T00:59:15.733Z",
+   "source": "git",
+   "status": 200,
+   "total": 78,
+   "months": {
+    "2025-01": [
+     5727,
+     1581,
+     78
+    ]
+   }
+  },
+  "samsung-next-portal/samsung-next-api": {
+   "fetchedAt": "2026-10-17T00:59:15.289Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "samsung-next-portal/samsung-next-site": {
+   "fetchedAt": "2026-10-17T00:59:15.315Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "schlopai/canvasandpine": {
+   "fetchedAt": "2026-10-17T01:00:07.055Z",
+   "source": "git",
+   "status": 200,
+   "total": 63,
+   "months": {
+    "2026-05": [
+     170644,
+     160833,
+     63
+    ]
+   }
+  },
+  "schlopai/card-gba": {
+   "fetchedAt": "2026-10-17T00:59:17.177Z",
+   "source": "git",
+   "status": 200,
+   "total": 134,
+   "months": {
+    "2026-09": [
+     4797,
+     1466,
+     6
+    ],
+    "2026-08": [
+     52423,
+     11170,
+     127
+    ],
+    "2026-07": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "schlopai/chuggie": {
+   "fetchedAt": "2026-10-17T01:00:09.442Z",
+   "source": "git",
+   "status": 200,
+   "total": 55,
+   "months": {
+    "2026-09": [
+     708,
+     1,
+     3
+    ],
+    "2026-08": [
+     11574,
+     2805,
+     52
+    ]
+   }
+  },
+  "schlopai/chuggie-toolchain": {
+   "fetchedAt": "2026-10-17T01:00:07.790Z",
+   "source": "git",
+   "status": 200,
+   "total": 10,
+   "months": {
+    "2026-08": [
+     254,
+     82,
+     10
+    ]
+   }
+  },
+  "schlopai/chuggie.dev": {
+   "fetchedAt": "2026-10-17T01:00:08.092Z",
+   "source": "git",
+   "status": 200,
+   "total": 25,
+   "months": {
+    "2026-08": [
+     13063,
+     4805,
+     25
+    ]
+   }
+  },
+  "schlopai/drop-gba": {
+   "fetchedAt": "2026-10-17T01:00:08.824Z",
+   "source": "git",
+   "status": 200,
+   "total": 13,
+   "months": {
+    "2026-08": [
+     10513,
+     3565,
+     13
+    ]
+   }
+  },
+  "schlopai/getahead": {
+   "fetchedAt": "2026-10-17T01:00:08.908Z",
+   "source": "git",
+   "status": 200,
+   "total": 99,
+   "months": {
+    "2026-05": [
+     75236,
+     19527,
+     99
+    ]
+   }
+  },
+  "schlopai/pelago": {
+   "fetchedAt": "2026-10-17T01:00:08.849Z",
+   "source": "git",
+   "status": 200,
+   "total": 185,
+   "months": {
+    "2026-07": [
+     24,
+     8,
+     1
+    ],
+    "2026-05": [
+     158192,
+     59338,
+     184
+    ]
+   }
+  },
+  "schlopai/schlop.ai": {
+   "fetchedAt": "2026-10-17T01:00:08.333Z",
+   "source": "git",
+   "status": 200,
+   "total": 47,
+   "months": {
+    "2026-05": [
+     2217,
+     469,
+     4
+    ],
+    "2026-04": [
+     14469,
+     5161,
+     43
+    ]
+   }
+  },
+  "schlopai/spider-gwen-webgpu": {
+   "fetchedAt": "2026-10-17T01:00:09.324Z",
+   "source": "git",
+   "status": 200,
+   "total": 15,
+   "months": {
+    "2026-06": [
+     808,
+     306,
+     5
+    ],
+    "2026-05": [
+     3845,
+     488,
+     10
+    ]
+   }
+  },
+  "schlopai/tish-dark-matter": {
+   "fetchedAt": "2026-10-17T01:00:10.075Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2026-05": [
+     1310,
+     62,
+     9
+    ]
+   }
+  },
+  "schlopai/tish-gba": {
+   "fetchedAt": "2026-10-17T01:00:19.365Z",
+   "source": "git",
+   "status": 200,
+   "total": 529,
+   "months": {
+    "2026-08": [
+     331643,
+     115733,
+     421
+    ],
+    "2026-07": [
+     111020,
+     24791,
+     108
+    ]
+   }
+  },
+  "sciiio/.github": {
+   "fetchedAt": "2026-10-17T01:00:10.237Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2026-10": [
+     64,
+     0,
+     1
+    ]
+   }
+  },
+  "sciiio/homebrew-scii": {
+   "fetchedAt": "2026-10-17T01:00:10.069Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2026-10": [
+     160,
+     0,
+     1
+    ]
+   }
+  },
+  "sciiio/scii": {
+   "fetchedAt": "2026-10-17T01:00:10.853Z",
+   "source": "git",
+   "status": 200,
+   "total": 99,
+   "months": {
+    "2026-10": [
+     8063,
+     2223,
+     13
+    ],
+    "2026-08": [
+     1013,
+     1122,
+     1
+    ],
+    "2026-06": [
+     14458,
+     1676,
+     85
+    ]
+   }
+  },
+  "sciiio/scii-popcraft": {
+   "fetchedAt": "2026-10-17T01:00:10.188Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2026-10": [
+     673,
+     0,
+     1
+    ]
+   }
+  },
+  "sciiio/scii-releases": {
+   "fetchedAt": "2026-10-17T01:00:10.255Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2026-10": [
+     80,
+     9,
+     2
+    ]
+   }
+  },
+  "spacedevin/20x20": {
+   "fetchedAt": "2026-10-17T01:00:10.205Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2016-04": [
+     1224,
+     4,
+     3
+    ]
+   }
+  },
+  "spacedevin/CSSsprite": {
+   "fetchedAt": "2026-10-17T01:00:20.065Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2010-09": [
+     435,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/PHPPowerBrowse": {
+   "fetchedAt": "2026-10-17T01:00:19.992Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2012-04": [
+     518,
+     387,
+     1
+    ],
+    "2010-09": [
+     519,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/QuickControl": {
+   "fetchedAt": "2026-10-17T01:00:19.911Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2010-09": [
+     1535,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/Timeout": {
+   "fetchedAt": "2026-10-17T01:00:19.959Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2013-02": [
+     1,
+     1,
+     1
+    ],
+    "2012-11": [
+     335,
+     13,
+     6
+    ]
+   }
+  },
+  "spacedevin/aaaiii": {
+   "fetchedAt": "2026-10-17T01:00:20.413Z",
+   "source": "git",
+   "status": 200,
+   "total": 15,
+   "months": {
+    "2025-08": [
+     22937,
+     4525,
+     15
+    ]
+   }
+  },
+  "spacedevin/adventurefest": {
+   "fetchedAt": "2026-10-17T01:00:20.629Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2016-08": [
+     311,
+     0,
+     4
+    ]
+   }
+  },
+  "spacedevin/aigqlflow": {
+   "fetchedAt": "2026-10-17T01:00:20.286Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2025-08": [
+     6000,
+     0,
+     2
+    ]
+   }
+  },
+  "spacedevin/app-resgen": {
+   "fetchedAt": "2026-10-17T01:00:20.010Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2013-11": [
+     102,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/ascii-social": {
+   "fetchedAt": "2026-10-17T01:00:21.506Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2024-01": [
+     1075,
+     334,
+     2
+    ]
+   }
+  },
+  "spacedevin/asolitarymann": {
+   "fetchedAt": "2026-10-17T01:00:21.630Z",
+   "source": "git",
+   "status": 200,
+   "total": 52,
+   "months": {
+    "2016-07": [
+     0,
+     0,
+     2
+    ],
+    "2016-05": [
+     80,
+     34,
+     8
+    ],
+    "2016-03": [
+     0,
+     0,
+     1
+    ],
+    "2016-01": [
+     0,
+     0,
+     1
+    ],
+    "2015-12": [
+     1,
+     1,
+     1
+    ],
+    "2015-11": [
+     209,
+     87,
+     5
+    ],
+    "2015-10": [
+     3747,
+     709,
+     34
+    ]
+   }
+  },
+  "spacedevin/auto-content": {
+   "fetchedAt": "2026-10-17T01:00:21.438Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2025-09": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/awesome-tish": {
+   "fetchedAt": "2026-10-17T01:00:21.376Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2026-07": [
+     63,
+     1,
+     2
+    ]
+   }
+  },
+  "spacedevin/beerplease": {
+   "fetchedAt": "2026-10-17T01:00:21.391Z",
+   "source": "git",
+   "status": 200,
+   "total": 55,
+   "months": {
+    "2026-08": [
+     0,
+     0,
+     1
+    ],
+    "2021-06": [
+     0,
+     0,
+     1
+    ],
+    "2018-02": [
+     0,
+     0,
+     2
+    ],
+    "2018-01": [
+     0,
+     0,
+     5
+    ],
+    "2016-05": [
+     0,
+     0,
+     4
+    ],
+    "2016-02": [
+     0,
+     0,
+     1
+    ],
+    "2016-01": [
+     0,
+     0,
+     2
+    ],
+    "2015-12": [
+     2,
+     2,
+     14
+    ],
+    "2015-11": [
+     1826,
+     363,
+     25
+    ]
+   }
+  },
+  "spacedevin/benedict": {
+   "fetchedAt": "2026-10-17T01:00:21.558Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2025-06": [
+     3035,
+     29,
+     2
+    ]
+   }
+  },
+  "spacedevin/betapet": {
+   "fetchedAt": "2026-10-17T01:00:21.497Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2017-09": [
+     907,
+     26,
+     7
+    ]
+   }
+  },
+  "spacedevin/builder-swoosh-studio": {
+   "fetchedAt": "2026-10-17T01:00:21.727Z",
+   "source": "git",
+   "status": 200,
+   "total": 274,
+   "months": {
+    "2025-08": [
+     17932,
+     8006,
+     274
+    ]
+   }
+  },
+  "spacedevin/buildstep-php-mcrypt-fix": {
+   "fetchedAt": "2026-10-17T01:00:22.470Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2015-11": [
+     27,
+     13,
+     9
+    ]
+   }
+  },
+  "spacedevin/bullet-hell-dungeon": {
+   "fetchedAt": "2026-10-17T01:00:22.763Z",
+   "source": "git",
+   "status": 200,
+   "total": 57,
+   "months": {
+    "2026-01": [
+     28868,
+     5166,
+     51
+    ],
+    "2025-12": [
+     10881,
+     647,
+     6
+    ]
+   }
+  },
+  "spacedevin/cana": {
+   "fetchedAt": "2026-10-17T01:00:22.334Z",
+   "source": "git",
+   "status": 200,
+   "total": 48,
+   "months": {
+    "2016-01": [
+     3,
+     4,
+     3
+    ],
+    "2015-12": [
+     9,
+     9,
+     1
+    ],
+    "2015-11": [
+     3043,
+     713,
+     13
+    ],
+    "2012-05": [
+     67,
+     26,
+     6
+    ],
+    "2012-04": [
+     4284,
+     2765,
+     21
+    ],
+    "2012-03": [
+     3287,
+     30,
+     4
+    ]
+   }
+  },
+  "spacedevin/cana-colorblender": {
+   "fetchedAt": "2026-10-17T01:00:22.358Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2012-04": [
+     115,
+     0,
+     3
+    ]
+   }
+  },
+  "spacedevin/cana-emoji": {
+   "fetchedAt": "2026-10-17T01:00:22.537Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2012-04": [
+     2087,
+     0,
+     3
+    ]
+   }
+  },
+  "spacedevin/cana-facebook": {
+   "fetchedAt": "2026-10-17T01:00:22.575Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2012-04": [
+     866,
+     0,
+     3
+    ]
+   }
+  },
+  "spacedevin/cana-growl": {
+   "fetchedAt": "2026-10-17T01:00:22.425Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2012-04": [
+     94,
+     0,
+     3
+    ]
+   }
+  },
+  "spacedevin/cana-paypal": {
+   "fetchedAt": "2026-10-17T01:00:22.341Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2012-05": [
+     80,
+     4,
+     1
+    ],
+    "2012-04": [
+     114,
+     223,
+     3
+    ],
+    "2011-02": [
+     19,
+     15,
+     1
+    ],
+    "2010-11": [
+     20,
+     4,
+     1
+    ],
+    "2010-09": [
+     539,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/cana-sample": {
+   "fetchedAt": "2026-10-17T01:00:23.322Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2012-12": [
+     162,
+     0,
+     1
+    ],
+    "2012-11": [
+     3083,
+     1043,
+     3
+    ]
+   }
+  },
+  "spacedevin/cana-sitemap": {
+   "fetchedAt": "2026-10-17T01:00:23.311Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2012-04": [
+     66,
+     0,
+     3
+    ]
+   }
+  },
+  "spacedevin/cana-web": {
+   "fetchedAt": "2026-10-17T01:00:23.423Z",
+   "source": "git",
+   "status": 200,
+   "total": 23,
+   "months": {
+    "2023-04": [
+     15,
+     18,
+     3
+    ],
+    "2012-04": [
+     3,
+     3,
+     3
+    ],
+    "2012-03": [
+     3209,
+     61,
+     17
+    ]
+   }
+  },
+  "spacedevin/centrifuge-test": {
+   "fetchedAt": "2026-10-17T01:00:23.413Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2020-08": [
+     115,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/cheryl": {
+   "fetchedAt": "2026-10-17T01:00:23.544Z",
+   "source": "git",
+   "status": 200,
+   "total": 94,
+   "months": {
+    "2018-01": [
+     0,
+     6,
+     1
+    ],
+    "2017-11": [
+     6,
+     0,
+     1
+    ],
+    "2016-07": [
+     1,
+     0,
+     1
+    ],
+    "2016-06": [
+     6,
+     6,
+     1
+    ],
+    "2016-05": [
+     1506,
+     2113,
+     44
+    ],
+    "2014-10": [
+     17,
+     8,
+     2
+    ],
+    "2014-09": [
+     60,
+     0,
+     1
+    ],
+    "2013-12": [
+     7010,
+     3606,
+     43
+    ]
+   }
+  },
+  "spacedevin/chipforge": {
+   "fetchedAt": "2026-10-17T01:00:23.647Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2026-08": [
+     13938,
+     1762,
+     7
+    ]
+   }
+  },
+  "spacedevin/chug.dog": {
+   "fetchedAt": "2026-10-17T01:00:23.481Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-06": [
+     2,
+     0,
+     2
+    ]
+   }
+  },
+  "spacedevin/cloud-runtime-bench": {
+   "fetchedAt": "2026-10-17T01:00:23.563Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {
+    "2025-05": [
+     5496,
+     188,
+     6
+    ]
+   }
+  },
+  "spacedevin/colaby-fauna": {
+   "fetchedAt": "2026-10-17T01:00:24.544Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2021-04": [
+     1332,
+     569,
+     8
+    ]
+   }
+  },
+  "spacedevin/colos-web": {
+   "fetchedAt": "2026-10-17T01:00:24.246Z",
+   "source": "git",
+   "status": 200,
+   "total": 21,
+   "months": {
+    "2016-05": [
+     1,
+     15,
+     1
+    ],
+    "2014-01": [
+     10,
+     0,
+     1
+    ],
+    "2013-12": [
+     312,
+     52,
+     19
+    ]
+   }
+  },
+  "spacedevin/composer-dependency-auto-update": {
+   "fetchedAt": "2026-10-17T01:00:24.251Z",
+   "source": "git",
+   "status": 200,
+   "total": 33,
+   "months": {
+    "2026-08": [
+     0,
+     0,
+     1
+    ],
+    "2015-12": [
+     209,
+     58,
+     32
+    ]
+   }
+  },
+  "spacedevin/comtrya.app": {
+   "fetchedAt": "2026-10-17T01:00:24.372Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2021-02": [
+     18,
+     3,
+     2
+    ],
+    "2021-01": [
+     3,
+     0,
+     3
+    ]
+   }
+  },
+  "spacedevin/cpanel-import": {
+   "fetchedAt": "2026-10-17T01:00:24.283Z",
+   "source": "git",
+   "status": 200,
+   "total": 20,
+   "months": {
+    "2011-08": [
+     754,
+     249,
+     20
+    ]
+   }
+  },
+  "spacedevin/creature-summoner": {
+   "fetchedAt": "2026-10-17T01:00:25.214Z",
+   "source": "git",
+   "status": 200,
+   "total": 12,
+   "months": {
+    "2018-08": [
+     5188,
+     823,
+     12
+    ]
+   }
+  },
+  "spacedevin/cruise": {
+   "fetchedAt": "2026-10-17T01:00:24.506Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2018-05": [
+     3816,
+     228,
+     2
+    ]
+   }
+  },
+  "spacedevin/crystal-murray": {
+   "fetchedAt": "2026-10-17T01:00:24.463Z",
+   "source": "git",
+   "status": 200,
+   "total": 20,
+   "months": {
+    "2013-08": [
+     0,
+     27,
+     1
+    ],
+    "2011-08": [
+     36,
+     6,
+     1
+    ],
+    "2011-06": [
+     7,
+     3,
+     1
+    ],
+    "2011-05": [
+     549,
+     754,
+     5
+    ],
+    "2011-02": [
+     3794,
+     3062,
+     12
+    ]
+   }
+  },
+  "spacedevin/darkmodefirst.com": {
+   "fetchedAt": "2026-10-17T01:00:25.890Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2021-05": [
+     32,
+     20,
+     3
+    ],
+    "2021-04": [
+     142,
+     9,
+     6
+    ]
+   }
+  },
+  "spacedevin/deck": {
+   "fetchedAt": "2026-10-17T01:00:25.933Z",
+   "source": "git",
+   "status": 200,
+   "total": 32,
+   "months": {
+    "2026-09": [
+     2325,
+     857,
+     5
+    ],
+    "2026-08": [
+     16932,
+     4039,
+     27
+    ]
+   }
+  },
+  "spacedevin/deckard": {
+   "fetchedAt": "2026-10-17T01:00:27.680Z",
+   "source": "git",
+   "status": 200,
+   "total": 194,
+   "months": {
+    "2026-08": [
+     5066,
+     7939,
+     13
+    ],
+    "2026-07": [
+     2648,
+     728,
+     5
+    ],
+    "2026-06": [
+     64802,
+     18859,
+     136
+    ],
+    "2026-03": [
+     23696,
+     8285,
+     40
+    ]
+   }
+  },
+  "spacedevin/devin": {
+   "fetchedAt": "2026-10-17T01:00:27.520Z",
+   "source": "git",
+   "status": 200,
+   "total": 166,
+   "months": {
+    "2013-12": [
+     0,
+     0,
+     1
+    ],
+    "2013-11": [
+     2888,
+     4582,
+     74
+    ],
+    "2013-01": [
+     22,
+     3,
+     1
+    ],
+    "2012-11": [
+     5,
+     5,
+     2
+    ],
+    "2012-09": [
+     5,
+     1,
+     1
+    ],
+    "2012-08": [
+     3,
+     2,
+     1
+    ],
+    "2012-07": [
+     10,
+     4,
+     2
+    ],
+    "2012-05": [
+     0,
+     0,
+     1
+    ],
+    "2012-04": [
+     3886,
+     4503,
+     16
+    ],
+    "2012-03": [
+     83,
+     86,
+     8
+    ],
+    "2012-01": [
+     32,
+     11,
+     1
+    ],
+    "2011-12": [
+     122,
+     70,
+     11
+    ],
+    "2011-11": [
+     1661,
+     82,
+     11
+    ],
+    "2011-09": [
+     53,
+     2,
+     3
+    ],
+    "2011-08": [
+     399,
+     109,
+     15
+    ],
+    "2011-05": [
+     312,
+     21,
+     1
+    ],
+    "2011-02": [
+     3,
+     3,
+     4
+    ],
+    "2011-01": [
+     530,
+     109,
+     7
+    ],
+    "2010-12": [
+     4948,
+     1787,
+     6
+    ]
+   }
+  },
+  "spacedevin/devin-2017": {
+   "fetchedAt": "2026-10-17T01:00:26.298Z",
+   "source": "git",
+   "status": 200,
+   "total": 123,
+   "months": {
+    "2017-10": [
+     8,
+     2,
+     2
+    ],
+    "2017-09": [
+     8,
+     2,
+     1
+    ],
+    "2017-05": [
+     343,
+     63,
+     9
+    ],
+    "2017-02": [
+     1,
+     1,
+     1
+    ],
+    "2017-01": [
+     12862,
+     3082,
+     110
+    ]
+   }
+  },
+  "spacedevin/devin-la": {
+   "fetchedAt": "2026-10-17T01:00:26.605Z",
+   "source": "git",
+   "status": 200,
+   "total": 12,
+   "months": {
+    "2020-12": [
+     4442,
+     356,
+     12
+    ]
+   }
+  },
+  "spacedevin/devin-la-beta": {
+   "fetchedAt": "2026-10-17T01:00:26.206Z",
+   "source": "git",
+   "status": 200,
+   "total": 61,
+   "months": {
+    "2026-08": [
+     0,
+     0,
+     1
+    ],
+    "2016-05": [
+     90,
+     73,
+     5
+    ],
+    "2016-03": [
+     5,
+     3,
+     2
+    ],
+    "2016-02": [
+     3,
+     2,
+     2
+    ],
+    "2016-01": [
+     12,
+     2,
+     1
+    ],
+    "2015-12": [
+     33,
+     18,
+     3
+    ],
+    "2015-11": [
+     360,
+     118,
+     12
+    ],
+    "2015-06": [
+     7,
+     6,
+     1
+    ],
+    "2014-12": [
+     4761,
+     889,
+     34
+    ]
+   }
+  },
+  "spacedevin/devin-la-redirect": {
+   "fetchedAt": "2026-10-17T01:00:25.997Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2021-05": [
+     333,
+     209,
+     2
+    ]
+   }
+  },
+  "spacedevin/devin-la-retro": {
+   "fetchedAt": "2026-10-17T01:00:32.000Z",
+   "source": "git",
+   "status": 200,
+   "total": 20,
+   "months": {
+    "2023-10": [
+     4,
+     4,
+     5
+    ],
+    "2023-09": [
+     15567,
+     9183,
+     15
+    ]
+   }
+  },
+  "spacedevin/dockerphish": {
+   "fetchedAt": "2026-10-17T01:00:28.354Z",
+   "source": "git",
+   "status": 200,
+   "total": 32,
+   "months": {
+    "2015-12": [
+     22,
+     20,
+     3
+    ],
+    "2015-11": [
+     417,
+     94,
+     29
+    ]
+   }
+  },
+  "spacedevin/dontcomeknocking": {
+   "fetchedAt": "2026-10-17T01:00:28.599Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2017-05": [
+     59,
+     2,
+     2
+    ]
+   }
+  },
+  "spacedevin/eeep": {
+   "fetchedAt": "2026-10-17T01:00:28.777Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2024-11": [
+     3079,
+     49,
+     2
+    ]
+   }
+  },
+  "spacedevin/egui-ffi": {
+   "fetchedAt": "2026-10-17T01:00:28.461Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2025-05": [
+     2038,
+     9,
+     3
+    ]
+   }
+  },
+  "spacedevin/egui-neon": {
+   "fetchedAt": "2026-10-17T01:00:29.034Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2025-05": [
+     3172,
+     10,
+     3
+    ]
+   }
+  },
+  "spacedevin/egui-reactive-js": {
+   "fetchedAt": "2026-10-17T01:00:28.576Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2025-04": [
+     4713,
+     295,
+     7
+    ]
+   }
+  },
+  "spacedevin/egui-vdom": {
+   "fetchedAt": "2026-10-17T01:00:28.653Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2025-05": [
+     2695,
+     99,
+     7
+    ]
+   }
+  },
+  "spacedevin/eth-wallet": {
+   "fetchedAt": "2026-10-17T01:00:32.861Z",
+   "source": "git",
+   "status": 200,
+   "total": 10,
+   "months": {
+    "2018-07": [
+     2944,
+     1144,
+     10
+    ]
+   }
+  },
+  "spacedevin/fableandfortune": {
+   "fetchedAt": "2026-10-17T01:00:34.114Z",
+   "source": "git",
+   "status": 200,
+   "total": 92,
+   "months": {
+    "2025-09": [
+     591,
+     0,
+     1
+    ],
+    "2025-08": [
+     41668,
+     13660,
+     67
+    ],
+    "2025-07": [
+     21969,
+     1353,
+     24
+    ]
+   }
+  },
+  "spacedevin/fullstack-rust-vercel": {
+   "fetchedAt": "2026-10-17T01:00:32.917Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2024-04": [
+     281,
+     114,
+     2
+    ]
+   }
+  },
+  "spacedevin/functionalprototype-api": {
+   "fetchedAt": "2026-10-17T01:00:32.817Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2019-10": [
+     57,
+     1,
+     4
+    ]
+   }
+  },
+  "spacedevin/functionalprototype-web": {
+   "fetchedAt": "2026-10-17T01:00:32.714Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2019-10": [
+     91,
+     0,
+     2
+    ]
+   }
+  },
+  "spacedevin/gamma-wray": {
+   "fetchedAt": "2026-10-17T01:00:32.723Z",
+   "source": "git",
+   "status": 200,
+   "total": 20,
+   "months": {
+    "2016-05": [
+     23,
+     33,
+     8
+    ],
+    "2014-10": [
+     38,
+     26,
+     3
+    ],
+    "2014-09": [
+     1233,
+     66,
+     9
+    ]
+   }
+  },
+  "spacedevin/gazpacho": {
+   "fetchedAt": "2026-10-17T01:00:33.996Z",
+   "source": "git",
+   "status": 200,
+   "total": 118,
+   "months": {
+    "2025-05": [
+     39951,
+     14554,
+     118
+    ]
+   }
+  },
+  "spacedevin/gazpacho-base": {
+   "fetchedAt": "2026-10-17T01:00:33.088Z",
+   "source": "git",
+   "status": 200,
+   "total": 12,
+   "months": {
+    "2025-06": [
+     8262,
+     4522,
+     12
+    ]
+   }
+  },
+  "spacedevin/gh-pages-spa": {
+   "fetchedAt": "2026-10-17T01:00:34.841Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {
+    "2016-05": [
+     118,
+     32,
+     6
+    ]
+   }
+  },
+  "spacedevin/git-ui": {
+   "fetchedAt": "2026-10-17T01:00:34.992Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2026-03": [
+     4422,
+     146,
+     3
+    ]
+   }
+  },
+  "spacedevin/github-auto-release": {
+   "fetchedAt": "2026-10-17T01:00:34.796Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2012-02": [
+     465,
+     2,
+     4
+    ]
+   }
+  },
+  "spacedevin/github-to-hipchat": {
+   "fetchedAt": "2026-10-17T01:00:34.689Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2013-11": [
+     177,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/github-to-slack": {
+   "fetchedAt": "2026-10-17T01:00:34.773Z",
+   "source": "git",
+   "status": 200,
+   "total": 56,
+   "months": {
+    "2015-10": [
+     109,
+     62,
+     23
+    ],
+    "2015-08": [
+     2,
+     1,
+     1
+    ],
+    "2015-05": [
+     472,
+     180,
+     32
+    ]
+   }
+  },
+  "spacedevin/github-wiki-single-page": {
+   "fetchedAt": "2026-10-17T01:00:34.725Z",
+   "source": "git",
+   "status": 200,
+   "total": 27,
+   "months": {
+    "2015-12": [
+     1085,
+     510,
+     27
+    ]
+   }
+  },
+  "spacedevin/go-map-ar": {
+   "fetchedAt": "2026-10-17T01:00:34.979Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2018-07": [
+     997,
+     74,
+     1
+    ],
+    "2018-06": [
+     707,
+     39,
+     2
+    ]
+   }
+  },
+  "spacedevin/gouda": {
+   "fetchedAt": "2026-10-17T01:00:35.099Z",
+   "source": "git",
+   "status": 200,
+   "total": 31,
+   "months": {
+    "2025-09": [
+     20301,
+     5364,
+     31
+    ]
+   }
+  },
+  "spacedevin/gratz-next": {
+   "fetchedAt": "2026-10-17T01:00:36.092Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2023-02": [
+     1498,
+     28,
+     4
+    ]
+   }
+  },
+  "spacedevin/hackathon-starter": {
+   "fetchedAt": "2026-10-17T01:00:35.830Z",
+   "source": "git",
+   "status": 200,
+   "total": 31,
+   "months": {
+    "2026-08": [
+     0,
+     0,
+     1
+    ],
+    "2016-01": [
+     1089,
+     238,
+     16
+    ],
+    "2015-12": [
+     987,
+     259,
+     14
+    ]
+   }
+  },
+  "spacedevin/heroku-buildpack-cmd": {
+   "fetchedAt": "2026-10-17T01:00:35.838Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2015-08": [
+     14,
+     0,
+     1
+    ],
+    "2015-05": [
+     30,
+     12,
+     6
+    ]
+   }
+  },
+  "spacedevin/jquery-storescrolloffset": {
+   "fetchedAt": "2026-10-17T01:00:35.732Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2012-04": [
+     134,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/js-engine": {
+   "fetchedAt": "2026-10-17T01:00:35.996Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2025-05": [
+     5103,
+     504,
+     9
+    ]
+   }
+  },
+  "spacedevin/juke.sh": {
+   "fetchedAt": "2026-10-17T01:00:36.499Z",
+   "source": "git",
+   "status": 200,
+   "total": 44,
+   "months": {
+    "2026-05": [
+     10250,
+     3940,
+     44
+    ]
+   }
+  },
+  "spacedevin/kando": {
+   "fetchedAt": "2026-10-17T01:00:36.334Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2017-01": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/kreatura": {
+   "fetchedAt": "2026-10-17T01:00:38.643Z",
+   "source": "git",
+   "status": 200,
+   "total": 48,
+   "months": {
+    "2025-05": [
+     207,
+     0,
+     1
+    ],
+    "2022-07": [
+     1253,
+     0,
+     3
+    ],
+    "2022-06": [
+     9767,
+     0,
+     7
+    ],
+    "2022-05": [
+     217,
+     0,
+     1
+    ],
+    "2022-03": [
+     1087,
+     0,
+     1
+    ],
+    "2021-02": [
+     46,
+     0,
+     1
+    ],
+    "2020-12": [
+     116,
+     0,
+     1
+    ],
+    "2020-09": [
+     143,
+     0,
+     1
+    ],
+    "2020-07": [
+     659,
+     0,
+     1
+    ],
+    "2020-04": [
+     2519,
+     0,
+     4
+    ],
+    "2019-12": [
+     18,
+     0,
+     2
+    ],
+    "2019-11": [
+     244,
+     0,
+     2
+    ],
+    "2019-08": [
+     85,
+     0,
+     1
+    ],
+    "2019-04": [
+     3000,
+     0,
+     1
+    ],
+    "2019-03": [
+     210,
+     0,
+     2
+    ],
+    "2019-01": [
+     16,
+     0,
+     2
+    ],
+    "2018-04": [
+     68,
+     0,
+     1
+    ],
+    "2018-03": [
+     18,
+     0,
+     3
+    ],
+    "2018-01": [
+     8,
+     0,
+     1
+    ],
+    "2017-11": [
+     580,
+     0,
+     5
+    ],
+    "2017-02": [
+     84,
+     0,
+     2
+    ],
+    "2017-01": [
+     46,
+     0,
+     2
+    ],
+    "2016-11": [
+     3156,
+     0,
+     2
+    ],
+    "2016-04": [
+     1,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/kreatura-backend": {
+   "fetchedAt": "2026-10-17T01:00:39.378Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2022-06": [
+     374,
+     0,
+     2
+    ]
+   }
+  },
+  "spacedevin/kumato": {
+   "fetchedAt": "2026-10-17T01:00:51.851Z",
+   "source": "git",
+   "status": 200,
+   "total": 15,
+   "months": {
+    "2025-06": [
+     16375,
+     4422,
+     15
+    ]
+   }
+  },
+  "spacedevin/lastcall": {
+   "fetchedAt": "2026-10-17T01:00:39.394Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2022-06": [
+     88,
+     2,
+     3
+    ]
+   }
+  },
+  "spacedevin/lazyorm.js": {
+   "fetchedAt": "2026-10-17T01:00:39.191Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2013-04": [
+     420,
+     7,
+     4
+    ]
+   }
+  },
+  "spacedevin/matrix": {
+   "fetchedAt": "2026-10-17T01:00:39.502Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2024-11": [
+     2096,
+     94,
+     2
+    ]
+   }
+  },
+  "spacedevin/milkish": {
+   "fetchedAt": "2026-10-17T01:00:39.561Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2026-04": [
+     5555,
+     320,
+     3
+    ]
+   }
+  },
+  "spacedevin/mooshi": {
+   "fetchedAt": "2026-10-17T01:00:39.245Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2016-04": [
+     82,
+     3,
+     4
+    ]
+   }
+  },
+  "spacedevin/mootropic": {
+   "fetchedAt": "2026-10-17T01:00:39.463Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2022-06": [
+     202,
+     5,
+     4
+    ]
+   }
+  },
+  "spacedevin/motherchristmas": {
+   "fetchedAt": "2026-10-17T01:00:58.052Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2025-05": [
+     5,
+     0,
+     3
+    ],
+    "2025-03": [
+     106,
+     0,
+     2
+    ],
+    "2024-12": [
+     341,
+     0,
+     4
+    ]
+   }
+  },
+  "spacedevin/nomad": {
+   "fetchedAt": "2026-10-17T01:00:52.816Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2016-08": [
+     266,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/nuxt-ai-resume": {
+   "fetchedAt": "2026-10-17T01:00:52.700Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2023-10": [
+     1122,
+     187,
+     2
+    ]
+   }
+  },
+  "spacedevin/osFileManager": {
+   "fetchedAt": "2026-10-17T01:00:52.557Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2016-05": [
+     2,
+     2,
+     1
+    ],
+    "2013-12": [
+     14,
+     25,
+     2
+    ],
+    "2010-09": [
+     2293,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/otter-vercel-wtf": {
+   "fetchedAt": "2026-10-17T01:00:52.991Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2021-08": [
+     405,
+     35,
+     2
+    ]
+   }
+  },
+  "spacedevin/parallax-portfolio": {
+   "fetchedAt": "2026-10-17T01:00:53.033Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2025-11": [
+     491,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/pickleball": {
+   "fetchedAt": "2026-10-17T01:00:53.100Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2026-09": [
+     1,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/pitbull": {
+   "fetchedAt": "2026-10-17T01:01:01.560Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2025-05": [
+     542,
+     0,
+     1
+    ],
+    "2023-10": [
+     3000,
+     0,
+     1
+    ],
+    "2023-09": [
+     0,
+     0,
+     1
+    ],
+    "2023-04": [
+     0,
+     0,
+     1
+    ],
+    "2022-09": [
+     0,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/platformer": {
+   "fetchedAt": "2026-10-17T01:01:05.732Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2019-04": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/poke": {
+   "fetchedAt": "2026-10-17T01:01:02.710Z",
+   "source": "git",
+   "status": 200,
+   "total": 12,
+   "months": {
+    "2018-06": [
+     1832,
+     293,
+     12
+    ]
+   }
+  },
+  "spacedevin/pokeloc": {
+   "fetchedAt": "2026-10-17T01:01:02.607Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2016-07": [
+     1943,
+     70,
+     2
+    ]
+   }
+  },
+  "spacedevin/productivity": {
+   "fetchedAt": "2026-10-17T01:01:02.883Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2025-09": [
+     0,
+     0,
+     1
+    ],
+    "2025-07": [
+     9119,
+     732,
+     6
+    ]
+   }
+  },
+  "spacedevin/puerts-three": {
+   "fetchedAt": "2026-10-17T01:01:02.728Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2025-08": [
+     9094,
+     55,
+     4
+    ]
+   }
+  },
+  "spacedevin/pulpoloco": {
+   "fetchedAt": "2026-10-17T01:01:02.433Z",
+   "source": "git",
+   "status": 200,
+   "total": 45,
+   "months": {
+    "2026-08": [
+     0,
+     0,
+     1
+    ],
+    "2021-06": [
+     0,
+     0,
+     1
+    ],
+    "2018-02": [
+     0,
+     0,
+     2
+    ],
+    "2018-01": [
+     0,
+     0,
+     3
+    ],
+    "2016-05": [
+     0,
+     0,
+     4
+    ],
+    "2016-02": [
+     0,
+     0,
+     1
+    ],
+    "2016-01": [
+     13,
+     3,
+     4
+    ],
+    "2015-12": [
+     5,
+     12,
+     15
+    ],
+    "2015-11": [
+     1689,
+     249,
+     13
+    ],
+    "2015-01": [
+     241,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/radish": {
+   "fetchedAt": "2026-10-17T01:01:02.755Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2025-09": [
+     491,
+     0,
+     2
+    ]
+   }
+  },
+  "spacedevin/react-mui-multi-range-picker": {
+   "fetchedAt": "2026-10-17T01:01:02.875Z",
+   "source": "git",
+   "status": 200,
+   "total": 97,
+   "months": {
+    "2025-11": [
+     656,
+     1031,
+     6
+    ],
+    "2025-10": [
+     15082,
+     9024,
+     58
+    ]
+   }
+  },
+  "spacedevin/react-mui-pro-multi-range-picker": {
+   "fetchedAt": "2026-10-17T01:01:06.122Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "spacedevin/ride": {
+   "fetchedAt": "2026-10-17T01:01:06.702Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2018-05": [
+     169,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/rsmerge": {
+   "fetchedAt": "2026-10-17T01:01:06.525Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2024-08": [
+     95,
+     75,
+     4
+    ]
+   }
+  },
+  "spacedevin/saaspop": {
+   "fetchedAt": "2026-10-17T01:01:06.714Z",
+   "source": "git",
+   "status": 200,
+   "total": 11,
+   "months": {
+    "2026-10": [
+     8264,
+     354,
+     11
+    ]
+   }
+  },
+  "spacedevin/sd-webcheck": {
+   "fetchedAt": "2026-10-17T01:01:06.415Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2011-08": [
+     115,
+     11,
+     5
+    ]
+   }
+  },
+  "spacedevin/simple-framework": {
+   "fetchedAt": "2026-10-17T01:01:06.613Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2025-06": [
+     6000,
+     1,
+     2
+    ]
+   }
+  },
+  "spacedevin/softshop": {
+   "fetchedAt": "2026-10-17T01:01:06.623Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2019-10": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/softshop-api": {
+   "fetchedAt": "2026-10-17T01:01:06.767Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2019-10": [
+     267,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/space-la": {
+   "fetchedAt": "2026-10-17T01:01:08.689Z",
+   "source": "git",
+   "status": 200,
+   "total": 66,
+   "months": {
+    "2021-06": [
+     1,
+     1,
+     1
+    ],
+    "2021-05": [
+     5578,
+     7042,
+     59
+    ],
+    "2021-04": [
+     5857,
+     1318,
+     6
+    ]
+   }
+  },
+  "spacedevin/space-la-placeholder": {
+   "fetchedAt": "2026-10-17T01:01:07.550Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2021-04": [
+     313,
+     143,
+     4
+    ]
+   }
+  },
+  "spacedevin/spacebar": {
+   "fetchedAt": "2026-10-17T01:01:07.732Z",
+   "source": "git",
+   "status": 200,
+   "total": 12,
+   "months": {
+    "2021-06": [
+     893,
+     456,
+     12
+    ]
+   }
+  },
+  "spacedevin/spacedevin.github.io": {
+   "fetchedAt": "2026-10-17T01:01:07.439Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {
+    "2026-08": [
+     685,
+     38,
+     6
+    ]
+   }
+  },
+  "spacedevin/spacewater": {
+   "fetchedAt": "2026-10-17T01:01:07.724Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2022-06": [
+     658,
+     9,
+     5
+    ]
+   }
+  },
+  "spacedevin/squirrelly": {
+   "fetchedAt": "2026-10-17T01:01:07.508Z",
+   "source": "git",
+   "status": 200,
+   "total": 118,
+   "months": {
+    "2021-06": [
+     0,
+     0,
+     1
+    ],
+    "2018-02": [
+     0,
+     0,
+     2
+    ],
+    "2018-01": [
+     0,
+     0,
+     3
+    ],
+    "2016-05": [
+     22,
+     65,
+     15
+    ],
+    "2016-02": [
+     0,
+     0,
+     2
+    ],
+    "2016-01": [
+     84,
+     86,
+     7
+    ],
+    "2015-12": [
+     4,
+     9,
+     16
+    ],
+    "2015-11": [
+     446,
+     750,
+     31
+    ],
+    "2014-12": [
+     28,
+     3,
+     2
+    ],
+    "2014-10": [
+     0,
+     1,
+     1
+    ],
+    "2014-08": [
+     1900,
+     513,
+     26
+    ],
+    "2014-07": [
+     1384,
+     2129,
+     4
+    ],
+    "2014-06": [
+     1995,
+     479,
+     8
+    ]
+   }
+  },
+  "spacedevin/super-license-scanner": {
+   "fetchedAt": "2026-10-17T01:01:07.527Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2026-10": [
+     16,
+     29,
+     1
+    ],
+    "2025-04": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/super-repo": {
+   "fetchedAt": "2026-10-17T01:01:07.855Z",
+   "source": "git",
+   "status": 200,
+   "total": 33,
+   "months": {
+    "2025-04": [
+     8900,
+     4697,
+     33
+    ]
+   }
+  },
+  "spacedevin/tabletop": {
+   "fetchedAt": "2026-10-17T01:01:09.684Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2025-07": [
+     9543,
+     1618,
+     4
+    ]
+   }
+  },
+  "spacedevin/tds": {
+   "fetchedAt": "2026-10-17T01:01:11.689Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2019-04": [
+     3006,
+     79,
+     2
+    ]
+   }
+  },
+  "spacedevin/tish-appkit": {
+   "fetchedAt": "2026-10-17T01:01:10.149Z",
+   "source": "git",
+   "status": 200,
+   "total": 24,
+   "months": {
+    "2026-04": [
+     11810,
+     2369,
+     24
+    ]
+   }
+  },
+  "spacedevin/tish-audio": {
+   "fetchedAt": "2026-10-17T01:01:09.730Z",
+   "source": "git",
+   "status": 200,
+   "total": 52,
+   "months": {
+    "2026-07": [
+     357,
+     357,
+     1
+    ],
+    "2026-04": [
+     41395,
+     12805,
+     51
+    ]
+   }
+  },
+  "spacedevin/tish-floem": {
+   "fetchedAt": "2026-10-17T01:01:09.582Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2026-03": [
+     3608,
+     1124,
+     7
+    ]
+   }
+  },
+  "spacedevin/tish-polars": {
+   "fetchedAt": "2026-10-17T01:01:09.608Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2026-03": [
+     1321,
+     5,
+     5
+    ]
+   }
+  },
+  "spacedevin/tish-shadertoy": {
+   "fetchedAt": "2026-10-17T01:01:09.993Z",
+   "source": "git",
+   "status": 200,
+   "total": 13,
+   "months": {
+    "2026-04": [
+     6259,
+     231,
+     13
+    ]
+   }
+  },
+  "spacedevin/totes": {
+   "fetchedAt": "2026-10-17T01:02:14.507Z",
+   "source": "git",
+   "status": 200,
+   "total": 31,
+   "months": {
+    "2025-01": [
+     2540,
+     726,
+     31
+    ]
+   }
+  },
+  "spacedevin/totes-next": {
+   "fetchedAt": "2026-10-17T01:02:14.308Z",
+   "source": "git",
+   "status": 200,
+   "total": 5,
+   "months": {
+    "2025-02": [
+     2672,
+     43,
+     5
+    ]
+   }
+  },
+  "spacedevin/totes-web": {
+   "fetchedAt": "2026-10-17T01:02:14.159Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2025-01": [
+     1906,
+     350,
+     3
+    ]
+   }
+  },
+  "spacedevin/tracker": {
+   "fetchedAt": "2026-10-17T01:02:14.383Z",
+   "source": "git",
+   "status": 200,
+   "total": 43,
+   "months": {
+    "2026-10": [
+     4127,
+     3534,
+     2
+    ],
+    "2026-09": [
+     33355,
+     21839,
+     22
+    ],
+    "2026-08": [
+     2187,
+     264,
+     13
+    ]
+   }
+  },
+  "spacedevin/tray-icon-portable": {
+   "fetchedAt": "2026-10-17T01:02:14.199Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2025-08": [
+     5753,
+     0,
+     2
+    ]
+   }
+  },
+  "spacedevin/tulas": {
+   "fetchedAt": "2026-10-17T01:02:13.982Z",
+   "source": "git",
+   "status": 200,
+   "total": 13,
+   "months": {
+    "2026-10": [
+     18,
+     10,
+     1
+    ],
+    "2026-03": [
+     2348,
+     1625,
+     12
+    ]
+   }
+  },
+  "spacedevin/tumeric": {
+   "fetchedAt": "2026-10-17T01:02:15.806Z",
+   "source": "git",
+   "status": 200,
+   "total": 1133,
+   "months": {
+    "2026-06": [
+     409,
+     30,
+     5
+    ],
+    "2025-10": [
+     3000,
+     52,
+     1
+    ],
+    "2025-09": [
+     47189,
+     1613,
+     31
+    ],
+    "2025-08": [
+     124326,
+     5542,
+     79
+    ],
+    "2025-07": [
+     143037,
+     13151,
+     108
+    ],
+    "2025-06": [
+     319343,
+     71250,
+     691
+    ],
+    "2025-05": [
+     39216,
+     13416,
+     218
+    ]
+   }
+  },
+  "spacedevin/tumeric-web": {
+   "fetchedAt": "2026-10-17T01:02:14.123Z",
+   "source": "git",
+   "status": 200,
+   "total": 48,
+   "months": {
+    "2025-07": [
+     5199,
+     298,
+     48
+    ]
+   }
+  },
+  "spacedevin/ui-gateway-prototype": {
+   "fetchedAt": "2026-10-17T01:02:16.893Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2025-09": [
+     6416,
+     3134,
+     4
+    ]
+   }
+  },
+  "spacedevin/unity-bench": {
+   "fetchedAt": "2026-10-17T01:02:16.451Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2017-08": [
+     218,
+     7,
+     3
+    ]
+   }
+  },
+  "spacedevin/urlrunner": {
+   "fetchedAt": "2026-10-17T01:02:16.464Z",
+   "source": "git",
+   "status": 200,
+   "total": 13,
+   "months": {
+    "2011-10": [
+     3951,
+     3261,
+     13
+    ]
+   }
+  },
+  "spacedevin/urmuted": {
+   "fetchedAt": "2026-10-17T01:02:16.863Z",
+   "source": "git",
+   "status": 200,
+   "total": 25,
+   "months": {
+    "2025-08": [
+     32416,
+     11015,
+     25
+    ]
+   }
+  },
+  "spacedevin/viz-proto": {
+   "fetchedAt": "2026-10-17T01:02:16.603Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2025-09": [
+     1469,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/vscode-ddr-feedback": {
+   "fetchedAt": "2026-10-17T01:02:16.575Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2025-05": [
+     2694,
+     117,
+     4
+    ]
+   }
+  },
+  "spacedevin/vui-gpl-ui-prototype": {
+   "fetchedAt": "2026-10-17T01:02:16.799Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2025-09": [
+     6000,
+     3,
+     2
+    ]
+   }
+  },
+  "spacedevin/wavy": {
+   "fetchedAt": "2026-10-17T01:02:16.776Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2024-12": [
+     3001,
+     0,
+     2
+    ]
+   }
+  },
+  "spacedevin/wear3": {
+   "fetchedAt": "2026-10-17T01:02:17.718Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2023-09": [
+     801,
+     146,
+     2
+    ]
+   }
+  },
+  "spacedevin/weather-mistress": {
+   "fetchedAt": "2026-10-17T01:02:17.870Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2023-09": [
+     2234,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/weather-next": {
+   "fetchedAt": "2026-10-17T01:02:19.385Z",
+   "source": "git",
+   "status": 200,
+   "total": 93,
+   "months": {
+    "2025-05": [
+     4,
+     2,
+     1
+    ],
+    "2020-07": [
+     10696,
+     6222,
+     58
+    ],
+    "2020-06": [
+     6534,
+     1527,
+     26
+    ],
+    "2020-03": [
+     4666,
+     565,
+     8
+    ]
+   }
+  },
+  "spacedevin/will": {
+   "fetchedAt": "2026-10-17T01:02:19.645Z",
+   "source": "git",
+   "status": 200,
+   "total": 17,
+   "months": {
+    "2024-01": [
+     117,
+     32,
+     1
+    ],
+    "2023-12": [
+     3562,
+     3783,
+     15
+    ]
+   }
+  },
+  "spacedevin/wowstat": {
+   "fetchedAt": "2026-10-17T01:02:17.647Z",
+   "source": "git",
+   "status": 200,
+   "total": 53,
+   "months": {
+    "2016-07": [
+     476,
+     176,
+     45
+    ],
+    "2016-06": [
+     909,
+     236,
+     7
+    ]
+   }
+  },
+  "spacedevin/wowstat-cache": {
+   "fetchedAt": "2026-10-17T01:02:17.466Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2016-07": [
+     10,
+     4,
+     2
+    ],
+    "2016-06": [
+     113,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/wowstat-legacy": {
+   "fetchedAt": "2026-10-17T01:02:17.561Z",
+   "source": "git",
+   "status": 200,
+   "total": 4,
+   "months": {
+    "2012-04": [
+     662,
+     2,
+     4
+    ]
+   }
+  },
+  "spacedevin/yummy": {
+   "fetchedAt": "2026-10-17T01:02:17.651Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {
+    "2017-01": [
+     61,
+     59,
+     4
+    ],
+    "2016-08": [
+     65,
+     0,
+     2
+    ]
+   }
+  },
+  "spacedevin/ziven": {
+   "fetchedAt": "2026-10-17T01:02:31.568Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2020-10": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "spacedevin/zombie": {
+   "fetchedAt": "2026-10-17T01:02:24.531Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2019-05": [
+     6000,
+     3000,
+     2
+    ]
+   }
+  },
+  "spacedevin/zombie2": {
+   "fetchedAt": "2026-10-17T01:02:27.509Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2019-05": [
+     3000,
+     0,
+     1
+    ]
+   }
+  },
+  "spacekinematics/solar-system-webgpu": {
+   "fetchedAt": "2026-10-17T01:02:22.888Z",
+   "source": "git",
+   "status": 200,
+   "total": 28,
+   "months": {
+    "2026-06": [
+     9096,
+     666,
+     10
+    ],
+    "2026-05": [
+     18182,
+     6643,
+     18
+    ]
+   }
+  },
+  "spacekinematics/spacekinematics.com": {
+   "fetchedAt": "2026-10-17T01:02:22.906Z",
+   "source": "git",
+   "status": 200,
+   "total": 27,
+   "months": {
+    "2026-09": [
+     619,
+     3000,
+     1
+    ],
+    "2026-06": [
+     27,
+     0,
+     1
+    ],
+    "2026-05": [
+     73,
+     79,
+     4
+    ]
+   }
+  },
+  "spin-car-shopping/spin-api": {
+   "fetchedAt": "2026-10-17T01:02:20.230Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "spin-car-shopping/spin-ios": {
+   "fetchedAt": "2026-10-17T01:02:20.212Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "tipsyphp/tipsy": {
+   "fetchedAt": "2026-10-17T01:02:21.832Z",
+   "source": "git",
+   "status": 200,
+   "total": 291,
+   "months": {
+    "2026-08": [
+     3028,
+     1280,
+     4
+    ],
+    "2018-02": [
+     3,
+     0,
+     1
+    ],
+    "2018-01": [
+     15,
+     14,
+     9
+    ],
+    "2016-05": [
+     29,
+     4,
+     5
+    ],
+    "2016-02": [
+     1,
+     1,
+     1
+    ],
+    "2016-01": [
+     100,
+     32,
+     5
+    ],
+    "2015-12": [
+     2731,
+     1215,
+     122
+    ],
+    "2015-11": [
+     327,
+     319,
+     24
+    ],
+    "2015-10": [
+     1626,
+     692,
+     28
+    ],
+    "2015-09": [
+     662,
+     369,
+     25
+    ],
+    "2015-05": [
+     8,
+     3,
+     3
+    ],
+    "2015-01": [
+     1522,
+     1117,
+     3
+    ],
+    "2014-08": [
+     791,
+     366,
+     25
+    ],
+    "2014-07": [
+     3095,
+     507,
+     35
+    ]
+   }
+  },
+  "tipsyphp/tipsy-doctrine": {
+   "fetchedAt": "2026-10-17T01:02:32.280Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2026-08": [
+     100,
+     156,
+     1
+    ],
+    "2015-12": [
+     270,
+     20,
+     7
+    ]
+   }
+  },
+  "tipsyphp/tipsy-example-blog": {
+   "fetchedAt": "2026-10-17T01:02:32.355Z",
+   "source": "git",
+   "status": 200,
+   "total": 38,
+   "months": {
+    "2026-08": [
+     97,
+     57,
+     1
+    ],
+    "2021-06": [
+     0,
+     0,
+     1
+    ],
+    "2018-02": [
+     0,
+     0,
+     2
+    ],
+    "2018-01": [
+     0,
+     0,
+     3
+    ],
+    "2016-05": [
+     0,
+     0,
+     4
+    ],
+    "2016-02": [
+     1,
+     1,
+     1
+    ],
+    "2015-12": [
+     11,
+     9,
+     11
+    ],
+    "2015-11": [
+     263,
+     20,
+     15
+    ]
+   }
+  },
+  "tipsyphp/tipsy-example-doctrine": {
+   "fetchedAt": "2026-10-17T01:02:32.446Z",
+   "source": "git",
+   "status": 200,
+   "total": 31,
+   "months": {
+    "2026-08": [
+     76,
+     65,
+     1
+    ],
+    "2018-02": [
+     0,
+     0,
+     2
+    ],
+    "2018-01": [
+     0,
+     0,
+     3
+    ],
+    "2016-05": [
+     0,
+     0,
+     6
+    ],
+    "2016-02": [
+     0,
+     0,
+     2
+    ],
+    "2016-01": [
+     0,
+     0,
+     3
+    ],
+    "2015-12": [
+     302,
+     22,
+     14
+    ]
+   }
+  },
+  "tipsyphp/tipsy-example-mvc": {
+   "fetchedAt": "2026-10-17T01:02:32.539Z",
+   "source": "git",
+   "status": 200,
+   "total": 39,
+   "months": {
+    "2026-08": [
+     44,
+     39,
+     1
+    ],
+    "2021-06": [
+     0,
+     0,
+     1
+    ],
+    "2018-02": [
+     0,
+     0,
+     2
+    ],
+    "2018-01": [
+     0,
+     0,
+     3
+    ],
+    "2016-05": [
+     0,
+     0,
+     4
+    ],
+    "2016-02": [
+     0,
+     0,
+     2
+    ],
+    "2016-01": [
+     0,
+     0,
+     2
+    ],
+    "2015-12": [
+     285,
+     76,
+     24
+    ]
+   }
+  },
+  "tipsyphp/tipsy-hello-world": {
+   "fetchedAt": "2026-10-17T01:02:32.566Z",
+   "source": "git",
+   "status": 200,
+   "total": 23,
+   "months": {
+    "2026-08": [
+     40,
+     19,
+     1
+    ],
+    "2021-06": [
+     0,
+     0,
+     1
+    ],
+    "2018-02": [
+     0,
+     0,
+     2
+    ],
+    "2018-01": [
+     0,
+     0,
+     3
+    ],
+    "2016-05": [
+     0,
+     0,
+     4
+    ],
+    "2016-02": [
+     1,
+     1,
+     1
+    ],
+    "2015-12": [
+     1,
+     1,
+     7
+    ],
+    "2015-11": [
+     57,
+     3,
+     4
+    ]
+   }
+  },
+  "tipsyphp/tipsy-mvc": {
+   "fetchedAt": "2026-10-17T01:02:32.430Z",
+   "source": "git",
+   "status": 200,
+   "total": 28,
+   "months": {
+    "2026-08": [
+     96,
+     89,
+     1
+    ],
+    "2016-10": [
+     1,
+     1,
+     1
+    ],
+    "2015-12": [
+     329,
+     97,
+     26
+    ]
+   }
+  },
+  "tipsyphp/tipsy.wiki": {
+   "fetchedAt": "2026-10-17T01:02:32.285Z",
+   "source": "git",
+   "status": 200,
+   "total": 329,
+   "months": {
+    "2016-02": [
+     474,
+     87,
+     42
+    ],
+    "2016-01": [
+     39,
+     20,
+     8
+    ],
+    "2015-12": [
+     779,
+     539,
+     103
+    ],
+    "2015-11": [
+     330,
+     233,
+     85
+    ],
+    "2015-10": [
+     41,
+     2,
+     2
+    ],
+    "2014-08": [
+     120,
+     43,
+     18
+    ],
+    "2014-07": [
+     797,
+     189,
+     70
+    ]
+   }
+  },
+  "tishlang/.github": {
+   "fetchedAt": "2026-10-17T01:02:32.462Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2026-06": [
+     214,
+     22,
+     2
+    ]
+   }
+  },
+  "tishlang/lattish": {
+   "fetchedAt": "2026-10-17T01:02:33.367Z",
+   "source": "git",
+   "status": 200,
+   "total": 39,
+   "months": {
+    "2026-10": [
+     58,
+     24,
+     2
+    ],
+    "2026-08": [
+     106,
+     100,
+     1
+    ],
+    "2026-07": [
+     16,
+     6,
+     2
+    ],
+    "2026-06": [
+     1244,
+     302,
+     13
+    ],
+    "2026-05": [
+     620,
+     148,
+     1
+    ],
+    "2026-04": [
+     231,
+     65,
+     1
+    ],
+    "2026-03": [
+     1993,
+     327,
+     19
+    ]
+   }
+  },
+  "tishlang/lattish.com": {
+   "fetchedAt": "2026-10-17T01:02:33.422Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2026-10": [
+     25,
+     10,
+     1
+    ],
+    "2026-06": [
+     349,
+     417,
+     2
+    ],
+    "2026-03": [
+     2855,
+     147,
+     6
+    ]
+   }
+  },
+  "tishlang/learn": {
+   "fetchedAt": "2026-10-17T01:02:33.748Z",
+   "source": "git",
+   "status": 200,
+   "total": 15,
+   "months": {
+    "2026-10": [
+     24,
+     9,
+     1
+    ],
+    "2026-06": [
+     188,
+     149,
+     3
+    ],
+    "2026-05": [
+     7392,
+     4018,
+     9
+    ],
+    "2026-04": [
+     3350,
+     14,
+     2
+    ]
+   }
+  },
+  "tishlang/orbit": {
+   "fetchedAt": "2026-10-17T01:02:33.326Z",
+   "source": "git",
+   "status": 200,
+   "total": 13,
+   "months": {
+    "2026-10": [
+     1279,
+     912,
+     7
+    ],
+    "2026-09": [
+     2714,
+     13,
+     6
+    ]
+   }
+  },
+  "tishlang/sem": {
+   "fetchedAt": "2026-10-17T01:02:33.426Z",
+   "source": "git",
+   "status": 200,
+   "total": 21,
+   "months": {
+    "2026-10": [
+     8,
+     1,
+     1
+    ],
+    "2026-08": [
+     6621,
+     1192,
+     20
+    ]
+   }
+  },
+  "tishlang/tish": {
+   "fetchedAt": "2026-10-17T01:02:37.128Z",
+   "source": "git",
+   "status": 200,
+   "total": 775,
+   "months": {
+    "2026-10": [
+     5383,
+     640,
+     31
+    ],
+    "2026-09": [
+     5843,
+     736,
+     19
+    ],
+    "2026-08": [
+     13536,
+     2418,
+     66
+    ],
+    "2026-07": [
+     33722,
+     2413,
+     134
+    ],
+    "2026-06": [
+     51072,
+     9234,
+     161
+    ],
+    "2026-05": [
+     8680,
+     2591,
+     8
+    ],
+    "2026-04": [
+     15774,
+     4388,
+     44
+    ],
+    "2026-03": [
+     37040,
+     9015,
+     163
+    ],
+    "2026-02": [
+     29120,
+     6002,
+     50
+    ]
+   }
+  },
+  "tishlang/tish-apple": {
+   "fetchedAt": "2026-10-17T01:02:33.284Z",
+   "source": "git",
+   "status": 200,
+   "total": 31,
+   "months": {
+    "2026-10": [
+     4399,
+     699,
+     7
+    ],
+    "2026-08": [
+     443,
+     37,
+     8
+    ],
+    "2026-07": [
+     5698,
+     799,
+     12
+    ],
+    "2026-05": [
+     3215,
+     21,
+     4
+    ]
+   }
+  },
+  "tishlang/tish-browser-server": {
+   "fetchedAt": "2026-10-17T01:02:33.608Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2026-10": [
+     25,
+     10,
+     1
+    ],
+    "2026-06": [
+     1074,
+     5,
+     2
+    ]
+   }
+  },
+  "tishlang/tish-desktop": {
+   "fetchedAt": "2026-10-17T01:02:37.915Z",
+   "source": "git",
+   "status": 200,
+   "total": 53,
+   "months": {
+    "2026-10": [
+     205,
+     76,
+     4
+    ],
+    "2026-09": [
+     39,
+     6,
+     2
+    ],
+    "2026-08": [
+     1313,
+     435,
+     17
+    ],
+    "2026-07": [
+     17909,
+     3822,
+     30
+    ]
+   }
+  },
+  "tishlang/tish-docs": {
+   "fetchedAt": "2026-10-17T01:02:38.022Z",
+   "source": "git",
+   "status": 200,
+   "total": 23,
+   "months": {
+    "2026-03": [
+     3110,
+     275,
+     23
+    ]
+   }
+  },
+  "tishlang/tish-ide-panels": {
+   "fetchedAt": "2026-10-17T01:02:37.892Z",
+   "source": "git",
+   "status": 200,
+   "total": 10,
+   "months": {
+    "2026-10": [
+     24,
+     9,
+     1
+    ],
+    "2026-06": [
+     508,
+     46,
+     7
+    ],
+    "2026-05": [
+     3018,
+     1,
+     2
+    ]
+   }
+  },
+  "tishlang/tish-ms": {
+   "fetchedAt": "2026-10-17T01:02:37.951Z",
+   "source": "git",
+   "status": 200,
+   "total": 6,
+   "months": {
+    "2026-10": [
+     8621,
+     163,
+     6
+    ]
+   }
+  },
+  "tishlang/tish-pg": {
+   "fetchedAt": "2026-10-17T01:02:37.941Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2026-05": [
+     1204,
+     1,
+     2
+    ]
+   }
+  },
+  "tishlang/tish-playground": {
+   "fetchedAt": "2026-10-17T01:02:38.613Z",
+   "source": "git",
+   "status": 200,
+   "total": 35,
+   "months": {
+    "2026-10": [
+     23,
+     8,
+     1
+    ],
+    "2026-06": [
+     29,
+     17,
+     3
+    ],
+    "2026-05": [
+     747,
+     1459,
+     1
+    ],
+    "2026-03": [
+     4051,
+     1434,
+     30
+    ]
+   }
+  },
+  "tishlang/tish-syntax-highlight": {
+   "fetchedAt": "2026-10-17T01:02:37.813Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2026-10": [
+     254,
+     6,
+     5
+    ],
+    "2026-07": [
+     796,
+     4,
+     3
+    ]
+   }
+  },
+  "tishlang/tish-tailwind": {
+   "fetchedAt": "2026-10-17T01:02:37.907Z",
+   "source": "git",
+   "status": 200,
+   "total": 3,
+   "months": {
+    "2026-10": [
+     25,
+     10,
+     1
+    ],
+    "2026-06": [
+     384,
+     6,
+     1
+    ],
+    "2026-05": [
+     1454,
+     0,
+     1
+    ]
+   }
+  },
+  "tishlang/tish-vscode": {
+   "fetchedAt": "2026-10-17T01:02:40.406Z",
+   "source": "git",
+   "status": 200,
+   "total": 35,
+   "months": {
+    "2026-10": [
+     25,
+     10,
+     1
+    ],
+    "2026-09": [
+     1887,
+     438,
+     2
+    ],
+    "2026-06": [
+     1094,
+     392,
+     13
+    ],
+    "2026-04": [
+     436,
+     543,
+     1
+    ],
+    "2026-03": [
+     1934,
+     148,
+     18
+    ]
+   }
+  },
+  "tishlang/tishdoc-parse": {
+   "fetchedAt": "2026-10-17T01:02:39.451Z",
+   "source": "git",
+   "status": 200,
+   "total": 9,
+   "months": {
+    "2026-10": [
+     169,
+     7,
+     5
+    ],
+    "2026-07": [
+     2719,
+     4,
+     4
+    ]
+   }
+  },
+  "tishlang/tishdoc-render-html": {
+   "fetchedAt": "2026-10-17T01:02:39.529Z",
+   "source": "git",
+   "status": 200,
+   "total": 8,
+   "months": {
+    "2026-10": [
+     133,
+     6,
+     5
+    ],
+    "2026-07": [
+     597,
+     5,
+     3
+    ]
+   }
+  },
+  "tishlang/tishlang.com": {
+   "fetchedAt": "2026-10-17T01:02:39.482Z",
+   "source": "git",
+   "status": 200,
+   "total": 42,
+   "months": {
+    "2026-10": [
+     84,
+     32,
+     2
+    ],
+    "2026-09": [
+     44,
+     0,
+     1
+    ],
+    "2026-07": [
+     10,
+     0,
+     1
+    ],
+    "2026-06": [
+     923,
+     37,
+     4
+    ],
+    "2026-04": [
+     931,
+     378,
+     18
+    ],
+    "2026-03": [
+     4473,
+     798,
+     11
+    ]
+   }
+  },
+  "tracknfield/track-go": {
+   "fetchedAt": "2026-10-17T01:02:39.604Z",
+   "source": "git",
+   "status": 200,
+   "total": 2,
+   "months": {
+    "2016-08": [
+     63,
+     1,
+     2
+    ]
+   }
+  },
+  "tracknfield/track-js": {
+   "fetchedAt": "2026-10-17T01:02:39.431Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2016-08": [
+     52,
+     0,
+     1
+    ]
+   }
+  },
+  "tracknfield/track-scala": {
+   "fetchedAt": "2026-10-17T01:02:39.358Z",
+   "source": "git",
+   "status": 200,
+   "total": 1,
+   "months": {
+    "2016-08": [
+     110,
+     0,
+     1
+    ]
+   }
+  },
+  "woosh-agency/kiko-mobile": {
+   "fetchedAt": "2026-10-17T01:02:38.966Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "youbeo/boostable": {
+   "fetchedAt": "2026-10-17T01:02:45.008Z",
+   "source": "git",
+   "status": 200,
+   "total": 99,
+   "months": {
+    "2016-09": [
+     137,
+     1,
+     1
+    ]
+   }
+  },
+  "youbeo/chargebackdisputer.com": {
+   "fetchedAt": "2026-10-17T01:02:40.747Z",
+   "source": "git",
+   "status": 404,
+   "total": 0,
+   "months": {}
+  },
+  "youbeo/cluckbutton-webgl": {
+   "fetchedAt": "2026-10-17T01:02:41.679Z",
+   "source": "git",
+   "status": 200,
+   "total": 7,
+   "months": {
+    "2017-04": [
+     21,
+     0,
+     1
+    ],
+    "2017-02": [
+     5,
+     0,
+     1
+    ],
+    "2016-10": [
+     1,
+     13,
+     1
+    ],
+    "2015-11": [
+     573,
+     4,
+     4
+    ]
+   }
+  },
+  "getpopcraft/popcraft-app": {
+   "fetchedAt": "2026-10-17T01:08:05.624Z",
+   "source": "git",
+   "status": 200,
+   "total": 1534,
+   "months": {
+    "2026-10": [
+     284128,
+     45329,
+     766
+    ],
+    "2026-09": [
+     302298,
+     58594,
+     616
+    ],
+    "2026-07": [
+     16208,
+     3872,
+     25
+    ],
+    "2026-06": [
+     31097,
+     7498,
+     64
+    ]
+   }
+  },
+  "knoeone/vizpops": {
+   "fetchedAt": "2026-10-17T01:10:09.191Z",
+   "source": "git",
+   "status": 200,
+   "total": 1534,
+   "months": {
+    "2026-10": [
+     284128,
+     45329,
+     766
+    ],
+    "2026-09": [
+     302298,
+     58594,
+     616
+    ],
+    "2026-07": [
+     16208,
+     3872,
+     25
+    ],
+    "2026-06": [
+     45509,
+     9418,
+     117
+    ]
+   }
+  },
+  "spacedevin/topdowncity": {
+   "fetchedAt": "2026-10-17T01:11:59.107Z",
+   "source": "git",
+   "status": 200,
+   "total": 376,
+   "months": {
+    "2019-12": [
+     21019,
+     12738,
+     13
+    ],
+    "2019-11": [
+     144248,
+     56292,
+     103
+    ],
+    "2019-10": [
+     269825,
+     136097,
+     260
+    ]
+   }
+  }
+ }
+}
