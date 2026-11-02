@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-17T01:12:27Z",
+ "generatedAt": "2026-10-17T03:37:39Z",
  "families": [
   "ae-studio",
   "aeg",
@@ -23,32 +23,6 @@
   "tracknfield"
  ],
  "projects": [
-  {
-   "id": "work-aeg-presents",
-   "title": "AEG Presents",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Principal Software Architect",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2023-11-01",
-   "end": null,
-   "lastActivity": "2026-10-17",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "lines": {
-    "added": 0,
-    "deleted": 0,
-    "commits": 0,
-    "estimated": 6731484
-   }
-  },
   {
    "id": "work-agency-enterprise-aka-ae-studio",
    "title": "Agency Enterprise aka ae.studio",
@@ -120,78 +94,6 @@
     "finance",
     "live-events",
     "internal"
-   ],
-   "commits": 0,
-   "source": "manual"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "aeg-reggie",
-   "title": "Reggie",
-   "family": "aeg",
-   "kind": "app",
-   "status": "active",
-   "description": "A scalable, embeddable ticket presale and reporting platform I built for AEG Presents, about a year after I joined.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2024-11-01",
-   "end": null,
-   "lastActivity": "2026-10-16",
-   "attachTo": null,
-   "tags": [
-    "aeg",
-    "ticketing",
-    "presale",
-    "reporting",
-    "embeddable",
-    "live-events"
-   ],
-   "commits": 0,
-   "source": "manual"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "aeg-strata",
-   "title": "Strata",
-   "family": "aeg",
-   "kind": "app",
-   "status": "active",
-   "description": "A festival and event back-office platform I built for AEG Presents that manages credentials for on-site staff and guests. I started it about three months after joining.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2024-02-01",
-   "end": null,
-   "lastActivity": "2026-10-16",
-   "attachTo": null,
-   "tags": [
-    "aeg",
-    "festivals",
-    "events",
-    "back-office",
-    "credentials",
-    "live-events"
    ],
    "commits": 0,
    "source": "manual"
@@ -939,7 +841,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "active",
-   "description": "A Next.js app with a Drizzle database layer and Vitest, deployed to saaspop.vercel.app; 11 commits in one day in October 2026. The README is still the create-next-app default, so the product itself is not described.",
+   "description": "A directory of the SaaS products founders are promoting on X. Cron jobs pull posts and replies from tracked accounts, a parser scores the outbound links to pick out real product sites, Claude fleshes each one out, and the site lists them credited to the account that shared it, with per-product and per-handle pages. Next.js, Drizzle on Postgres and Vitest, deployed to saaspop.vercel.app; 11 commits in one day in October 2026.",
    "url": "https://saaspop.vercel.app",
    "repos": [
     "spacedevin/saaspop"
@@ -2925,47 +2827,29 @@
    }
   },
   {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "C#"
-   ],
-   "items": [],
+   "id": "work-aeg-presents",
+   "title": "AEG Presents",
+   "family": "career",
+   "kind": "work",
+   "status": "archived",
+   "description": "Principal Software Architect",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2023-11-01",
+   "end": "2026-02-28",
+   "lastActivity": "2026-02-28",
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "space",
-   "title": "Space Core",
-   "family": "personal",
-   "kind": "experiment",
-   "status": "active",
-   "description": "A private Unity (C#) project under Knoeone with the standard Assets/Scripts/Scenes layout, TextMesh Pro and the new Input System; 17 commits over two days in February 2026 with no README, so the game's content is unknown.",
-   "url": null,
-   "repos": [
-    "knoeone/space-core"
-   ],
-   "privateRepos": 1,
-   "start": "2021-01-01",
-   "end": null,
-   "lastActivity": "2026-02-12",
-   "attachTo": null,
-   "tags": [
-    "unity",
-    "csharp",
-    "game",
-    "prototype"
-   ],
-   "descriptionConfidence": 0.4,
-   "commits": 17,
-   "source": "github",
+   "stars": 0,
+   "languages": [],
+   "items": [],
    "lines": {
-    "added": 10772,
-    "deleted": 759,
-    "commits": 17
+    "added": 0,
+    "deleted": 0,
+    "commits": 0,
+    "estimated": 4727268
    }
   },
   {
@@ -5403,47 +5287,6 @@
     "packagist": []
    },
    "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-agencyenterprise-clickwheel-js",
-   "title": "ClickWheelJS",
-   "family": "ae-studio",
-   "kind": "library",
-   "status": "archived",
-   "description": "Published npm React component (clickwheel-js) that recreates the iPod click wheel with center, menu, play/pause and next/previous callbacks; an Agency Enterprise Same Day Skunkworks release with a demo site at clickwheeljs.com.",
-   "url": null,
-   "repos": [
-    "agencyenterprise/clickwheel-js"
-   ],
-   "privateRepos": 1,
-   "start": "2022-03-03",
-   "end": "2024-04-08",
-   "lastActivity": "2024-04-08",
-   "attachTo": null,
-   "drivePaths": [
-    "2025/clickwheel-js"
-   ],
-   "tags": [
-    "react",
-    "npm",
-    "ipod",
-    "ui-component",
-    "ae-studio"
-   ],
-   "descriptionConfidence": 0.75,
-   "commits": 6,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
    "languages": [
     "JavaScript"
    ],
@@ -6078,7 +5921,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "Ethereum token-swap dApp (ElioArmato/SunnySwap) built with RainbowKit, wagmi and Next.js; I has a 165-commit local checkout from June 2023, likely as a contributor.",
+   "description": "Ethereum token-swap dApp (ElioArmato/SunnySwap) for an outside client, built with RainbowKit, wagmi and Next.js. Contract work over summer 2023; 165 of its 331 commits are mine.",
    "url": null,
    "repos": [
     "elioarmato/sunnyswap"
@@ -6251,45 +6094,6 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-design-mysms",
-   "title": "My-SMS.net Design",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "Photoshop and HTML design for my-sms.net (2005), a web-to-SMS messaging site I built: logo, favicon, phone graphics, login and SMS pages.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2003-08-08",
-   "end": "2005-12-11",
-   "lastActivity": "2023-08-19",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/mysms"
-   ],
-   "files": 62,
-   "tags": [
-    "photoshop",
-    "sms",
-    "web-design",
-    "my-sms"
-   ],
-   "descriptionConfidence": 0.75,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
    "id": "drive-sunny",
    "title": "SSN13",
    "family": "personal",
@@ -6314,88 +6118,6 @@
    ],
    "descriptionConfidence": 0.4,
    "commits": 1,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-agencyenterprise-badbot",
-   "title": "Badbot API",
-   "family": "ae-studio",
-   "kind": "client",
-   "status": "archived",
-   "description": "Set of Python AWS Lambda packages (dispatcher, maestro, photo-gen v1/v2) with MongoDB for an Agency Enterprise AI photo-generation bot; 22 commits, October 2022.",
-   "url": null,
-   "repos": [
-    "agencyenterprise/badbot-api"
-   ],
-   "privateRepos": 1,
-   "start": "2022-10-10",
-   "end": "2023-07-14",
-   "lastActivity": "2023-07-14",
-   "attachTo": null,
-   "drivePaths": [
-    "macbook2000/ae/badbot-api"
-   ],
-   "tags": [
-    "python",
-    "aws-lambda",
-    "mongodb",
-    "ai",
-    "ae-studio"
-   ],
-   "descriptionConfidence": 0.5,
-   "commits": 22,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-agencyenterprise-instill-losangelena",
-   "title": "LosAngelena Landing",
-   "family": "ae-studio",
-   "kind": "client",
-   "status": "archived",
-   "description": "Webflow-exported landing page for LosAngelena ('Goodbye Workouts. Hello Playful Practice') hosted as an Instill Video creator site; 13 commits, February 2023.",
-   "url": null,
-   "repos": [
-    "agencyenterprise/instill-losangelena-landing"
-   ],
-   "privateRepos": 1,
-   "start": "2023-02-09",
-   "end": "2023-04-10",
-   "lastActivity": "2023-04-10",
-   "attachTo": null,
-   "drivePaths": [
-    "macbook2000/ae/instill-losangelena-landing"
-   ],
-   "tags": [
-    "webflow",
-    "landing",
-    "static",
-    "instill",
-    "ae-studio"
-   ],
-   "descriptionConfidence": 0.6,
-   "commits": 13,
    "source": "drive"
   },
   {
@@ -7784,56 +7506,6 @@
     "JavaScript"
    ],
    "items": [],
-   "releases": 4,
-   "majors": 0,
-   "latestRelease": {
-    "tag": "v1.1.1",
-    "date": "2016-05-17",
-    "repo": "spacedevin/squirrelly"
-   },
-   "id": "squirrelly",
-   "title": "Squirrelly",
-   "family": "personal",
-   "kind": "app",
-   "status": "archived",
-   "description": "An image and text sharing tool (squirrelly.io): paste straight from your clipboard or mobile device and get an anonymous URL. PHP on my Tipsy framework with MySQL/Postgres or local storage and a Heroku deploy button; 122 commits, 2014-2021.",
-   "url": "http://squirrelly.io",
-   "repos": [
-    "spacedevin/squirrelly"
-   ],
-   "privateRepos": 0,
-   "start": "2014-06-17",
-   "end": "2021-06-02",
-   "lastActivity": "2021-06-02",
-   "attachTo": null,
-   "tags": [
-    "php",
-    "tipsy",
-    "clipboard",
-    "sharing",
-    "heroku",
-    "postgres"
-   ],
-   "descriptionConfidence": 0.95,
-   "commits": 122,
-   "source": "github",
-   "lines": {
-    "added": 5863,
-    "deleted": 4035,
-    "commits": 118
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "JavaScript"
-   ],
-   "items": [],
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
@@ -8053,50 +7725,6 @@
    "stars": 0,
    "languages": [],
    "items": []
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "HTML"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "comtrya",
-   "title": "Comtrya",
-   "family": "personal",
-   "kind": "site",
-   "status": "archived",
-   "description": "A one-page placeholder landing site for the comtrya.app domain: a black page with an animated GIF and the tagline 'everything is better', served from GitHub Pages; 5 commits, Jan-Feb 2021.",
-   "url": null,
-   "repos": [
-    "spacedevin/comtrya.app"
-   ],
-   "privateRepos": 1,
-   "start": "2021-01-20",
-   "end": "2021-02-08",
-   "lastActivity": "2021-02-08",
-   "attachTo": null,
-   "tags": [
-    "html",
-    "landing-page",
-    "github-pages",
-    "domain"
-   ],
-   "descriptionConfidence": 0.7,
-   "commits": 5,
-   "source": "github",
-   "lines": {
-    "added": 21,
-    "deleted": 3,
-    "commits": 5
-   }
   },
   {
    "packages": {
@@ -9310,226 +8938,6 @@
     "packagist": []
    },
    "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-platformer",
-   "title": "Platformer Prototype",
-   "family": "freelance",
-   "kind": "game",
-   "status": "archived",
-   "description": "Unity 2D platformer prototype from April 2019 (devin-la/platformer), a single-commit learning project alongside the other unityjunk experiments.",
-   "url": null,
-   "repos": [
-    "devin-la/platformer"
-   ],
-   "privateRepos": 1,
-   "start": "2019-04-15",
-   "end": "2019-04-15",
-   "lastActivity": "2019-04-15",
-   "attachTo": null,
-   "drivePaths": [
-    "macbook2019/unityjunk/platformer"
-   ],
-   "tags": [
-    "unity",
-    "csharp",
-    "platformer",
-    "prototype"
-   ],
-   "descriptionConfidence": 0.45,
-   "commits": 1,
-   "source": "drive",
-   "lines": {
-    "added": 3000,
-    "deleted": 0,
-    "commits": 1
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "C#"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "platformer",
-   "title": "Platformer",
-   "family": "personal",
-   "kind": "game",
-   "status": "archived",
-   "description": "Unity platformer prototype scaffold (Assets/Packages/ProjectSettings) with a single initial commit.",
-   "url": null,
-   "repos": [
-    "spacedevin/platformer"
-   ],
-   "privateRepos": 1,
-   "start": "2019-04-15",
-   "end": "2019-04-15",
-   "lastActivity": "2019-04-15",
-   "attachTo": null,
-   "tags": [
-    "unity",
-    "csharp",
-    "platformer",
-    "prototype"
-   ],
-   "descriptionConfidence": 0.6,
-   "commits": 1,
-   "source": "github",
-   "lines": {
-    "added": 3000,
-    "deleted": 0,
-    "commits": 1
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-tds",
-   "title": "TDS",
-   "family": "freelance",
-   "kind": "game",
-   "status": "archived",
-   "description": "Unity top-down shooter prototype (robo2) with NavMesh components, one of several 2019 Unity experiments I kept in a unityjunk folder and pushed to devin-la/tds.",
-   "url": null,
-   "repos": [
-    "devin-la/tds"
-   ],
-   "privateRepos": 1,
-   "start": "2019-04-14",
-   "end": "2019-04-14",
-   "lastActivity": "2019-04-14",
-   "attachTo": null,
-   "drivePaths": [
-    "macbook2019/unityjunk/robo2"
-   ],
-   "tags": [
-    "unity",
-    "csharp",
-    "prototype",
-    "top-down-shooter"
-   ],
-   "descriptionConfidence": 0.5,
-   "commits": 2,
-   "source": "drive",
-   "lines": {
-    "added": 3006,
-    "deleted": 79,
-    "commits": 2
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "C#"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "tds",
-   "title": "TDS",
-   "family": "personal",
-   "kind": "game",
-   "status": "archived",
-   "description": "Unity top-down shooter prototype using the TopDownEngine asset and TimeFantasy RPG tiles; two commits including sword speed tweaks.",
-   "url": null,
-   "repos": [
-    "spacedevin/tds"
-   ],
-   "privateRepos": 1,
-   "start": "2019-04-14",
-   "end": "2019-04-14",
-   "lastActivity": "2019-04-14",
-   "attachTo": null,
-   "tags": [
-    "unity",
-    "csharp",
-    "topdownengine",
-    "prototype",
-    "gamedev"
-   ],
-   "descriptionConfidence": 0.7,
-   "commits": 2,
-   "source": "github",
-   "lines": {
-    "added": 3006,
-    "deleted": 79,
-    "commits": 2
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-agencyenterprise-illroots-stream",
-   "title": "Illroots Stream",
-   "family": "ae-studio",
-   "kind": "client",
-   "status": "archived",
-   "description": "React Native (Expo SDK 32) audio-streaming app for Illroots, built at Agency Enterprise in early 2019 using react-native-audio-streaming and music-control for lock-screen playback. Only two local commits survive on the drive.",
-   "url": null,
-   "repos": [
-    "agencyenterprise/illroots-stream"
-   ],
-   "privateRepos": 1,
-   "start": "2019-02-16",
-   "end": "2019-02-16",
-   "lastActivity": "2019-02-16",
-   "attachTo": null,
-   "drivePaths": [
-    "macbook2019/illroots/illroots-stream-react"
-   ],
-   "tags": [
-    "react-native",
-    "expo",
-    "audio",
-    "ae-studio",
-    "mobile"
-   ],
-   "descriptionConfidence": 0.6,
-   "commits": 2,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
    "languages": [
     "JavaScript"
    ],
@@ -9741,48 +9149,6 @@
     "deleted": 208,
     "commits": 4
    }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-agencyenterprise-homey-points",
-   "title": "HomeyPoints",
-   "family": "ae-studio",
-   "kind": "app",
-   "status": "archived",
-   "description": "An AE Studio full-stack TypeScript React/Node app generated with Krei (AE's boilerplate) using LinkedIn OAuth via Passport and docker-compose.",
-   "url": null,
-   "repos": [
-    "agencyenterprise/homey-points"
-   ],
-   "privateRepos": 1,
-   "start": "2018-09-19",
-   "end": "2018-10-11",
-   "lastActivity": "2018-10-11",
-   "attachTo": null,
-   "drivePaths": [
-    "macbook2019/homeypoints/homey-points"
-   ],
-   "tags": [
-    "typescript",
-    "react",
-    "node",
-    "docker",
-    "krei",
-    "ae-studio"
-   ],
-   "descriptionConfidence": 0.6,
-   "commits": 48,
-   "source": "drive"
   },
   {
    "packages": {
@@ -11391,50 +10757,6 @@
     "packagist": []
    },
    "stars": 0,
-   "languages": [
-    "C#"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "unity-bench",
-   "title": "Unity Bench",
-   "family": "personal",
-   "kind": "experiment",
-   "status": "archived",
-   "description": "Small Unity C# benchmark scene testing frame rate and collision handling, with an on-screen readout of the max value.",
-   "url": null,
-   "repos": [
-    "spacedevin/unity-bench"
-   ],
-   "privateRepos": 0,
-   "start": "2017-08-27",
-   "end": "2017-08-27",
-   "lastActivity": "2017-08-27",
-   "attachTo": null,
-   "tags": [
-    "unity",
-    "csharp",
-    "benchmark",
-    "gamedev"
-   ],
-   "descriptionConfidence": 0.8,
-   "commits": 3,
-   "source": "github",
-   "lines": {
-    "added": 218,
-    "deleted": 7,
-    "commits": 3
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
    "languages": [],
    "items": [],
    "releases": 0,
@@ -12382,45 +11704,6 @@
   {
    "packages": {
     "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-design-tailspin",
-   "title": "Tailspin",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "Design mockups (PSD, PDFs, JPGs) for Tailspin, a taxi/fleet app concept with separate customer and driver screens, including a cockpit taxi fleet asset pack.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2016-12-21",
-   "end": "2016-12-22",
-   "lastActivity": "2016-12-22",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/tailspin"
-   ],
-   "files": 10,
-   "tags": [
-    "design",
-    "mockup",
-    "taxi",
-    "mobile"
-   ],
-   "descriptionConfidence": 0.6,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
     "cargo": []
    },
    "stars": 0,
@@ -12619,46 +11902,6 @@
     "ui"
    ],
    "descriptionConfidence": 0.6,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-development-tds",
-   "title": "TDS",
-   "family": "personal",
-   "kind": "game",
-   "status": "archived",
-   "description": "A Unity (C#) game prototype named TDS (likely a top-down shooter) with an iOS build folder; about 1,100 files of project and assets.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2016-07-29",
-   "end": "2016-10-03",
-   "lastActivity": "2016-10-03",
-   "attachTo": null,
-   "drivePaths": [
-    "_Development/ios/TDS"
-   ],
-   "files": 1098,
-   "tags": [
-    "unity",
-    "csharp",
-    "ios",
-    "game",
-    "prototype"
-   ],
-   "descriptionConfidence": 0.5,
    "commits": 0,
    "source": "drive"
   },
@@ -13632,44 +12875,6 @@
     "ecommerce"
    ],
    "descriptionConfidence": 0.65,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-design-ocma",
-   "title": "OCMA marque",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "Logo and marque explorations (PSD, JPG rounds, nomination variants) for OCMA, Apr-Jun 2016. Design-only work for a client or competition.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2016-04-28",
-   "end": "2016-06-23",
-   "lastActivity": "2016-06-23",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/ocma"
-   ],
-   "files": 13,
-   "tags": [
-    "design",
-    "logo",
-    "branding"
-   ],
-   "descriptionConfidence": 0.5,
    "commits": 0,
    "source": "drive"
   },
@@ -14678,46 +13883,6 @@
     "packagist": []
    },
    "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-design-crunchbutton",
-   "title": "Crunchbutton design",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "Nearly a thousand design files for Crunchbutton: web layouts, cart and checkout buttons, the Cockpit ops dashboard (mobile and desktop), Dispatch and Driver app screens, achievements and app icons. my design work as Crunchbutton CTO, 2012-2015.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2012-09-11",
-   "end": "2015-10-27",
-   "lastActivity": "2015-10-27",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/crunchbutton"
-   ],
-   "files": 931,
-   "tags": [
-    "design",
-    "crunchbutton",
-    "ux",
-    "photoshop",
-    "mobile"
-   ],
-   "descriptionConfidence": 0.85,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
    "languages": [
     "JavaScript"
    ],
@@ -14800,45 +13965,6 @@
    ],
    "descriptionConfidence": 0.65,
    "commits": 100,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-development-turnbased",
-   "title": "Turnbased (Unity)",
-   "family": "personal",
-   "kind": "experiment",
-   "status": "archived",
-   "description": "A Unity C# prototype for a turn-based game, Sep 2015 (1,288 files, no README).",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2015-09-24",
-   "end": "2015-09-24",
-   "lastActivity": "2015-09-24",
-   "attachTo": null,
-   "drivePaths": [
-    "_Development/ios/turnbased"
-   ],
-   "files": 1288,
-   "tags": [
-    "unity",
-    "csharp",
-    "game",
-    "prototype"
-   ],
-   "descriptionConfidence": 0.5,
-   "commits": 0,
    "source": "drive"
   },
   {
@@ -15906,51 +15032,6 @@
     "packagist": []
    },
    "stars": 0,
-   "languages": [
-    "PHP"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "cana-sample",
-   "title": "Cana Sample App",
-   "family": "personal",
-   "kind": "experiment",
-   "status": "archived",
-   "description": "Sample implementation of Cana, my PHP MVC framework for rapid object-oriented development (the framework later powering Crunchbutton), demonstrating ORM-style object loading, caching and class aliasing.",
-   "url": null,
-   "repos": [
-    "spacedevin/cana-sample"
-   ],
-   "privateRepos": 0,
-   "start": "2012-11-27",
-   "end": "2012-12-18",
-   "lastActivity": "2012-12-18",
-   "attachTo": null,
-   "tags": [
-    "php",
-    "cana",
-    "framework",
-    "mvc",
-    "sample"
-   ],
-   "descriptionConfidence": 0.85,
-   "commits": 4,
-   "source": "github",
-   "lines": {
-    "added": 3245,
-    "deleted": 1043,
-    "commits": 4
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
    "languages": [],
    "items": [],
    "releases": 0,
@@ -15983,51 +15064,6 @@
    "descriptionConfidence": 0.8,
    "commits": 0,
    "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-cana-sample",
-   "title": "Cana sample app",
-   "family": "personal",
-   "kind": "library",
-   "status": "archived",
-   "description": "Sample application (db, include, www) for Cana, my PHP framework, from Nov 2012; 3 commits on arzynik/cana-sample.",
-   "url": null,
-   "repos": [
-    "arzynik/cana-sample"
-   ],
-   "privateRepos": 1,
-   "start": "2012-11-27",
-   "end": "2012-11-27",
-   "lastActivity": "2012-11-27",
-   "attachTo": null,
-   "drivePaths": [
-    "_Sites/cana-sample"
-   ],
-   "tags": [
-    "php",
-    "cana",
-    "framework",
-    "example"
-   ],
-   "descriptionConfidence": 0.6,
-   "commits": 3,
-   "source": "drive",
-   "lines": {
-    "added": 3245,
-    "deleted": 1043,
-    "commits": 4
-   }
   },
   {
    "packages": {
@@ -16146,44 +15182,6 @@
     "game"
    ],
    "descriptionConfidence": 0.45,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-design-ptec",
-   "title": "PTEC Logo",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "Logo concepts (Illustrator/Photoshop) for a client abbreviated PTEC; freelance design work.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2012-05-08",
-   "end": "2012-07-16",
-   "lastActivity": "2012-07-16",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/ptec"
-   ],
-   "files": 5,
-   "tags": [
-    "logo",
-    "illustrator",
-    "client"
-   ],
-   "descriptionConfidence": 0.4,
    "commits": 0,
    "source": "drive"
   },
@@ -17019,45 +16017,6 @@
     "deleted": 3261,
     "commits": 13
    }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-design-rampage",
-   "title": "Rampage Design Concepts",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "Set of website design concepts (exciting, light, messy, modern, sleek, vintage) plus posters and a 2010 demo reel for a studio called Rampage. Design pitch work, likely from the Luma era around 2010.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2010-05-11",
-   "end": "2011-10-03",
-   "lastActivity": "2011-10-03",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/rampage"
-   ],
-   "files": 16,
-   "tags": [
-    "photoshop",
-    "web-design",
-    "concepts",
-    "vfx"
-   ],
-   "descriptionConfidence": 0.5,
-   "commits": 0,
-   "source": "drive"
   },
   {
    "packages": {
@@ -18109,45 +17068,6 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-design-wow",
-   "title": "Cannibal Cupcake guild site",
-   "family": "design",
-   "kind": "personal",
-   "status": "archived",
-   "description": "Design for my World of Warcraft guild sites (Cannibal Cupcake, snakesvent.com): headers, Photoshop layouts, a user-info PHP snippet and forum theme packages, January 2009.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2009-01-24",
-   "end": "2009-01-27",
-   "lastActivity": "2009-01-27",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/wow"
-   ],
-   "files": 192,
-   "tags": [
-    "photoshop",
-    "wow",
-    "guild",
-    "forum-theme"
-   ],
-   "descriptionConfidence": 0.6,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
    "id": "drive-web-zepastudios",
    "title": "Zepa Studios site",
    "family": "personal",
@@ -18678,44 +17598,6 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-design-litepay",
-   "title": "LitePay design",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "Photoshop and web assets for LitePay: buttons, card logos, banners and page graphics for the payment site.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2006-02-06",
-   "end": "2006-09-17",
-   "lastActivity": "2006-09-17",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/litepay"
-   ],
-   "files": 328,
-   "tags": [
-    "photoshop",
-    "payments",
-    "ui"
-   ],
-   "descriptionConfidence": 0.7,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
    "id": "drive-web-litepay",
    "title": "LitePay",
    "family": "personal",
@@ -18819,44 +17701,6 @@
     "friendbot"
    ],
    "descriptionConfidence": 0.8,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-design-texterm-com",
-   "title": "Texterm.com",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "Layout and logo design for texterm.com, a 2006 texting/contacts web idea; only Photoshop files and a zip remain.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2006-06-30",
-   "end": "2006-07-21",
-   "lastActivity": "2006-07-21",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/texterm.com"
-   ],
-   "files": 10,
-   "tags": [
-    "photoshop",
-    "layout",
-    "sms"
-   ],
-   "descriptionConfidence": 0.4,
    "commits": 0,
    "source": "drive"
   },
@@ -20610,7 +19454,7 @@
    "family": "personal",
    "kind": "hosting",
    "status": "archived",
-   "description": "ArzHost (arzhost.com), my cPanel-based web hosting business (2004-2005): the PHP marketing site with plans and signup, plus the hosted client sites it served (dislexikfilms.com, my-sms.net, omish.org, qlint.com, superfriends.biz, tdusgaming.com, toujoursphotography.com, vampyredork.com and others). 9,660 files.",
+   "description": "ArzHost (arzhost.com), my cPanel-based web hosting business (2004-2005): the PHP marketing site with plans and signup, plus the hosted client sites it served (dislexikfilms.com, my-sms.net, qlint.com, superfriends.biz, tdusgaming.com, toujoursphotography.com, vampyredork.com and others). 9,660 files.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -20630,45 +19474,6 @@
     "clients"
    ],
    "descriptionConfidence": 0.9,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-web-omish",
-   "title": "Omish",
-   "family": "personal",
-   "kind": "personal",
-   "status": "archived",
-   "description": "Omish.org (2005), a PHP site I wrote for 'Open Minded Individual Spiritual Healing', a personal philosophy/anti-dogma project with FAQ, questions and information pages.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2005-04-24",
-   "end": "2005-04-25",
-   "lastActivity": "2005-04-25",
-   "attachTo": null,
-   "drivePaths": [
-    "web/omish"
-   ],
-   "files": 63,
-   "tags": [
-    "php",
-    "philosophy",
-    "personal",
-    "2005"
-   ],
-   "descriptionConfidence": 0.7,
    "commits": 0,
    "source": "drive"
   },
@@ -20747,44 +19552,6 @@
     "arzdev"
    ],
    "descriptionConfidence": 0.9,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-web-freestuff",
-   "title": "Free Junk",
-   "family": "personal",
-   "kind": "site",
-   "status": "archived",
-   "description": "A single-page PHP 'Free Junk' freebies listing site with TOS and tooltip script, April 2005.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2005-04-20",
-   "end": "2005-04-20",
-   "lastActivity": "2005-04-20",
-   "attachTo": null,
-   "drivePaths": [
-    "web/freestuff"
-   ],
-   "files": 20,
-   "tags": [
-    "php",
-    "freebies",
-    "2005"
-   ],
-   "descriptionConfidence": 0.5,
    "commits": 0,
    "source": "drive"
   },
@@ -20905,45 +19672,6 @@
     "photoshop"
    ],
    "descriptionConfidence": 0.55,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-web-xeno",
-   "title": "Xeno (arzdevshops / HWF)",
-   "family": "personal",
-   "kind": "experiment",
-   "status": "archived",
-   "description": "Two small PHP+Flash Remoting shop projects from early 2005, 'arzdevshops' and 'hwf' (order, gateway, remoting, PHPMailer); an e-commerce experiment for ArzDev.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2005-02-25",
-   "end": "2005-03-11",
-   "lastActivity": "2005-03-11",
-   "attachTo": null,
-   "drivePaths": [
-    "web/xeno"
-   ],
-   "files": 38,
-   "tags": [
-    "php",
-    "flash-remoting",
-    "ecommerce",
-    "arzdev"
-   ],
-   "descriptionConfidence": 0.5,
    "commits": 0,
    "source": "drive"
   },
@@ -21141,45 +19869,6 @@
     "photoshop"
    ],
    "descriptionConfidence": 0.7,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-design-apez",
-   "title": "Apez Avatars",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "Photoshop signature and avatar art (apez, dominus, orion, arzynik) for the Apez gaming clan, 2004.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2004-03-15",
-   "end": "2004-11-07",
-   "lastActivity": "2004-11-07",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/apez"
-   ],
-   "files": 11,
-   "tags": [
-    "photoshop",
-    "avatars",
-    "apez",
-    "gaming"
-   ],
-   "descriptionConfidence": 0.6,
    "commits": 0,
    "source": "drive"
   },
@@ -21514,45 +20203,6 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-web-arzynik-com",
-   "title": "arzynik.com (SA Rock)",
-   "family": "personal",
-   "kind": "site",
-   "status": "archived",
-   "description": "The arzynik.com folder from spring 2004 containing only a 'sarock' site, a small rock-music site I was building.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2004-04-21",
-   "end": "2004-05-12",
-   "lastActivity": "2004-05-12",
-   "attachTo": null,
-   "drivePaths": [
-    "web/arzynik.com"
-   ],
-   "files": 54,
-   "tags": [
-    "php",
-    "html",
-    "music",
-    "arzynik"
-   ],
-   "descriptionConfidence": 0.45,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
    "id": "drive-web-irc",
    "title": "Web IRC",
    "family": "personal",
@@ -21631,84 +20281,6 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-design-cherub",
-   "title": "Arzynik Cherub",
-   "family": "design",
-   "kind": "design",
-   "status": "archived",
-   "description": "The Arzynik 'Cherub' artwork rendered as wallpapers and ad banners in every standard size (125x125 to 1280x960), March 2004.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2004-03-31",
-   "end": "2004-03-31",
-   "lastActivity": "2004-03-31",
-   "attachTo": null,
-   "drivePaths": [
-    "_Design/cherub"
-   ],
-   "files": 18,
-   "tags": [
-    "photoshop",
-    "wallpaper",
-    "banners",
-    "arzynik"
-   ],
-   "descriptionConfidence": 0.8,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-web-arzynik-co-uk",
-   "title": "Arzynik.co.uk",
-   "family": "personal",
-   "kind": "site",
-   "status": "archived",
-   "description": "A three-file PHP+MySQL 'rated links' top-50 page with hit counting for the arzynik.co.uk domain, March 2004.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2004-03-26",
-   "end": "2004-03-26",
-   "lastActivity": "2004-03-26",
-   "attachTo": null,
-   "drivePaths": [
-    "web/arzynik.co.uk"
-   ],
-   "files": 6,
-   "tags": [
-    "php",
-    "mysql",
-    "links",
-    "arzynik"
-   ],
-   "descriptionConfidence": 0.65,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
    "id": "drive-development-autologin",
    "title": "AutoLogin",
    "family": "personal",
@@ -21732,46 +20304,6 @@
     "utility"
    ],
    "descriptionConfidence": 0.4,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-web-mormonarmy",
-   "title": "MormonArmy.com",
-   "family": "personal",
-   "kind": "site",
-   "status": "archived",
-   "description": "MormonArmy.com (2004), a PHP+MySQL 'SLC Concerts' listing site for the Salt Lake City music scene written by me, with an 'army' photo section.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2004-03-19",
-   "end": "2004-03-19",
-   "lastActivity": "2004-03-19",
-   "attachTo": null,
-   "drivePaths": [
-    "web/mormonarmy"
-   ],
-   "files": 64,
-   "tags": [
-    "php",
-    "mysql",
-    "concerts",
-    "salt-lake",
-    "2004"
-   ],
-   "descriptionConfidence": 0.75,
    "commits": 0,
    "source": "drive"
   },
@@ -22738,19 +21270,6 @@
    "url": null
   },
   {
-   "projectId": "drive-design-mysms",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2003-08-08",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "my-sms.net first captured by the Wayback Machine as \"Handy Klingeltoene SMSbilder\"",
-   "url": "https://web.archive.org/web/20030808/http://my-sms.net/"
-  },
-  {
    "projectId": "drive-development-autologin",
    "repo": null,
    "type": "created",
@@ -23158,19 +21677,6 @@
    "url": null
   },
   {
-   "projectId": "drive-design-apez",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2004-03-15",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "apez (11 files on the drive)",
-   "url": null
-  },
-  {
    "projectId": "drive-web-eltoro",
    "repo": null,
    "type": "created",
@@ -23210,19 +21716,6 @@
    "url": null
   },
   {
-   "projectId": "drive-web-mormonarmy",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2004-03-19",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "mormonarmy (64 files on the drive, dated from path years)",
-   "url": null
-  },
-  {
    "projectId": "drive-development-autologin",
    "repo": null,
    "type": "archived",
@@ -23233,32 +21726,6 @@
    "major": false,
    "count": 1,
    "summary": "AutoLogin last touched",
-   "url": null
-  },
-  {
-   "projectId": "drive-web-arzynik-co-uk",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2004-03-26",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "arzynik.co.uk (6 files on the drive, dated from path years)",
-   "url": null
-  },
-  {
-   "projectId": "drive-design-cherub",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2004-03-31",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "cherub (18 files on the drive)",
    "url": null
   },
   {
@@ -23285,19 +21752,6 @@
    "major": false,
    "count": 1,
    "summary": "ICQ_multi-pager last touched",
-   "url": null
-  },
-  {
-   "projectId": "drive-web-arzynik-com",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2004-04-21",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "arzynik.com (54 files on the drive, dated from path years)",
    "url": null
   },
   {
@@ -23330,19 +21784,6 @@
     "flash",
     "remoting"
    ]
-  },
-  {
-   "projectId": "drive-web-arzynik-com",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2004-05-12",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "arzynik.com last touched",
-   "url": null
   },
   {
    "projectId": "drive-web-chocobo-us",
@@ -23618,19 +22059,6 @@
    "url": null
   },
   {
-   "projectId": "drive-design-apez",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2004-11-07",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "apez last touched",
-   "url": null
-  },
-  {
    "projectId": "drive-web-apez",
    "repo": null,
    "type": "created",
@@ -23783,19 +22211,6 @@
    "url": null
   },
   {
-   "projectId": "drive-web-xeno",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2005-02-25",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "xeno (38 files on the drive, dated from path years)",
-   "url": null
-  },
-  {
    "projectId": "work-owl-technology",
    "repo": null,
    "type": "work",
@@ -23820,19 +22235,6 @@
    "count": 1,
    "summary": "arzdev.com first captured by the Wayback Machine as \"ArzDev\"",
    "url": "https://web.archive.org/web/20050302/http://arzdev.com/"
-  },
-  {
-   "projectId": "drive-design-mysms",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2005-03-07",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "mysms (62 files on the drive)",
-   "url": null
   },
   {
    "projectId": "drive-web-usenet",
@@ -23889,19 +22291,6 @@
     "php",
     "cms"
    ]
-  },
-  {
-   "projectId": "drive-web-xeno",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2005-03-11",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "xeno last touched",
-   "url": null
   },
   {
    "projectId": "drive-web-aarmade",
@@ -24034,19 +22423,6 @@
    "url": "https://web.archive.org/web/20050419/http://radioradio.us/"
   },
   {
-   "projectId": "drive-web-freestuff",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2005-04-20",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "freestuff (20 files on the drive, dated from path years)",
-   "url": null
-  },
-  {
    "projectId": "legacy-portfolio",
    "repo": null,
    "type": "project",
@@ -24101,32 +22477,6 @@
    "major": false,
    "count": 1,
    "summary": "sexname.net last touched",
-   "url": null
-  },
-  {
-   "projectId": "drive-web-omish",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2005-04-24",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "omish (63 files on the drive, dated from path years)",
-   "url": null
-  },
-  {
-   "projectId": "drive-web-omish",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2005-04-25",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "omish last touched",
    "url": null
   },
   {
@@ -25070,19 +23420,6 @@
    ]
   },
   {
-   "projectId": "drive-design-mysms",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2005-12-11",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "mysms last touched",
-   "url": null
-  },
-  {
    "projectId": "drive-web-my-sms-net",
    "repo": null,
    "type": "archived",
@@ -25185,19 +23522,6 @@
    "count": 1,
    "summary": "myspacefriendbot last touched",
    "url": null
-  },
-  {
-   "projectId": "drive-design-litepay",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2006-02-06",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "litepay.com first captured by the Wayback Machine as \"Lite Pay - If only life was this easy\"",
-   "url": "https://web.archive.org/web/20060206/http://litepay.com/"
   },
   {
    "projectId": "drive-web-thelata",
@@ -25344,19 +23668,6 @@
    "major": false,
    "count": 1,
    "summary": "whoiskeep.com last touched",
-   "url": null
-  },
-  {
-   "projectId": "drive-design-litepay",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2006-04-25",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "litepay (328 files on the drive)",
    "url": null
   },
   {
@@ -25524,19 +23835,6 @@
    "url": "https://sourceforge.net/projects/osgallery/"
   },
   {
-   "projectId": "drive-design-texterm-com",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2006-06-30",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "texterm.com (10 files on the drive)",
-   "url": null
-  },
-  {
    "projectId": "work-friendbot",
    "repo": null,
    "type": "created",
@@ -25586,19 +23884,6 @@
    "major": false,
    "count": 1,
    "summary": "friendstorm (5 files on the drive)",
-   "url": null
-  },
-  {
-   "projectId": "drive-design-texterm-com",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2006-07-21",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "texterm.com last touched",
    "url": null
   },
   {
@@ -25693,19 +23978,6 @@
    "tag": null,
    "name": null,
    "date": "2006-09-13",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "litepay last touched",
-   "url": null
-  },
-  {
-   "projectId": "drive-design-litepay",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2006-09-17",
    "prerelease": false,
    "major": false,
    "count": 1,
@@ -26608,32 +24880,6 @@
    "url": "https://web.archive.org/web/20090107/http://zepastudios.com/"
   },
   {
-   "projectId": "drive-design-wow",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2009-01-24",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "wow (192 files on the drive)",
-   "url": null
-  },
-  {
-   "projectId": "drive-design-wow",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2009-01-27",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "wow last touched",
-   "url": null
-  },
-  {
    "projectId": "drive-web-radioradio-us",
    "repo": null,
    "type": "archived",
@@ -27163,24 +25409,6 @@
    "repo": null,
    "type": "project",
    "tag": null,
-   "name": "Omish.org",
-   "date": "2010-01-15",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "/portfolio/omish/",
-   "tags": [
-    "php",
-    "community",
-    "design"
-   ]
-  },
-  {
-   "projectId": "legacy-portfolio",
-   "repo": null,
-   "type": "project",
-   "tag": null,
    "name": "BigBrother external",
    "date": "2010-01-25",
    "prerelease": false,
@@ -27322,19 +25550,6 @@
     "photo",
     "gallery"
    ]
-  },
-  {
-   "projectId": "drive-design-rampage",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2010-05-11",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "rampage (16 files on the drive)",
-   "url": null
   },
   {
    "projectId": "e338",
@@ -28653,19 +26868,6 @@
    "url": "https://web.archive.org/web/20110925/http://myspacehelpers.com/"
   },
   {
-   "projectId": "drive-design-rampage",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2011-10-03",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "rampage last touched",
-   "url": null
-  },
-  {
    "projectId": "drive-development-urlrunner",
    "repo": null,
    "type": "created",
@@ -29463,19 +27665,6 @@
    ]
   },
   {
-   "projectId": "drive-design-ptec",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2012-05-08",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "ptec (5 files on the drive)",
-   "url": null
-  },
-  {
    "projectId": "beerplease",
    "repo": "knoeone/beerplease",
    "type": "tag",
@@ -29658,19 +27847,6 @@
    "url": "https://web.archive.org/web/20120710/http://myspacefriendbot.com/"
   },
   {
-   "projectId": "drive-design-ptec",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2012-07-16",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "ptec last touched",
-   "url": null
-  },
-  {
    "projectId": "legacy-portfolio",
    "repo": null,
    "type": "project",
@@ -29756,19 +27932,6 @@
    "url": null
   },
   {
-   "projectId": "drive-design-crunchbutton",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2012-09-11",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "crunchbutton (931 files on the drive)",
-   "url": null
-  },
-  {
    "projectId": "drive-pie",
    "repo": "devin-la/pie",
    "type": "created",
@@ -29805,32 +27968,6 @@
    "major": false,
    "count": 1,
    "summary": "indyfund (999 files on the drive)",
-   "url": null
-  },
-  {
-   "projectId": "cana-sample",
-   "repo": "spacedevin/cana-sample",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2012-11-27",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "cana-sample started (creator, 4 commits)",
-   "url": "https://github.com/spacedevin/cana-sample"
-  },
-  {
-   "projectId": "drive-cana-sample",
-   "repo": "arzynik/cana-sample",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2012-11-27",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "cana-sample started (3 commits)",
    "url": null
   },
   {
@@ -30999,32 +29136,6 @@
    ]
   },
   {
-   "projectId": "squirrelly",
-   "repo": "spacedevin/squirrelly",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2014-06-17",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "squirrelly started (creator, 122 commits)",
-   "url": "https://github.com/spacedevin/squirrelly"
-  },
-  {
-   "projectId": "squirrelly",
-   "repo": "arzynik/squirrelly",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2014-06-17",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "squirrelly local history starts (112 commits on the drive)",
-   "url": null
-  },
-  {
    "projectId": "legacy-drink",
    "repo": null,
    "type": "post",
@@ -31877,19 +29988,6 @@
    "url": null
   },
   {
-   "projectId": "drive-development-turnbased",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2015-09-24",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "turnbased (1288 files on the drive)",
-   "url": null
-  },
-  {
    "projectId": "tipsy",
    "repo": "tipsyphp/tipsy",
    "type": "release",
@@ -32064,19 +30162,6 @@
    "count": 2,
    "summary": null,
    "url": "https://github.com/spacedevin/github-to-slack/releases/tag/v0.1.0"
-  },
-  {
-   "projectId": "drive-design-crunchbutton",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2015-10-27",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "crunchbutton last touched",
-   "url": null
   },
   {
    "projectId": "juryoku",
@@ -32580,32 +30665,6 @@
    "url": "https://github.com/spacedevin/osFileManager/releases/tag/v2.2.0"
   },
   {
-   "projectId": "squirrelly",
-   "repo": "spacedevin/squirrelly",
-   "type": "tag",
-   "tag": null,
-   "name": null,
-   "date": "2015-11-29",
-   "prerelease": false,
-   "major": false,
-   "count": 3,
-   "summary": null,
-   "url": "https://github.com/spacedevin/squirrelly/releases/tag/undefined"
-  },
-  {
-   "projectId": "squirrelly",
-   "repo": "spacedevin/squirrelly",
-   "type": "release",
-   "tag": "v1.0.2",
-   "name": "v1.0.0",
-   "date": "2015-11-29",
-   "prerelease": false,
-   "major": false,
-   "count": 3,
-   "summary": null,
-   "url": "https://github.com/spacedevin/squirrelly/releases/tag/v1.0.0"
-  },
-  {
    "projectId": "tipsy",
    "repo": "tipsyphp/tipsy-hello-world",
    "type": "created",
@@ -32727,32 +30786,6 @@
    "count": 1,
    "summary": null,
    "url": "https://github.com/spacedevin/pulpoloco/releases/tag/undefined"
-  },
-  {
-   "projectId": "squirrelly",
-   "repo": "spacedevin/squirrelly",
-   "type": "tag",
-   "tag": null,
-   "name": null,
-   "date": "2015-11-30",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "https://github.com/spacedevin/squirrelly/releases/tag/undefined"
-  },
-  {
-   "projectId": "squirrelly",
-   "repo": "spacedevin/squirrelly",
-   "type": "release",
-   "tag": "v1.0.3",
-   "name": "v1.0.3",
-   "date": "2015-11-30",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "https://github.com/spacedevin/squirrelly/releases/tag/v1.0.3"
   },
   {
    "projectId": "urlrunner",
@@ -33776,32 +31809,6 @@
    "url": null
   },
   {
-   "projectId": "squirrelly",
-   "repo": "spacedevin/squirrelly",
-   "type": "tag",
-   "tag": null,
-   "name": null,
-   "date": "2016-01-18",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "https://github.com/spacedevin/squirrelly/releases/tag/undefined"
-  },
-  {
-   "projectId": "squirrelly",
-   "repo": "spacedevin/squirrelly",
-   "type": "release",
-   "tag": "v1.1.0",
-   "name": "v1.1.0",
-   "date": "2016-01-18",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "https://github.com/spacedevin/squirrelly/releases/tag/v1.1.0"
-  },
-  {
    "projectId": "beerplease",
    "repo": "spacedevin/beerplease",
    "type": "release",
@@ -34179,19 +32186,6 @@
    "url": null
   },
   {
-   "projectId": "drive-design-ocma",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2016-04-28",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "ocma (13 files on the drive)",
-   "url": null
-  },
-  {
    "projectId": "legacy-portfolio",
    "repo": null,
    "type": "project",
@@ -34300,32 +32294,6 @@
    "count": 1,
    "summary": "Archive release",
    "url": "https://github.com/spacedevin/osFileManager/releases/tag/v1.1.0"
-  },
-  {
-   "projectId": "squirrelly",
-   "repo": "spacedevin/squirrelly",
-   "type": "tag",
-   "tag": null,
-   "name": null,
-   "date": "2016-05-17",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "https://github.com/spacedevin/squirrelly/releases/tag/undefined"
-  },
-  {
-   "projectId": "squirrelly",
-   "repo": "spacedevin/squirrelly",
-   "type": "release",
-   "tag": "v1.1.1",
-   "name": "v1.1.1",
-   "date": "2016-05-17",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "https://github.com/spacedevin/squirrelly/releases/tag/v1.1.1"
   },
   {
    "projectId": "cheryl",
@@ -34571,19 +32539,6 @@
    "count": 1,
    "summary": "beerplease.co first captured by the Wayback Machine as \"Beer Please!\"",
    "url": "https://web.archive.org/web/20160616/http://beerplease.co/"
-  },
-  {
-   "projectId": "drive-design-ocma",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2016-06-23",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "ocma last touched",
-   "url": null
   },
   {
    "projectId": "wowstat",
@@ -34899,19 +32854,6 @@
    "url": null
   },
   {
-   "projectId": "drive-development-tds",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2016-07-29",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "TDS (1098 files on the drive)",
-   "url": null
-  },
-  {
    "projectId": "drive-nomad",
    "repo": "devin-la/nomad",
    "type": "created",
@@ -35185,19 +33127,6 @@
    "url": "https://web.archive.org/web/20161003/http://kaytea.com/"
   },
   {
-   "projectId": "drive-development-tds",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2016-10-03",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "TDS last touched",
-   "url": null
-  },
-  {
    "projectId": "ae-client-work",
    "repo": "agencyenterprise/carlsjr",
    "type": "created",
@@ -35377,32 +33306,6 @@
    "major": false,
    "count": 1,
    "summary": "nova local history starts (92 commits on the drive)",
-   "url": null
-  },
-  {
-   "projectId": "drive-design-tailspin",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2016-12-21",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "tailspin (10 files on the drive)",
-   "url": null
-  },
-  {
-   "projectId": "drive-design-tailspin",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2016-12-22",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "tailspin last touched",
    "url": null
   },
   {
@@ -36463,19 +34366,6 @@
    "url": null
   },
   {
-   "projectId": "squirrelly",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2017-05-24",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "squirrelly.io first captured by the Wayback Machine as \"Squirrelly\"",
-   "url": "https://web.archive.org/web/20170524/http://squirrelly.io/"
-  },
-  {
    "projectId": "drive-development-car3",
    "repo": null,
    "type": "archived",
@@ -36617,19 +34507,6 @@
    "count": 1,
    "summary": "ae last touched",
    "url": null
-  },
-  {
-   "projectId": "unity-bench",
-   "repo": "spacedevin/unity-bench",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2017-08-27",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "unity-bench started (creator, 3 commits)",
-   "url": "https://github.com/spacedevin/unity-bench"
   },
   {
    "projectId": "juryoku",
@@ -37860,19 +35737,6 @@
    "url": "https://web.archive.org/web/20180809/http://devin.pro/"
   },
   {
-   "projectId": "drive-agencyenterprise-homey-points",
-   "repo": "agencyenterprise/homey-points",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2018-09-19",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "homey-points started (48 commits)",
-   "url": null
-  },
-  {
    "projectId": "drive-agencyenterprise-much-better-chat",
    "repo": "agencyenterprise/much-better-chat",
    "type": "created",
@@ -38104,71 +35968,6 @@
    "major": false,
    "count": 2,
    "summary": "chicagoist-assets local history starts (20 commits on the drive)",
-   "url": null
-  },
-  {
-   "projectId": "drive-agencyenterprise-illroots-stream",
-   "repo": "agencyenterprise/illroots-stream",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2019-02-16",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "illroots-stream started (2 commits)",
-   "url": null
-  },
-  {
-   "projectId": "drive-tds",
-   "repo": "devin-la/tds",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2019-04-14",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "tds started (2 commits)",
-   "url": null
-  },
-  {
-   "projectId": "tds",
-   "repo": "spacedevin/tds",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2019-04-14",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "tds started (creator, 2 commits)",
-   "url": null
-  },
-  {
-   "projectId": "drive-platformer",
-   "repo": "devin-la/platformer",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2019-04-15",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "platformer started (1 commits)",
-   "url": null
-  },
-  {
-   "projectId": "platformer",
-   "repo": "spacedevin/platformer",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2019-04-15",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "platformer started (creator, 1 commits)",
    "url": null
   },
   {
@@ -39037,32 +36836,6 @@
    "url": "https://web.archive.org/web/20210101/http://getgratz.com/"
   },
   {
-   "projectId": "space",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2021-01-01",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "space.la first captured by the Wayback Machine as \"Welcome to Los Angeles\"",
-   "url": "https://web.archive.org/web/20210101/http://space.la/"
-  },
-  {
-   "projectId": "comtrya",
-   "repo": "spacedevin/comtrya.app",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2021-01-20",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "comtrya.app started (creator, 5 commits)",
-   "url": null
-  },
-  {
    "projectId": "drive-agencyenterprise-billbox",
    "repo": "agencyenterprise/billbox",
    "type": "created",
@@ -39601,19 +37374,6 @@
    "url": null
   },
   {
-   "projectId": "drive-agencyenterprise-clickwheel-js",
-   "repo": "agencyenterprise/clickwheel-js",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2022-03-03",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "clickwheel-js started (6 commits)",
-   "url": null
-  },
-  {
    "projectId": "drive-agencyenterprise-spacex-shopify",
    "repo": "agencyenterprise/spacex-shopify-theme",
    "type": "created",
@@ -39887,19 +37647,6 @@
    "url": "https://web.archive.org/web/20220928/http://ionicvideochat.com/"
   },
   {
-   "projectId": "drive-agencyenterprise-badbot",
-   "repo": "agencyenterprise/badbot-api",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2022-10-10",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "badbot-api started (22 commits)",
-   "url": null
-  },
-  {
    "projectId": "ae-client-work",
    "repo": "agencyenterprise/hack-gratz",
    "type": "created",
@@ -39962,19 +37709,6 @@
    "major": false,
    "count": 1,
    "summary": "gratz-next started (creator, 4 commits)",
-   "url": null
-  },
-  {
-   "projectId": "drive-agencyenterprise-instill-losangelena",
-   "repo": "agencyenterprise/instill-losangelena-landing",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2023-02-09",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "instill-losangelena-landing started (13 commits)",
    "url": null
   },
   {
@@ -40080,19 +37814,6 @@
    "count": 1,
    "summary": "sunny started (1 commits)",
    "url": null
-  },
-  {
-   "projectId": "drive-design-mysms",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2023-08-19",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "my-sms.net last captured (794 captures over 20 years)",
-   "url": "https://web.archive.org/web/20230819/http://my-sms.net/"
   },
   {
    "projectId": "devin-la-retro",
@@ -40351,7 +38072,7 @@
    "prerelease": false,
    "major": true,
    "count": 1,
-   "summary": "Principal Software Architect at AEG Presents (November 2023 till right this second)",
+   "summary": "Principal Software Architect at AEG Presents (November 2023 till February 2026)",
    "url": "/me/"
   },
   {
@@ -40654,19 +38375,6 @@
    "url": null
   },
   {
-   "projectId": "aeg-strata",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2024-02-01",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "Strata: started the festival back-office and credentialing platform at AEG Presents",
-   "url": null
-  },
-  {
    "projectId": "hypery",
    "repo": null,
    "type": "created",
@@ -40743,19 +38451,6 @@
    "count": 1,
    "summary": "nanana.ai first captured by the Wayback Machine as \"Nanana - AI Personalized Recipes\"",
    "url": "https://web.archive.org/web/20240904/http://nanana.ai/"
-  },
-  {
-   "projectId": "aeg-reggie",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2024-11-01",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "Reggie: started the ticket presale and reporting platform at AEG Presents",
-   "url": null
   },
   {
    "projectId": "cana",
@@ -41720,19 +39415,6 @@
    "major": false,
    "count": 1,
    "summary": "schlop.ai-v0 started (creator, 1 commits)",
-   "url": null
-  },
-  {
-   "projectId": "space",
-   "repo": "knoeone/space-core",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-02-11",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "space-core started (creator, 17 commits)",
    "url": null
   },
   {
@@ -51467,7 +49149,9 @@
    }
   },
   "estimate": {
-   "project": "work-aeg-presents",
+   "hosts": {
+    "work-aeg-presents": 4727268
+   },
    "linesPerCommit": 349,
    "commitShare": 0.64,
    "linesPerContribution": 222,
@@ -51476,10 +49160,12 @@
     {
      "from": "2023-11",
      "to": "2026-02",
-     "note": "separate work account; assumes the median monthly rate of the visible period"
+     "project": "work-aeg-presents",
+     "note": "AEG Presents on a separate work account; assumes the median monthly rate of the visible period"
     },
     {
      "from": "2026-03",
+     "project": null,
      "note": "restricted (private org) contributions above my personal baseline",
      "to": "2026-10"
     }
