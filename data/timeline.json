@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-10-17T03:37:39Z",
+ "generatedAt": "2026-11-02T22:35:23Z",
  "families": [
   "ae-studio",
   "aeg",
@@ -10,6 +10,7 @@
   "dune",
   "freelance",
   "hypery",
+  "knoeone",
   "luma",
   "moo",
   "other",
@@ -23,46 +24,6 @@
   "tracknfield"
  ],
  "projects": [
-  {
-   "id": "work-agency-enterprise-aka-ae-studio",
-   "title": "Agency Enterprise aka ae.studio",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Founder & CTO, Lead Architect, Director of Technology Innovation, Chief Swag Officer",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2014-01-01",
-   "end": null,
-   "lastActivity": "2026-10-17",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-my-house",
-   "title": "My House",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Freelance Super Hero",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "1999-12-31",
-   "end": null,
-   "lastActivity": "2026-10-17",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
   {
    "packages": {
     "npm": [],
@@ -86,7 +47,7 @@
    "privateRepos": 0,
    "start": "2023-11-01",
    "end": null,
-   "lastActivity": "2026-10-16",
+   "lastActivity": "2026-11-02",
    "attachTo": null,
    "tags": [
     "aeg",
@@ -97,6 +58,310 @@
    ],
    "commits": 0,
    "source": "manual"
+  },
+  {
+   "id": "dune",
+   "title": "dune",
+   "family": "dune",
+   "kind": "company",
+   "status": "shipped",
+   "description": "The agentic self skill learning IDE for modern dev workflows",
+   "url": "https://dune.you/",
+   "repos": [
+    "duneyou/dune",
+    "duneyou/homebrew-dune",
+    "duneyou/dune-extensions",
+    "duneyou/dune-ide",
+    "duneyou/dune-ide-old",
+    "duneyou/dune-web",
+    "duneyou/dune-assets",
+    "duneyou/dune-fastlane"
+   ],
+   "packages": {
+    "npm": [],
+    "cargo": []
+   },
+   "items": [
+    "dune-you",
+    "homebrew-dune",
+    "dune-extensions"
+   ],
+   "start": "2026-04-23",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "stars": 3,
+   "languages": [
+    "Ruby"
+   ],
+   "releases": 14,
+   "majors": 1,
+   "latestRelease": {
+    "tag": "v1.45.0",
+    "date": "2026-10-26",
+    "repo": "duneyou/dune"
+   },
+   "lines": {
+    "added": 371796,
+    "deleted": 147998,
+    "commits": 952
+   }
+  },
+  {
+   "id": "hypery",
+   "title": "hypery",
+   "family": "hypery",
+   "kind": "company",
+   "status": "shipped",
+   "description": "Unified API gateway for multiple AI providers, authentication, billing, and team monitoring",
+   "url": "https://hypery.ai/",
+   "repos": [
+    "hyperyai/hypery-sdk",
+    "hyperyai/hypery-examples",
+    "hyperyai/hypery"
+   ],
+   "packages": {
+    "npm": [
+     "@hyperyai/sdk"
+    ],
+    "cargo": []
+   },
+   "items": [
+    "hypery-ai",
+    "hypery-sdk",
+    "hypery-examples"
+   ],
+   "start": "2024-04-03",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "stars": 1,
+   "languages": [
+    "TypeScript"
+   ],
+   "releases": 7,
+   "majors": 3,
+   "latestRelease": {
+    "tag": "v3.1.1",
+    "date": "2026-11-02",
+    "repo": "hyperyai/hypery-sdk"
+   },
+   "lines": {
+    "added": 363811,
+    "deleted": 97193,
+    "commits": 669
+   }
+  },
+  {
+   "id": "work-agency-enterprise-aka-ae-studio",
+   "title": "Agency Enterprise aka ae.studio",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & CTO, Lead Architect, Director of Technology Innovation, Chief Swag Officer",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2014-01-01",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-dune",
+   "title": "Dune IDE",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Head of Engineering",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2026-04-01",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-hypery",
+   "title": "Hypery",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Program Manager",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2023-08-01",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-knoeone",
+   "title": "Knoeone",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Innovator",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2023-03-01",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-my-house",
+   "title": "My House",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Freelance Super Hero",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "1999-12-31",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-nihmbus",
+   "title": "Nihmbus",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Head of Product",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2026-05-01",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-popcraft",
+   "title": "PopCraft",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Principal UX Architect",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2026-03-01",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-tishlang",
+   "title": "Tishlang",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Creator & Lead Systems Architect",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2026-02-01",
+   "end": null,
+   "lastActivity": "2026-11-02",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [
+    "Rust"
+   ],
+   "items": [],
+   "releases": 11,
+   "majors": 0,
+   "latestRelease": {
+    "tag": "v1.30.0",
+    "date": "2026-10-29",
+    "repo": "knoeone/zectre-platform"
+   },
+   "id": "zectre-platform",
+   "title": "Zectre",
+   "family": "personal",
+   "kind": "tool",
+   "status": "active",
+   "description": "An AI-native compute platform: GPU inference endpoints that scale from zero, serverless or dedicated compute per service, isolated microservices, managed Postgres, Redis and object storage, agent orchestration and built-in observability with per-request cost. Underneath, a Nomad-inspired Rust orchestrator (API, scheduler, registry, node agents, proxy, build service) that runs Tish native binaries, with a CLI and a web dashboard.",
+   "url": "https://zectre.com",
+   "repos": [
+    "knoeone/zectre-platform",
+    "knoeone/zectre-cli",
+    "knoeone/zectre-web",
+    "knoeone/zectre-runners-test"
+   ],
+   "privateRepos": 1,
+   "start": "2026-03-01",
+   "end": null,
+   "lastActivity": "2026-10-29",
+   "attachTo": null,
+   "tags": [
+    "rust",
+    "orchestration",
+    "hosting",
+    "tish",
+    "axum",
+    "cli"
+   ],
+   "descriptionConfidence": 0.85,
+   "commits": 143,
+   "source": "github",
+   "lines": {
+    "added": 71548,
+    "deleted": 11556,
+    "commits": 152
+   }
   },
   {
    "packages": {
@@ -125,7 +390,7 @@
    "privateRepos": 1,
    "start": "2026-09-22",
    "end": null,
-   "lastActivity": "2026-10-16",
+   "lastActivity": "2026-10-21",
    "attachTo": null,
    "tags": [
     "blockchain",
@@ -135,12 +400,60 @@
     "proof-of-work"
    ],
    "descriptionConfidence": 0.85,
-   "commits": 50,
+   "commits": 74,
    "source": "github",
    "lines": {
     "added": 47989,
     "deleted": 5310,
     "commits": 58
+   }
+  },
+  {
+   "id": "tish-desktop",
+   "title": "tish-desktop",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "The cross-device app runtime for Tish: a Tish shell and a capability broker driving Tauri webviews, with one CLI to scaffold, run, sign and ship desktop apps",
+   "url": "https://github.com/tishlang/tish-desktop",
+   "repos": [
+    "tishlang/tish-desktop"
+   ],
+   "packages": {
+    "npm": [
+     "@tishlang/tish-desktop-shared",
+     "@tishlang/tish-desktop-api",
+     "@tishlang/tish-app-api",
+     "@tishlang/tish-desktop-ui-theme",
+     "@tishlang/tish-desktop"
+    ],
+    "cargo": [
+     "tishlang_broker",
+     "tishlang_desktop",
+     "tishlang_app"
+    ]
+   },
+   "items": [
+    "tish-desktop"
+   ],
+   "start": "2026-07-17",
+   "end": null,
+   "lastActivity": "2026-10-21",
+   "stars": 1,
+   "languages": [
+    "Rust"
+   ],
+   "releases": 11,
+   "majors": 2,
+   "latestRelease": {
+    "tag": "v3.1.1",
+    "date": "2026-10-21",
+    "repo": "tishlang/tish-desktop"
+   },
+   "lines": {
+    "added": 19466,
+    "deleted": 4339,
+    "commits": 53
    }
   },
   {
@@ -301,26 +614,26 @@
     "TypeScript"
    ],
    "items": [],
-   "releases": 1,
+   "releases": 7,
    "majors": 0,
    "latestRelease": {
-    "tag": "v0.4.0",
-    "date": "2026-10-15",
-    "repo": "sciiio/scii-releases"
+    "tag": "v0.4.2",
+    "date": "2026-10-16",
+    "repo": "sciiio/scii"
    },
    "id": "sciiio-scii",
    "title": "scii",
    "family": "sciiio",
    "kind": "app",
-   "status": "active",
-   "description": "An ASCII-native social network, terminal first and web second: every image, avatar and feed frame renders as coloured ASCII. The whole stack is Tish (a native tish:http server with an image-to-ASCII engine, a Lattish web client and a Lattish-compatible terminal renderer) shipped via Homebrew, npm, Cargo and GitHub releases. 86 commits, June-August 2026.",
+   "status": "shipped",
+   "description": "An ascii-native social network, terminal first: posts, colors, avatars and images are all characters. A signed native terminal client for macOS and Linux, installed with Homebrew, and a web client with the same screens and keys. Passwordless sign-in through Hypery by QR code, keyboard-driven feed, inline post colors, palettes made from posts, and images converted to colored ascii with a choice of character ramps. Built entirely in Tish.",
    "url": "https://scii.io",
    "repos": [
     "sciiio/scii",
-    "sciiio/.github",
     "sciiio/homebrew-scii",
+    "sciiio/scii-releases",
     "sciiio/scii-popcraft",
-    "sciiio/scii-releases"
+    "sciiio/.github"
    ],
    "privateRepos": 1,
    "start": "2026-06-11",
@@ -335,12 +648,56 @@
     "lattish"
    ],
    "descriptionConfidence": 0.9,
-   "commits": 91,
+   "commits": 104,
    "source": "github",
    "lines": {
     "added": 24511,
     "deleted": 5030,
     "commits": 104
+   }
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [
+    "JavaScript"
+   ],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "tracker",
+   "title": "Tracker",
+   "family": "personal",
+   "kind": "tool",
+   "status": "active",
+   "description": "A GitHub Actions job (Node, no PAT) that syncs a YAML catalog of my companies, projects and releases into a public GitHub Projects board, pulling latest release, push, npm and crates timestamps per product. Fourteen commits, August 2026.",
+   "url": null,
+   "repos": [
+    "spacedevin/tracker"
+   ],
+   "privateRepos": 0,
+   "start": "2026-08-28",
+   "end": null,
+   "lastActivity": "2026-10-16",
+   "attachTo": null,
+   "tags": [
+    "portfolio",
+    "github-actions",
+    "catalog",
+    "nodejs"
+   ],
+   "descriptionConfidence": 0.9,
+   "commits": 39,
+   "source": "github",
+   "lines": {
+    "added": 39669,
+    "deleted": 25637,
+    "commits": 37
    }
   },
   {
@@ -354,10 +711,7 @@
    "repos": [
     "tishlang/tishlang.com",
     "tishlang/tish",
-    "tishlang/tish-desktop",
     "tishlang/tish-apple",
-    "tishlang/learn",
-    "tishlang/tish-playground",
     "tishlang/tish-browser-server",
     "tishlang/tish-ide-panels",
     "tishlang/tish-tailwind",
@@ -388,12 +742,7 @@
      "@tishlang/tishdoc-parse",
      "@tishlang/tishdoc-render-html",
      "@tishlang/tish-macos",
-     "@tishlang/tish-ios",
-     "@tishlang/tish-desktop-shared",
-     "@tishlang/tish-desktop-api",
-     "@tishlang/tish-app-api",
-     "@tishlang/tish-desktop-ui-theme",
-     "@tishlang/tish-desktop"
+     "@tishlang/tish-ios"
     ],
     "cargo": [
      "tishlang",
@@ -429,21 +778,15 @@
      "tishlang_fmt",
      "tishlang_lint",
      "tishlang_test",
-     "tishlang_broker",
      "tishlang_apple_common",
      "tishlang_macos",
-     "tishlang_ios",
-     "tishlang_desktop",
-     "tishlang_app"
+     "tishlang_ios"
     ]
    },
    "items": [
     "tishlang-com",
     "tish",
-    "tish-desktop",
     "tish-apple",
-    "learn-tishlang",
-    "tish-sh",
     "tish-browser-server",
     "tish-ide-panels",
     "tish-tailwind",
@@ -484,69 +827,66 @@
    "start": "2026-03-04",
    "end": null,
    "lastActivity": "2026-10-15",
-   "stars": 8,
+   "stars": 6,
    "languages": [
     "TypeScript",
     "Rust",
-    "HTML",
-    "CSS",
-    "JavaScript"
+    "JavaScript",
+    "CSS"
    ],
-   "releases": 84,
-   "majors": 19,
+   "releases": 75,
+   "majors": 17,
    "latestRelease": {
     "tag": "v4.2.5",
     "date": "2026-10-14",
     "repo": "tishlang/tish"
    },
    "lines": {
-    "added": 289358,
-    "deleted": 54721,
-    "commits": 969
+    "added": 254088,
+    "deleted": 43274,
+    "commits": 866
    }
   },
   {
-   "id": "hypery",
-   "title": "hypery",
-   "family": "hypery",
-   "kind": "company",
-   "status": "shipped",
-   "description": "Unified API gateway for multiple AI providers, authentication, billing, and team monitoring",
-   "url": "https://hypery.ai/",
-   "repos": [
-    "hyperyai/hypery-sdk",
-    "hyperyai/hypery-examples",
-    "hyperyai/hypery"
-   ],
    "packages": {
-    "npm": [
-     "@hyperyai/sdk"
-    ],
-    "cargo": []
+    "npm": [],
+    "cargo": [],
+    "packagist": []
    },
-   "items": [
-    "hypery-ai",
-    "hypery-sdk",
-    "hypery-examples"
+   "stars": 0,
+   "languages": [],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "knoeone-brand",
+   "title": "knoe.one",
+   "family": "knoeone",
+   "kind": "site",
+   "status": "shipped",
+   "description": "knoe.one, the Knoeone studio site: a Next.js site with a hand-written WebGPU world behind it, one scene per product, and a case study for each of Hypery, PopCraft, Tish, Chuggie, Dune and Nihmbus.",
+   "url": "https://knoe.one",
+   "repos": [
+    "knoeone/knoeone-brand"
    ],
-   "start": "2024-04-03",
+   "privateRepos": 1,
+   "start": "2026-10-05",
    "end": null,
    "lastActivity": "2026-10-14",
-   "stars": 1,
-   "languages": [
-    "TypeScript"
+   "attachTo": null,
+   "tags": [
+    "nextjs",
+    "webgpu",
+    "wgsl",
+    "brand",
+    "studio"
    ],
-   "releases": 5,
-   "majors": 2,
-   "latestRelease": {
-    "tag": "v2.1.0",
-    "date": "2026-10-14",
-    "repo": "hyperyai/hypery-sdk"
-   },
+   "commits": 0,
+   "source": "manual",
    "lines": {
-    "added": 363811,
-    "deleted": 97193,
-    "commits": 669
+    "added": 11004,
+    "deleted": 1775,
+    "commits": 40
    }
   },
   {
@@ -563,7 +903,7 @@
     "TypeScript"
    ],
    "items": [],
-   "releases": 14,
+   "releases": 15,
    "majors": 0,
    "latestRelease": {
     "tag": "v0.12.1",
@@ -575,14 +915,14 @@
    "family": "moo",
    "kind": "app",
    "status": "active",
-   "description": "My keyboard launcher for macOS: one hotkey, then type anything. Apps, files, clipboard history, calculations, window layouts, system commands, Ask AI and plugins share one search field in a single native AppKit process, built with the Tish compiler and Lattish, with a plugin marketplace and a Homebrew tap. 128 commits and 22 releases in October 2026.",
+   "description": "A native keyboard launcher for macOS: one hotkey, then apps, files, instant math and conversions, clipboard history, window layouts, system commands, snippets, Ask AI and sandboxed Tish plugins in a single search field. One AppKit process written in Tish with no webviews or Electron, on-device Apple Intelligence by default, no telemetry, signed and notarized releases and a Homebrew tap.",
    "url": "https://moo.moi",
    "repos": [
-    "moomoi/.github",
-    "moomoi/homebrew-moo",
+    "knoeone/moo",
     "moomoi/moo",
     "moomoi/plugins",
-    "knoeone/moo"
+    "moomoi/homebrew-moo",
+    "moomoi/.github"
    ],
    "privateRepos": 1,
    "start": "2026-10-03",
@@ -695,7 +1035,7 @@
    "family": "tish",
    "kind": "company",
    "status": "shipped",
-   "description": "React-like APIs for tish and tish native",
+   "description": "React-style JSX, hooks and a DOM runtime for Tish, with an automatic JSX runtime and hot reload through Vite",
    "url": "https://lattish.com",
    "repos": [
     "tishlang/lattish",
@@ -731,6 +1071,40 @@
     "added": 7497,
     "deleted": 1546,
     "commits": 48
+   }
+  },
+  {
+   "id": "learn-tishlang",
+   "title": "learn.tishlang.com",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "A learn-to-code platform written entirely in Tish: 95 chapters across beginner, in-depth and capstone tracks, with the compiler, VM and every exercise running in the browser tab",
+   "url": "https://learn.tishlang.com/",
+   "repos": [
+    "tishlang/learn"
+   ],
+   "packages": {
+    "npm": [],
+    "cargo": []
+   },
+   "items": [
+    "learn-tishlang"
+   ],
+   "start": "2026-04-29",
+   "end": null,
+   "lastActivity": "2026-10-07",
+   "stars": 1,
+   "languages": [
+    "HTML"
+   ],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "lines": {
+    "added": 10954,
+    "deleted": 4190,
+    "commits": 15
    }
   },
   {
@@ -781,45 +1155,121 @@
    },
    "stars": 0,
    "languages": [
-    "HTML",
-    "TypeScript"
+    "Rust"
    ],
    "items": [],
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "knoeone",
-   "title": "Knoeone",
+   "id": "super-license-scanner",
+   "title": "Super License Scanner",
    "family": "personal",
-   "kind": "company",
-   "status": "archived",
-   "description": "Repos for Knoeone, my personal product label: a 2023 storefront cloned from Vercel's Next.js Commerce turborepo (knoeone, 43 commits) and a separate static landing site (knoeone-landing, 10 commits); both private.",
-   "url": "https://knoeone.vercel.app",
+   "kind": "tool",
+   "status": "active",
+   "description": "Rust CLI that recursively walks JavaScript lockfiles (yarn.lock, with package-lock and pnpm planned) and resolves each dependency's license through the GitHub and npm APIs without downloading packages, multithreaded with hash-based dedupe. Built for the Pay It Forward License effort and released under the PIF license.",
+   "url": null,
    "repos": [
-    "knoeone/knoeone",
-    "knoeone/knoeone-landing",
-    "knoeone/knoeone-ai",
-    "knoeone/knoeone-brand"
+    "spacedevin/super-license-scanner"
    ],
-   "privateRepos": 2,
-   "start": "2023-02-24",
-   "end": "2023-10-20",
-   "lastActivity": "2026-10-05",
+   "privateRepos": 0,
+   "start": "2025-04-10",
+   "end": null,
+   "lastActivity": "2026-10-07",
    "attachTo": null,
    "tags": [
-    "nextjs",
-    "commerce",
-    "turborepo",
-    "vercel",
-    "landing-page"
+    "rust",
+    "cli",
+    "licenses",
+    "dependencies",
+    "pif",
+    "open-source"
    ],
-   "descriptionConfidence": 0.8,
-   "commits": 53,
+   "descriptionConfidence": 0.85,
+   "commits": 3,
    "source": "github",
    "lines": {
-    "added": 16081,
-    "deleted": 2739,
-    "commits": 95
+    "added": 3016,
+    "deleted": 29,
+    "commits": 2
+   }
+  },
+  {
+   "id": "tish-sh",
+   "title": "tish.sh",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "A CodePen-style Tish sandbox: multi-file editor, compiler and VM in WebAssembly, and pens shared or embedded straight from the URL with no backend",
+   "url": "https://tish.sh/",
+   "repos": [
+    "tishlang/tish-playground"
+   ],
+   "packages": {
+    "npm": [],
+    "cargo": []
+   },
+   "items": [
+    "tish-sh"
+   ],
+   "start": "2026-03-20",
+   "end": null,
+   "lastActivity": "2026-10-07",
+   "stars": 0,
+   "languages": [
+    "CSS"
+   ],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "lines": {
+    "added": 4850,
+    "deleted": 2918,
+    "commits": 35
+   }
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [
+    "Rust"
+   ],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "tulas",
+   "title": "TULAS",
+   "family": "personal",
+   "kind": "experiment",
+   "status": "active",
+   "description": "Tish and Uzu with LLaMA on Apple Silicon: an experimental Rust crate exposing the Uzu inference engine to Tish so local Llama models can be downloaded and run from Tish scripts on Apple chips. Twelve commits, March 2026, PIF licensed.",
+   "url": null,
+   "repos": [
+    "spacedevin/tulas"
+   ],
+   "privateRepos": 0,
+   "start": "2026-03-10",
+   "end": null,
+   "lastActivity": "2026-10-07",
+   "attachTo": null,
+   "tags": [
+    "tish",
+    "llm",
+    "apple-silicon",
+    "rust",
+    "local-ai"
+   ],
+   "descriptionConfidence": 0.8,
+   "commits": 14,
+   "source": "github",
+   "lines": {
+    "added": 2366,
+    "deleted": 1635,
+    "commits": 13
    }
   },
   {
@@ -875,6 +1325,7 @@
    "url": "https://github.com/schlopai/chuggie",
    "repos": [
     "schlopai/chuggie",
+    "schlopai/chuggie-toolchain",
     "schlopai/tish-gba"
    ],
    "packages": {
@@ -889,14 +1340,16 @@
     ]
    },
    "items": [
-    "chuggie"
+    "chuggie",
+    "chuggie-ci"
    ],
    "start": "2026-07-24",
    "end": null,
    "lastActivity": "2026-09-29",
    "stars": 1,
    "languages": [
-    "Rust"
+    "Rust",
+    "Dockerfile"
    ],
    "releases": 4,
    "majors": 2,
@@ -906,9 +1359,9 @@
     "repo": "schlopai/chuggie"
    },
    "lines": {
-    "added": 454945,
-    "deleted": 143330,
-    "commits": 584
+    "added": 455199,
+    "deleted": 143412,
+    "commits": 594
    }
   },
   {
@@ -1042,51 +1495,48 @@
    }
   },
   {
-   "id": "dune",
-   "title": "dune",
-   "family": "dune",
-   "kind": "company",
-   "status": "shipped",
-   "description": "The agentic self skill learning IDE for modern dev workflows",
-   "url": "https://dune.you/",
-   "repos": [
-    "duneyou/dune",
-    "duneyou/homebrew-dune",
-    "duneyou/dune-extensions",
-    "duneyou/dune-ide",
-    "duneyou/dune-ide-old",
-    "duneyou/dune-web",
-    "duneyou/dune-assets",
-    "duneyou/dune-fastlane",
-    "duneyou/desert-vscode-theme"
-   ],
    "packages": {
     "npm": [],
-    "cargo": []
+    "cargo": [],
+    "packagist": []
    },
-   "items": [
-    "dune-you",
-    "homebrew-dune",
-    "dune-extensions"
+   "stars": 0,
+   "languages": [
+    "Python"
    ],
-   "start": "2026-04-23",
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "schlopai-card-gba",
+   "title": "Card GBA",
+   "family": "schlop",
+   "kind": "game",
+   "status": "active",
+   "description": "Four card-battle RPG cartridges for the Game Boy Advance written in Tish on the Chuggie engine as an external consumer: Triple Triad, Queen's Blood, Gwent and Netherblood, each with a walkable town, challengers and a campaign driven by match results, with Python asset generation. 128 commits, August 2026.",
+   "url": null,
+   "repos": [
+    "schlopai/card-gba"
+   ],
+   "privateRepos": 1,
+   "start": "2026-08-01",
    "end": null,
    "lastActivity": "2026-09-13",
-   "stars": 3,
-   "languages": [
-    "Ruby"
+   "attachTo": null,
+   "tags": [
+    "gba",
+    "tish",
+    "chuggie",
+    "card-game",
+    "homebrew"
    ],
-   "releases": 11,
-   "majors": 1,
-   "latestRelease": {
-    "tag": "v1.10.0",
-    "date": "2026-09-13",
-    "repo": "duneyou/dune"
-   },
+   "descriptionConfidence": 0.85,
+   "commits": 134,
+   "source": "github",
    "lines": {
-    "added": 371796,
-    "deleted": 147998,
-    "commits": 952
+    "added": 60220,
+    "deleted": 12636,
+    "commits": 134
    }
   },
   {
@@ -1215,129 +1665,6 @@
     "added": 719,
     "deleted": 3079,
     "commits": 6
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "Python"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "schlopai-card-gba",
-   "title": "Card GBA",
-   "family": "schlop",
-   "kind": "game",
-   "status": "active",
-   "description": "Four card-battle RPG cartridges for the Game Boy Advance written in Tish on the Chuggie engine as an external consumer: Triple Triad, Queen's Blood, Gwent and Netherblood, each with a walkable town, challengers and a campaign driven by match results, with Python asset generation. 128 commits, August 2026.",
-   "url": null,
-   "repos": [
-    "schlopai/card-gba"
-   ],
-   "privateRepos": 1,
-   "start": "2026-08-01",
-   "end": null,
-   "lastActivity": "2026-08-31",
-   "attachTo": null,
-   "tags": [
-    "gba",
-    "tish",
-    "chuggie",
-    "card-game",
-    "homebrew"
-   ],
-   "descriptionConfidence": 0.85,
-   "commits": 128,
-   "source": "github",
-   "lines": {
-    "added": 60220,
-    "deleted": 12636,
-    "commits": 134
-   }
-  },
-  {
-   "id": "chuggie-ci",
-   "title": "chuggie-ci",
-   "family": "schlop",
-   "kind": "company",
-   "status": "shipped",
-   "description": "GBA toolchain image that chuggie's CI runs on",
-   "url": "https://github.com/schlopai/chuggie-toolchain",
-   "repos": [
-    "schlopai/chuggie-toolchain"
-   ],
-   "packages": {
-    "npm": [],
-    "cargo": []
-   },
-   "items": [
-    "chuggie-ci"
-   ],
-   "start": "2026-08-28",
-   "end": null,
-   "lastActivity": "2026-08-29",
-   "stars": 0,
-   "languages": [
-    "Dockerfile"
-   ],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "lines": {
-    "added": 254,
-    "deleted": 82,
-    "commits": 10
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "JavaScript"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "tracker",
-   "title": "Tracker",
-   "family": "personal",
-   "kind": "tool",
-   "status": "active",
-   "description": "A GitHub Actions job (Node, no PAT) that syncs a YAML catalog of my companies, projects and releases into a public GitHub Projects board, pulling latest release, push, npm and crates timestamps per product. Fourteen commits, August 2026.",
-   "url": null,
-   "repos": [
-    "spacedevin/tracker"
-   ],
-   "privateRepos": 0,
-   "start": "2026-08-28",
-   "end": null,
-   "lastActivity": "2026-08-29",
-   "attachTo": null,
-   "tags": [
-    "portfolio",
-    "github-actions",
-    "catalog",
-    "nodejs"
-   ],
-   "descriptionConfidence": 0.9,
-   "commits": 14,
-   "source": "github",
-   "lines": {
-    "added": 39669,
-    "deleted": 25637,
-    "commits": 37
    }
   },
   {
@@ -1730,12 +2057,12 @@
     "arzynik/tipsy-mvc",
     "tipsyphp/tipsy-doctrine",
     "arzynik/tipsy-doctrine",
-    "tipsyphp/tipsy.wiki",
-    "arzynik/tipsy.wiki",
     "tipsyphp/tipsy-example-blog",
     "tipsyphp/tipsy-hello-world",
     "tipsyphp/tipsy-example-mvc",
-    "tipsyphp/tipsy-example-doctrine"
+    "tipsyphp/tipsy-example-doctrine",
+    "tipsyphp/tipsy.wiki",
+    "arzynik/tipsy.wiki"
    ],
    "packages": {
     "npm": [],
@@ -1849,7 +2176,7 @@
    "family": "schlop",
    "kind": "game",
    "status": "active",
-   "description": "A Mario Party-style 3D party game built with React Three Fiber and a Colyseus authoritative game server: 1-4 players locally or online, Steam OpenID and guest auth, friends, parties and matchmaking, and three modes (party game, tabletop RPG, 100-player battle royale) on one shared engine, with MongoDB, an admin app and load-test bots. 188 commits, May-July 2026.",
+   "description": "A Mario Party-style 3D party game in React Three Fiber: 1-4 players locally or online roll across a hex board for coins and stars, with real-time 3D minigames. Three modes on one engine (Party Game, a Tabletop RPG with classes, quests and scripted beats, and a 100-player Battle Royale with a shrinking storm), an authoritative Colyseus server, Steam and guest sign-in, parties and matchmaking, built from KayKit assets.",
    "url": null,
    "repos": [
     "schlopai/pelago"
@@ -1926,7 +2253,7 @@
    "family": "tish",
    "kind": "personal",
    "status": "shipped",
-   "description": "Pedal and rack friendly web audio platform",
+   "description": "A live audio rig in Tish: guitar, mic and MIDI through 50+ pedals, amps and synth instruments on a WebGL patch board, with a guitar tuner, chord detection, Jam mode and Guitarcade; browser and desktop",
    "url": "https://github.com/spacedevin/tish-audio",
    "repos": [
     "spacedevin/tish-audio"
@@ -2142,7 +2469,7 @@
    "family": "schlop",
    "kind": "game",
    "status": "active",
-   "description": "A SNES-styled game built with Phaser 4 and TypeScript on Vite under Schlop, with jimp-based asset tooling and vitest tests; 100 commits in one week of May 2026. No README, so the game's premise is not documented.",
+   "description": "Decapitalism, a procedurally generated twin-stick shooter made for the GameDev.tv Game Jam 2026: evicted from your leased body, you roll around as a severed head, pop it off and pick up new bodies. Built with Phaser; playable on itch.io.",
    "url": null,
    "repos": [
     "schlopai/getahead"
@@ -2187,7 +2514,7 @@
    "family": "schlop",
    "kind": "game",
    "status": "active",
-   "description": "A GDevelop 5 game project under Schlop with a Bun/Node tooling layer that compiles the project, bakes assets, exports HTML5 builds and deploy bundles, and captures a \"kitchen\" game state; 63 commits, May 2026. Gameplay is not documented in the repo.",
+   "description": "A co-op cooking game made for a hackathon: forage, hunt and fish around a mountain campsite, cook meals for demanding campers, and upgrade the camp with what you earn. GDevelop 5 with peer-to-peer multiplayer and solo play, KayKit 3D assets, and a Bun toolchain for builds; playable on itch.io.",
    "url": null,
    "repos": [
     "schlopai/canvasandpine"
@@ -2493,7 +2820,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "active",
-   "description": "A minimal Shadertoy-style GLSL viewer driven from Tish: a Rust binary embedding the tish evaluator that loads a local fragment shader and runs it in a native OpenGL 3.3 window (winit, glutin, glow) with Milkdrop-style hotkeys. Thirteen commits in one day, April 2026.",
+   "description": "A native Shadertoy player for Tish: tish:shadertoy runs any Shadertoy-style GLSL image pass full screen in an OpenGL 3.3 window (winit, glutin, glow). Full Shadertoy uniforms and mouse rules, WebGL-to-desktop compatibility fixes, image and procedural-noise texture channels, render scaling for heavy raymarchers, and Milkdrop-style hotkeys.",
    "url": null,
    "repos": [
     "spacedevin/tish-shadertoy"
@@ -2517,54 +2844,6 @@
     "added": 6259,
     "deleted": 231,
     "commits": 13
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "Rust"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "zectre-platform",
-   "title": "Zectre",
-   "family": "personal",
-   "kind": "tool",
-   "status": "active",
-   "description": "Zectre, a Nomad-inspired deployment and orchestration platform for running Tish native binaries, written in Rust with axum and tokio: API, scheduler, agent, proxy, registry, build and catalog crates. Paired with a Vercel-style zectre CLI (login, link, deploy, environments) and a Next.js web console; about 100 commits across the three repos in March-April 2026.",
-   "url": "https://zectre-platform.vercel.app",
-   "repos": [
-    "knoeone/zectre-platform",
-    "knoeone/zectre-cli",
-    "knoeone/zectre-web"
-   ],
-   "privateRepos": 1,
-   "start": "2026-03-01",
-   "end": null,
-   "lastActivity": "2026-04-08",
-   "attachTo": null,
-   "tags": [
-    "rust",
-    "orchestration",
-    "hosting",
-    "tish",
-    "axum",
-    "cli"
-   ],
-   "descriptionConfidence": 0.85,
-   "commits": 76,
-   "source": "github",
-   "lines": {
-    "added": 71548,
-    "deleted": 11556,
-    "commits": 152
    }
   },
   {
@@ -2648,7 +2927,7 @@
     "prototype"
    ],
    "descriptionConfidence": 0.4,
-   "commits": 12,
+   "commits": 17,
    "source": "github",
    "lines": {
     "added": 14031,
@@ -2688,51 +2967,6 @@
     "added": 1321,
     "deleted": 5,
     "commits": 5
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "Rust"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "tulas",
-   "title": "TULAS",
-   "family": "personal",
-   "kind": "experiment",
-   "status": "active",
-   "description": "Tish and Uzu with LLaMA on Apple Silicon: an experimental Rust crate exposing the Uzu inference engine to Tish so local Llama models can be downloaded and run from Tish scripts on Apple chips. Twelve commits, March 2026, PIF licensed.",
-   "url": null,
-   "repos": [
-    "spacedevin/tulas"
-   ],
-   "privateRepos": 0,
-   "start": "2026-03-10",
-   "end": null,
-   "lastActivity": "2026-03-30",
-   "attachTo": null,
-   "tags": [
-    "tish",
-    "llm",
-    "apple-silicon",
-    "rust",
-    "local-ai"
-   ],
-   "descriptionConfidence": 0.8,
-   "commits": 12,
-   "source": "github",
-   "lines": {
-    "added": 2366,
-    "deleted": 1635,
-    "commits": 13
    }
   },
   {
@@ -2962,7 +3196,7 @@
     "knoeone/ai-gateway-hub-landing"
    ],
    "privateRepos": 1,
-   "start": "2025-11-16",
+   "start": "2025-10-25",
    "end": null,
    "lastActivity": "2025-11-22",
    "attachTo": null,
@@ -2975,7 +3209,7 @@
     "ai-gateway"
    ],
    "descriptionConfidence": 0.75,
-   "commits": 2,
+   "commits": 3,
    "source": "github",
    "lines": {
     "added": 1380,
@@ -3588,7 +3822,7 @@
     "nodejs"
    ],
    "descriptionConfidence": 0.8,
-   "commits": 1,
+   "commits": 2,
    "source": "github",
    "lines": {
     "added": 5753,
@@ -3756,7 +3990,7 @@
     "spacedevin/builder-swoosh-studio"
    ],
    "privateRepos": 1,
-   "start": "2025-08-17",
+   "start": "2025-08-16",
    "end": "2025-08-20",
    "lastActivity": "2025-08-20",
    "attachTo": null,
@@ -3768,7 +4002,7 @@
     "trading"
    ],
    "descriptionConfidence": 0.45,
-   "commits": 8,
+   "commits": 275,
    "source": "github",
    "lines": {
     "added": 17932,
@@ -3898,7 +4132,7 @@
     "benchmark"
    ],
    "descriptionConfidence": 0.85,
-   "commits": 7,
+   "commits": 12,
    "source": "github",
    "lines": {
     "added": 8262,
@@ -4443,52 +4677,6 @@
     "added": 1219,
     "deleted": 3,
     "commits": 3
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "Rust"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "super-license-scanner",
-   "title": "Super License Scanner",
-   "family": "personal",
-   "kind": "tool",
-   "status": "archived",
-   "description": "Rust CLI that recursively walks JavaScript lockfiles (yarn.lock, with package-lock and pnpm planned) and resolves each dependency's license through the GitHub and npm APIs without downloading packages, multithreaded with hash-based dedupe. Built for the Pay It Forward License effort and released under the PIF license.",
-   "url": null,
-   "repos": [
-    "spacedevin/super-license-scanner"
-   ],
-   "privateRepos": 0,
-   "start": "2025-04-10",
-   "end": "2025-04-10",
-   "lastActivity": "2025-04-10",
-   "attachTo": null,
-   "tags": [
-    "rust",
-    "cli",
-    "licenses",
-    "dependencies",
-    "pif",
-    "open-source"
-   ],
-   "descriptionConfidence": 0.85,
-   "commits": 1,
-   "source": "github",
-   "lines": {
-    "added": 3016,
-    "deleted": 29,
-    "commits": 2
    }
   },
   {
@@ -5452,7 +5640,7 @@
     "steampunk"
    ],
    "descriptionConfidence": 0.5,
-   "commits": 17,
+   "commits": 16,
    "source": "github",
    "lines": {
     "added": 3679,
@@ -5591,6 +5779,54 @@
    "descriptionConfidence": 0.8,
    "commits": 7810,
    "source": "drive"
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [
+    "HTML",
+    "TypeScript"
+   ],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "knoeone",
+   "title": "Knoeone",
+   "family": "personal",
+   "kind": "company",
+   "status": "archived",
+   "description": "Repos for Knoeone, my personal product label: a 2023 storefront cloned from Vercel's Next.js Commerce turborepo (knoeone, 43 commits) and a separate static landing site (knoeone-landing, 10 commits); both private.",
+   "url": "https://knoeone.vercel.app",
+   "repos": [
+    "knoeone/knoeone",
+    "knoeone/knoeone-landing",
+    "knoeone/knoeone-ai"
+   ],
+   "privateRepos": 2,
+   "start": "2023-02-24",
+   "end": "2023-10-20",
+   "lastActivity": "2023-10-20",
+   "attachTo": null,
+   "tags": [
+    "nextjs",
+    "commerce",
+    "turborepo",
+    "vercel",
+    "landing-page"
+   ],
+   "descriptionConfidence": 0.8,
+   "commits": 53,
+   "source": "github",
+   "lines": {
+    "added": 5077,
+    "deleted": 964,
+    "commits": 55
+   }
   },
   {
    "packages": {
@@ -6094,6 +6330,45 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
+   "id": "drive-web-my-sms-net",
+   "title": "my-sms.net",
+   "family": "personal",
+   "kind": "site",
+   "status": "archived",
+   "description": "A 2005 SMS web-messaging site built on RawCMS (my PHP CMS) with modules, attachments and a dev site; among the earliest RawCMS deployments.",
+   "url": null,
+   "repos": [],
+   "privateRepos": 0,
+   "start": "2003-08-08",
+   "end": "2005-12-21",
+   "lastActivity": "2023-08-19",
+   "attachTo": null,
+   "drivePaths": [
+    "web/my-sms.net"
+   ],
+   "files": 1047,
+   "tags": [
+    "php",
+    "mysql",
+    "rawcms",
+    "sms"
+   ],
+   "descriptionConfidence": 0.6,
+   "commits": 0,
+   "source": "drive"
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
    "id": "drive-sunny",
    "title": "SSN13",
    "family": "personal",
@@ -6295,7 +6570,7 @@
    "url": null,
    "repos": [],
    "privateRepos": 11,
-   "start": "2015-06-03",
+   "start": "2015-06-04",
    "end": "2022-10-21",
    "lastActivity": "2023-02-01",
    "commits": 446
@@ -6544,7 +6819,7 @@
     "spacedevin/kreatura"
    ],
    "privateRepos": 2,
-   "start": "2022-06-20",
+   "start": "2022-06-19",
    "end": "2022-06-24",
    "lastActivity": "2022-06-24",
    "attachTo": null,
@@ -7753,7 +8028,7 @@
    "url": null,
    "repos": [],
    "privateRepos": 6,
-   "start": "2010-01-01",
+   "start": "2009-01-01",
    "end": "2020-12-22",
    "lastActivity": "2020-12-22",
    "commits": 805
@@ -8093,6 +8368,52 @@
     "added": 3456,
     "deleted": 73,
     "commits": 5
+   }
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [
+    "JavaScript"
+   ],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "id": "weather",
+   "title": "Weather",
+   "family": "personal",
+   "kind": "app",
+   "status": "archived",
+   "description": "An Electron menubar weather app built with React 16 and FontAwesome Pro icons, storing settings in local JSON; 20 commits, November 2017, private.",
+   "url": null,
+   "repos": [
+    "knoeone/weather-app",
+    "knoeone/weather-server"
+   ],
+   "privateRepos": 2,
+   "start": "2017-11-03",
+   "end": "2017-11-09",
+   "lastActivity": "2020-03-21",
+   "attachTo": null,
+   "tags": [
+    "electron",
+    "react",
+    "weather",
+    "menubar",
+    "desktop"
+   ],
+   "descriptionConfidence": 0.85,
+   "commits": 24,
+   "source": "github",
+   "lines": {
+    "added": 11075,
+    "deleted": 969,
+    "commits": 24
    }
   },
   {
@@ -10362,52 +10683,6 @@
   },
   {
    "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "JavaScript"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "weather",
-   "title": "Weather",
-   "family": "personal",
-   "kind": "app",
-   "status": "archived",
-   "description": "An Electron menubar weather app built with React 16 and FontAwesome Pro icons, storing settings in local JSON; 20 commits, November 2017, private.",
-   "url": null,
-   "repos": [
-    "knoeone/weather-app",
-    "knoeone/weather-server"
-   ],
-   "privateRepos": 2,
-   "start": "2017-11-03",
-   "end": "2017-11-09",
-   "lastActivity": "2017-11-09",
-   "attachTo": null,
-   "tags": [
-    "electron",
-    "react",
-    "weather",
-    "menubar",
-    "desktop"
-   ],
-   "descriptionConfidence": 0.85,
-   "commits": 24,
-   "source": "github",
-   "lines": {
-    "added": 11075,
-    "deleted": 969,
-    "commits": 24
-   }
-  },
-  {
-   "packages": {
     "npm": [
      "apibtc"
     ],
@@ -10573,7 +10848,7 @@
     "heroku"
    ],
    "descriptionConfidence": 0.85,
-   "commits": 122,
+   "commits": 123,
    "source": "github",
    "lines": {
     "added": 13222,
@@ -17607,7 +17882,7 @@
    "url": null,
    "repos": [],
    "privateRepos": 0,
-   "start": "2006-05-03",
+   "start": "2006-02-06",
    "end": "2006-09-13",
    "lastActivity": "2006-09-13",
    "attachTo": null,
@@ -18098,7 +18373,7 @@
    "url": null,
    "repos": [],
    "privateRepos": 0,
-   "start": "2003-01-01",
+   "start": "2002-01-01",
    "end": "2006-02-14",
    "lastActivity": "2006-02-14",
    "attachTo": null,
@@ -18235,45 +18510,6 @@
     "marketing"
    ],
    "descriptionConfidence": 0.7,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-web-my-sms-net",
-   "title": "my-sms.net",
-   "family": "personal",
-   "kind": "site",
-   "status": "archived",
-   "description": "A 2005 SMS web-messaging site built on RawCMS (my PHP CMS) with modules, attachments and a dev site; among the earliest RawCMS deployments.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2005-10-04",
-   "end": "2005-12-21",
-   "lastActivity": "2005-12-21",
-   "attachTo": null,
-   "drivePaths": [
-    "web/my-sms.net"
-   ],
-   "files": 1047,
-   "tags": [
-    "php",
-    "mysql",
-    "rawcms",
-    "sms"
-   ],
-   "descriptionConfidence": 0.6,
    "commits": 0,
    "source": "drive"
   },
@@ -19454,7 +19690,7 @@
    "family": "personal",
    "kind": "hosting",
    "status": "archived",
-   "description": "ArzHost (arzhost.com), my cPanel-based web hosting business (2004-2005): the PHP marketing site with plans and signup, plus the hosted client sites it served (dislexikfilms.com, my-sms.net, qlint.com, superfriends.biz, tdusgaming.com, toujoursphotography.com, vampyredork.com and others). 9,660 files.",
+   "description": "ArzHost (arzhost.com), my cPanel-based web hosting business (2004-2005): the PHP marketing site with plans and signup, plus the hosted client sites it served (dislexikfilms.com, my-sms.net, omish.org, qlint.com, superfriends.biz, tdusgaming.com, toujoursphotography.com, vampyredork.com and others). 9,660 files.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -20986,6 +21222,19 @@
    "url": "https://web.archive.org/web/20011127/http://friendbot.com/"
   },
   {
+   "projectId": "drive-web-thelata",
+   "repo": null,
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2002-01-01",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "inthemiddlerecords.com first captured by the Wayback Machine as \"in the middle records.\"",
+   "url": "https://web.archive.org/web/20020101/http://inthemiddlerecords.com/"
+  },
+  {
    "projectId": "drive-design-qomics",
    "repo": null,
    "type": "created",
@@ -21107,19 +21356,6 @@
    "count": 1,
    "summary": "irc (546 files on the drive, dated from path years)",
    "url": null
-  },
-  {
-   "projectId": "drive-web-thelata",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2003-01-01",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "inthemiddlerecords.com first captured by the Wayback Machine as \"in the middle records.\"",
-   "url": "https://web.archive.org/web/20030101/http://inthemiddlerecords.com/"
   },
   {
    "projectId": "e338",
@@ -21268,6 +21504,19 @@
    "count": 1,
    "summary": "hydrus (70 files on the drive, dated from path years)",
    "url": null
+  },
+  {
+   "projectId": "drive-web-my-sms-net",
+   "repo": null,
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2003-08-08",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "my-sms.net first captured by the Wayback Machine as \"Handy Klingeltoene SMSbilder\"",
+   "url": "https://web.archive.org/web/20030808/http://my-sms.net/"
   },
   {
    "projectId": "drive-development-autologin",
@@ -23524,6 +23773,19 @@
    "url": null
   },
   {
+   "projectId": "drive-web-litepay",
+   "repo": null,
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2006-02-06",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "litepay.com first captured by the Wayback Machine as \"Lite Pay - If only life was this easy\"",
+   "url": "https://web.archive.org/web/20060206/http://litepay.com/"
+  },
+  {
    "projectId": "drive-web-thelata",
    "repo": null,
    "type": "archived",
@@ -24841,6 +25103,19 @@
    "url": null
   },
   {
+   "projectId": "chicagoist",
+   "repo": null,
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2009-01-01",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "chicagoist.com first captured by the Wayback Machine as \"Chicagoist\"",
+   "url": "https://web.archive.org/web/20090101/http://chicagoist.com/"
+  },
+  {
    "projectId": "work-give-mobi",
    "repo": null,
    "type": "created",
@@ -25390,19 +25665,6 @@
     "design",
     "development"
    ]
-  },
-  {
-   "projectId": "chicagoist",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2010-01-01",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "chicagoist.com first captured by the Wayback Machine as \"Chicagoist\"",
-   "url": "https://web.archive.org/web/20100101/http://chicagoist.com/"
   },
   {
    "projectId": "legacy-portfolio",
@@ -27246,19 +27508,6 @@
   },
   {
    "projectId": "cana",
-   "repo": "arzynik/cana-growl",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2012-04-03",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "cana-growl local history starts (3 commits on the drive)",
-   "url": null
-  },
-  {
-   "projectId": "cana",
    "repo": "spacedevin/cana-emoji",
    "type": "created",
    "tag": null,
@@ -27321,6 +27570,19 @@
    "count": 1,
    "summary": "cana-growl started (creator, 3 commits)",
    "url": "https://github.com/spacedevin/cana-growl"
+  },
+  {
+   "projectId": "cana",
+   "repo": "arzynik/cana-growl",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2012-04-03",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "cana-growl local history starts (3 commits on the drive)",
+   "url": null
   },
   {
    "projectId": "phppowerbrowse",
@@ -29872,19 +30134,6 @@
   },
   {
    "projectId": "ae-client-work",
-   "repo": "crunchbutton/data-science",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2015-06-03",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "summary": "data-science local history starts (9 commits on the drive)",
-   "url": null
-  },
-  {
-   "projectId": "ae-client-work",
    "repo": "agencyenterprise/data-science",
    "type": "created",
    "tag": null,
@@ -30162,6 +30411,19 @@
    "count": 2,
    "summary": null,
    "url": "https://github.com/spacedevin/github-to-slack/releases/tag/v0.1.0"
+  },
+  {
+   "projectId": "juryoku",
+   "repo": "devin-la/juryoku-web",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2015-10-28",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "juryoku-web local history starts (1 commits on the drive)",
+   "url": null
   },
   {
    "projectId": "juryoku",
@@ -30689,6 +30951,19 @@
    "count": 1,
    "summary": null,
    "url": "https://github.com/tipsyphp/tipsy-example-blog/releases/tag/undefined"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-hello-world",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2015-11-29",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-hello-world/releases/tag/undefined"
   },
   {
    "projectId": "tipsy",
@@ -33422,7 +33697,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "devin-2017 started (creator, 122 commits)",
+   "summary": "devin-2017 started (creator, 123 commits)",
    "url": null
   },
   {
@@ -35082,6 +35357,19 @@
    "url": null
   },
   {
+   "projectId": "weather",
+   "repo": "devin-la/weather-server",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2017-11-03",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "weather-server local history starts (4 commits on the drive)",
+   "url": null
+  },
+  {
    "projectId": "ae-studio-site",
    "repo": "agencyenterprise/ae.studio.v3",
    "type": "created",
@@ -35209,6 +35497,19 @@
    "major": false,
    "count": 1,
    "summary": "diet-server started (creator, 2 commits)",
+   "url": null
+  },
+  {
+   "projectId": "diet",
+   "repo": "devin-la/diet-server",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2017-11-27",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "diet-server local history starts (2 commits on the drive)",
    "url": null
   },
   {
@@ -36439,6 +36740,32 @@
    "url": null
   },
   {
+   "projectId": "weather",
+   "repo": "devin-la/weather-next",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2020-03-21",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": "weather-next local history starts (9 commits on the drive)",
+   "url": null
+  },
+  {
+   "projectId": "weather",
+   "repo": "spacedevin/weather-next",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2020-03-21",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "weather-next local history starts (93 commits on the drive)",
+   "url": null
+  },
+  {
    "projectId": "ae-studio-site",
    "repo": "agencyenterprise/ae.studio-next-test-archive",
    "type": "created",
@@ -37205,19 +37532,6 @@
    "url": null
   },
   {
-   "projectId": "ae-client-work",
-   "repo": "agencyenterprise/beclear-app",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2021-09-20",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "summary": "beclear-app local history starts (22 commits on the drive)",
-   "url": null
-  },
-  {
    "projectId": "drive-agencyenterprise-beclear",
    "repo": "agencyenterprise/beclear-backend",
    "type": "created",
@@ -37535,6 +37849,19 @@
    "type": "created",
    "tag": null,
    "name": null,
+   "date": "2022-06-19",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "kreatura-backend local history starts (2 commits on the drive)",
+   "url": null
+  },
+  {
+   "projectId": "kreatura",
+   "repo": "spacedevin/kreatura-backend",
+   "type": "created",
+   "tag": null,
+   "name": null,
    "date": "2022-06-20",
    "prerelease": false,
    "major": false,
@@ -37751,6 +38078,19 @@
    "url": "https://web.archive.org/web/20230301/http://friendbot.com/"
   },
   {
+   "projectId": "work-knoeone",
+   "repo": null,
+   "type": "work",
+   "tag": null,
+   "name": "Founder & Innovator",
+   "date": "2023-03-01",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "Founder & Innovator at Knoeone (March 2023 till now)",
+   "url": "/me/"
+  },
+  {
    "projectId": "otter",
    "repo": null,
    "type": "created",
@@ -37803,6 +38143,19 @@
    "url": null
   },
   {
+   "projectId": "work-hypery",
+   "repo": null,
+   "type": "work",
+   "tag": null,
+   "name": "Founder & Program Manager",
+   "date": "2023-08-01",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "Founder & Program Manager at Hypery (August 2023 till now)",
+   "url": "/me/"
+  },
+  {
    "projectId": "drive-sunny",
    "repo": null,
    "type": "created",
@@ -37814,6 +38167,19 @@
    "count": 1,
    "summary": "sunny started (1 commits)",
    "url": null
+  },
+  {
+   "projectId": "drive-web-my-sms-net",
+   "repo": null,
+   "type": "archived",
+   "tag": null,
+   "name": null,
+   "date": "2023-08-19",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "my-sms.net last captured (794 captures over 20 years)",
+   "url": "https://web.archive.org/web/20230819/http://my-sms.net/"
   },
   {
    "projectId": "devin-la-retro",
@@ -38319,7 +38685,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "will started (creator, 17 commits)",
+   "summary": "will started (16 commits)",
    "url": null
   },
   {
@@ -38657,7 +39023,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "super-license-scanner started (creator, 1 commits)",
+   "summary": "super-license-scanner started (creator, 3 commits)",
    "url": "https://github.com/spacedevin/super-license-scanner"
   },
   {
@@ -38813,7 +39179,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "gazpacho-base local history starts (10 commits on the drive)",
+   "summary": "gazpacho-base started (creator, 12 commits)",
    "url": null
   },
   {
@@ -38822,11 +39188,11 @@
    "type": "created",
    "tag": null,
    "name": null,
-   "date": "2025-06-22",
+   "date": "2025-06-21",
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "gazpacho-base started (7 commits)",
+   "summary": "gazpacho-base local history starts (10 commits on the drive)",
    "url": null
   },
   {
@@ -38926,11 +39292,11 @@
    "type": "created",
    "tag": null,
    "name": null,
-   "date": "2025-08-17",
+   "date": "2025-08-16",
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "builder-swoosh-studio started (8 commits)",
+   "summary": "builder-swoosh-studio started (creator, 275 commits)",
    "url": null
   },
   {
@@ -38956,7 +39322,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "hypery started (creator, 678 commits)",
+   "summary": "hypery started (creator, 695 commits)",
    "url": null
   },
   {
@@ -39008,7 +39374,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "tray-icon-portable started (1 commits)",
+   "summary": "tray-icon-portable started (creator, 2 commits)",
    "url": null
   },
   {
@@ -39100,6 +39466,19 @@
    "major": false,
    "count": 1,
    "summary": "viz-proto started (creator, 1 commits)",
+   "url": null
+  },
+  {
+   "projectId": "ai-gateway-hub",
+   "repo": "knoeone/ai-gateway-hub-landing",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2025-10-25",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "ai-gateway-hub-landing started (creator, 3 commits)",
    "url": null
   },
   {
@@ -39379,19 +39758,6 @@
    "url": "https://www.npmjs.com/package/@spacedevin/react-mui-pro-multi-range-picker"
   },
   {
-   "projectId": "ai-gateway-hub",
-   "repo": "knoeone/ai-gateway-hub-landing",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2025-11-16",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "ai-gateway-hub-landing started (2 commits)",
-   "url": null
-  },
-  {
    "projectId": "bullet-hell-dungeon",
    "repo": "spacedevin/bullet-hell-dungeon",
    "type": "created",
@@ -39418,6 +39784,32 @@
    "url": null
   },
   {
+   "projectId": "work-tishlang",
+   "repo": null,
+   "type": "work",
+   "tag": null,
+   "name": "Creator & Lead Systems Architect",
+   "date": "2026-02-01",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "Creator & Lead Systems Architect at Tishlang (February 2026 till now)",
+   "url": "/me/"
+  },
+  {
+   "projectId": "work-popcraft",
+   "repo": null,
+   "type": "work",
+   "tag": null,
+   "name": "Founder & Principal UX Architect",
+   "date": "2026-03-01",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "Founder & Principal UX Architect at PopCraft (March 2026 till now)",
+   "url": "/me/"
+  },
+  {
    "projectId": "zectre-platform",
    "repo": "knoeone/zectre-platform",
    "type": "created",
@@ -39427,7 +39819,20 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "zectre-platform started (creator, 76 commits)",
+   "summary": "zectre-platform started (creator, 143 commits)",
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-cli",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-03-01",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "zectre-cli started (creator, 15 commits)",
    "url": null
   },
   {
@@ -39492,7 +39897,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "tulas started (creator, 12 commits)",
+   "summary": "tulas started (creator, 14 commits)",
    "url": "https://github.com/spacedevin/tulas"
   },
   {
@@ -39601,19 +40006,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-playground",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-03-20",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "tishlang/tish-playground created",
-   "url": "https://github.com/tishlang/tish-playground"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "publish",
    "tag": "1.0.34",
@@ -39637,6 +40029,19 @@
    "count": 1,
    "summary": "Pre-release. Attach any extra artifacts, then use Set as latest release to publish. That will trigger the npm release workflow.",
    "url": "https://github.com/tishlang/tish/releases/tag/v1.0.7"
+  },
+  {
+   "projectId": "tish-sh",
+   "repo": "tishlang/tish-playground",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-03-20",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tishlang/tish-playground created",
+   "url": "https://github.com/tishlang/tish-playground"
   },
   {
    "projectId": "lattish",
@@ -39950,6 +40355,19 @@
    "url": null
   },
   {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-web",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-03-28",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "zectre-web started (creator, 9 commits)",
+   "url": null
+  },
+  {
    "projectId": "lattish",
    "repo": "tishlang/lattish",
    "type": "release",
@@ -39985,7 +40403,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "imwinning.ai started (12 commits)",
+   "summary": "imwinning.ai started (creator, 17 commits)",
    "url": null
   },
   {
@@ -40045,6 +40463,19 @@
    ],
    "summary": "fix: crate deploy sorting (c32a710)",
    "url": "https://github.com/tishlang/tish/releases/tag/v1.1.3"
+  },
+  {
+   "projectId": "work-dune",
+   "repo": null,
+   "type": "work",
+   "tag": null,
+   "name": "Founder & Head of Engineering",
+   "date": "2026-04-01",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "Founder & Head of Engineering at Dune IDE (April 2026 till now)",
+   "url": "/me/"
   },
   {
    "projectId": "create-tish",
@@ -40331,7 +40762,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "dune-ide started (creator, 609 commits)",
+   "summary": "dune-ide started (creator, 819 commits)",
    "url": null
   },
   {
@@ -40361,7 +40792,7 @@
    "url": null
   },
   {
-   "projectId": "tish",
+   "projectId": "learn-tishlang",
    "repo": "tishlang/learn",
    "type": "created",
    "tag": null,
@@ -40372,6 +40803,19 @@
    "count": 1,
    "summary": "tishlang/learn created",
    "url": "https://github.com/tishlang/learn"
+  },
+  {
+   "projectId": "work-nihmbus",
+   "repo": null,
+   "type": "work",
+   "tag": null,
+   "name": "Founder & Head of Product",
+   "date": "2026-05-01",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "Founder & Head of Product at Nihmbus (May 2026 till now)",
+   "url": "/me/"
   },
   {
    "projectId": "create-tish",
@@ -41080,7 +41524,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "scii started (creator, 86 commits)",
+   "summary": "scii started (creator, 99 commits)",
    "url": null
   },
   {
@@ -42375,7 +42819,7 @@
    "url": "https://github.com/tishlang/tish/releases/tag/v2.39.0"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "created",
    "tag": null,
@@ -43026,19 +43470,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-desktop",
-   "type": "publish",
-   "tag": "1.0.0",
-   "name": null,
-   "date": "2026-07-31",
-   "prerelease": false,
-   "major": false,
-   "count": 5,
-   "summary": "@tishlang/tish-desktop-shared first published to npm",
-   "url": "https://www.npmjs.com/package/@tishlang/tish-desktop-shared"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish-apple",
    "type": "publish",
    "tag": "1.0.3",
@@ -43062,19 +43493,6 @@
    "count": 4,
    "summary": "@tishlang/tish-ios 1.0.0 (major)",
    "url": "https://www.npmjs.com/package/@tishlang/tish-ios"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-desktop",
-   "type": "publish",
-   "tag": "1.1.4",
-   "name": null,
-   "date": "2026-07-31",
-   "prerelease": false,
-   "major": false,
-   "count": 7,
-   "summary": null,
-   "url": "https://www.npmjs.com/package/@tishlang/tish-desktop-shared"
   },
   {
    "projectId": "tish",
@@ -43121,6 +43539,32 @@
   },
   {
    "projectId": "tish",
+   "repo": "tishlang/tish",
+   "type": "release",
+   "tag": "v3.1.0",
+   "name": null,
+   "date": "2026-07-31",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "feat: Implement pipe-based streaming for child process management (#555) (cb48cf4)",
+   "url": "https://github.com/tishlang/tish/releases/tag/v3.1.0"
+  },
+  {
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "publish",
+   "tag": "1.1.4",
+   "name": null,
+   "date": "2026-07-31",
+   "prerelease": false,
+   "major": false,
+   "count": 10,
+   "summary": "@tishlang/tish-desktop-shared first published to npm",
+   "url": "https://www.npmjs.com/package/@tishlang/tish-desktop-shared"
+  },
+  {
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "first-release",
    "tag": "v1.1.0",
@@ -43135,19 +43579,6 @@
    ],
    "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
    "url": "https://github.com/tishlang/tish-desktop/releases/tag/v1.1.0"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish",
-   "type": "release",
-   "tag": "v3.1.0",
-   "name": null,
-   "date": "2026-07-31",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "feat: Implement pipe-based streaming for child process management (#555) (cb48cf4)",
-   "url": "https://github.com/tishlang/tish/releases/tag/v3.1.0"
   },
   {
    "projectId": "dune",
@@ -43185,7 +43616,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "card-gba started (creator, 128 commits)",
+   "summary": "card-gba started (creator, 134 commits)",
    "url": null
   },
   {
@@ -43203,19 +43634,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-desktop",
-   "type": "publish",
-   "tag": "1.1.4",
-   "name": null,
-   "date": "2026-08-01",
-   "prerelease": false,
-   "major": false,
-   "count": 4,
-   "summary": "tishlang_broker first published to crates.io",
-   "url": "https://crates.io/crates/tishlang_broker"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish-apple",
    "type": "release",
    "tag": "v1.0.3",
@@ -43228,7 +43646,20 @@
    "url": "https://github.com/tishlang/tish-apple/releases/tag/v1.0.3"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "publish",
+   "tag": "1.1.4",
+   "name": null,
+   "date": "2026-08-01",
+   "prerelease": false,
+   "major": false,
+   "count": 4,
+   "summary": "tishlang_broker first published to crates.io",
+   "url": "https://crates.io/crates/tishlang_broker"
+  },
+  {
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "release",
    "tag": "v1.1.4",
@@ -43514,6 +43945,19 @@
    "count": 1,
    "summary": null,
    "url": "https://github.com/tipsyphp/tipsy-example-blog/releases/tag/undefined"
+  },
+  {
+   "projectId": "tipsy",
+   "repo": "tipsyphp/tipsy-hello-world",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-08-07",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tipsyphp/tipsy-hello-world/releases/tag/undefined"
   },
   {
    "projectId": "tipsy",
@@ -44043,7 +44487,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "dune-web started (creator, 34 commits)",
+   "summary": "dune-web started (creator, 43 commits)",
    "url": null
   },
   {
@@ -44465,7 +44909,7 @@
    "url": null
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "publish",
    "tag": "1.2.6",
@@ -44478,7 +44922,7 @@
    "url": "https://www.npmjs.com/package/@tishlang/tish-desktop-shared"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "publish",
    "tag": "1.2.6",
@@ -44491,7 +44935,7 @@
    "url": "https://crates.io/crates/tishlang_broker"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "release",
    "tag": "v1.2.5",
@@ -44507,6 +44951,19 @@
    ],
    "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
    "url": "https://github.com/tishlang/tish-desktop/releases/tag/v1.2.5"
+  },
+  {
+   "projectId": "chuggie",
+   "repo": "schlopai/chuggie-toolchain",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-08-28",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "schlopai/chuggie-toolchain created",
+   "url": "https://github.com/schlopai/chuggie-toolchain"
   },
   {
    "projectId": "chuggie",
@@ -44552,19 +45009,6 @@
    "url": "https://github.com/schlopai/chuggie/releases/tag/v0.3.2"
   },
   {
-   "projectId": "chuggie-ci",
-   "repo": "schlopai/chuggie-toolchain",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-08-28",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "schlopai/chuggie-toolchain created",
-   "url": "https://github.com/schlopai/chuggie-toolchain"
-  },
-  {
    "projectId": "dune",
    "repo": "duneyou/dune-ide",
    "type": "tag",
@@ -44604,7 +45048,7 @@
    "url": null
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "publish",
    "tag": "1.3.2",
@@ -44617,7 +45061,7 @@
    "url": "https://www.npmjs.com/package/@tishlang/tish-desktop-shared"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "publish",
    "tag": "1.3.2",
@@ -44630,7 +45074,7 @@
    "url": "https://crates.io/crates/tishlang_broker"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "release",
    "tag": "v1.3.2",
@@ -44658,7 +45102,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "tracker started (creator, 14 commits)",
+   "summary": "tracker started (creator, 39 commits)",
    "url": "https://github.com/spacedevin/tracker"
   },
   {
@@ -44813,7 +45257,7 @@
    "url": null
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "publish",
    "tag": "1.4.1",
@@ -44826,7 +45270,7 @@
    "url": "https://www.npmjs.com/package/@tishlang/tish-desktop-shared"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "publish",
    "tag": "1.4.1",
@@ -44839,7 +45283,7 @@
    "url": "https://crates.io/crates/tishlang_broker"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-desktop",
    "repo": "tishlang/tish-desktop",
    "type": "release",
    "tag": "v1.4.1",
@@ -45036,32 +45480,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-desktop",
-   "type": "publish",
-   "tag": "1.4.2",
-   "name": null,
-   "date": "2026-09-02",
-   "prerelease": false,
-   "major": false,
-   "count": 5,
-   "summary": null,
-   "url": "https://www.npmjs.com/package/@tishlang/tish-desktop-shared"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-desktop",
-   "type": "publish",
-   "tag": "1.4.2",
-   "name": null,
-   "date": "2026-09-02",
-   "prerelease": false,
-   "major": false,
-   "count": 3,
-   "summary": null,
-   "url": "https://crates.io/crates/tishlang_broker"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "publish",
    "tag": "3.10.11",
@@ -45088,19 +45506,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-desktop",
-   "type": "release",
-   "tag": "v1.4.2",
-   "name": null,
-   "date": "2026-09-02",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
-   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v1.4.2"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "release",
    "tag": "v3.10.11",
@@ -45117,6 +45522,45 @@
    "url": "https://github.com/tishlang/tish/releases/tag/v3.10.11"
   },
   {
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "publish",
+   "tag": "1.4.2",
+   "name": null,
+   "date": "2026-09-02",
+   "prerelease": false,
+   "major": false,
+   "count": 5,
+   "summary": null,
+   "url": "https://www.npmjs.com/package/@tishlang/tish-desktop-shared"
+  },
+  {
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "publish",
+   "tag": "1.4.2",
+   "name": null,
+   "date": "2026-09-02",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": "https://crates.io/crates/tishlang_broker"
+  },
+  {
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "release",
+   "tag": "v1.4.2",
+   "name": null,
+   "date": "2026-09-02",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
+   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v1.4.2"
+  },
+  {
    "projectId": "dune",
    "repo": "duneyou/dune-ide",
    "type": "tag",
@@ -45125,20 +45569,7 @@
    "date": "2026-09-03",
    "prerelease": false,
    "major": false,
-   "count": 2,
-   "summary": null,
-   "url": null
-  },
-  {
-   "projectId": "dune",
-   "repo": "duneyou/dune-ide",
-   "type": "release",
-   "tag": "v1.7.2",
-   "name": "v1.7.1",
-   "date": "2026-09-03",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
+   "count": 3,
    "summary": null,
    "url": null
   },
@@ -45162,6 +45593,32 @@
   },
   {
    "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.7.3",
+   "name": "v1.7.1",
+   "date": "2026-09-03",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-09-04",
+   "prerelease": false,
+   "major": false,
+   "count": 4,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
    "repo": "duneyou/dune",
    "type": "release",
    "tag": "v1.8.1",
@@ -45179,17 +45636,17 @@
    "url": "https://github.com/duneyou/dune/releases/tag/v1.8.1"
   },
   {
-   "projectId": "tish",
-   "repo": "tishlang/tish-desktop",
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
    "type": "release",
-   "tag": "v1.4.3",
-   "name": null,
+   "tag": "v1.8.1",
+   "name": "v1.7.4",
    "date": "2026-09-04",
    "prerelease": false,
    "major": false,
-   "count": 1,
-   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
-   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v1.4.3"
+   "count": 3,
+   "summary": null,
+   "url": null
   },
   {
    "projectId": "tish",
@@ -45210,6 +45667,19 @@
    "url": "https://github.com/tishlang/tish/releases/tag/v3.12.1"
   },
   {
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "release",
+   "tag": "v1.4.3",
+   "name": null,
+   "date": "2026-09-04",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
+   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v1.4.3"
+  },
+  {
    "projectId": "dune",
    "repo": "duneyou/dune",
    "type": "release",
@@ -45221,6 +45691,32 @@
    "count": 1,
    "summary": "Dune IDE v1.8.2",
    "url": "https://github.com/duneyou/dune/releases/tag/v1.8.2"
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.8.2",
+   "name": "v1.8.2",
+   "date": "2026-09-05",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-09-06",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
   },
   {
    "projectId": "dune",
@@ -45240,6 +45736,19 @@
    "url": "https://github.com/duneyou/dune/releases/tag/v1.9.1"
   },
   {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.9.1",
+   "name": "v1.8.3",
+   "date": "2026-09-06",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
+  },
+  {
    "projectId": "tish",
    "repo": "tishlang/tish-vscode",
    "type": "release",
@@ -45251,6 +45760,32 @@
    "count": 1,
    "summary": "feat(grammar): rich TextMate scopes for functions, properties, types, JSX and regex (#15) (c7dcc20)",
    "url": "https://github.com/tishlang/tish-vscode/releases/tag/v0.5.0"
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-09-07",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.9.3",
+   "name": "v1.9.2",
+   "date": "2026-09-07",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
   },
   {
    "projectId": "tish",
@@ -45267,6 +45802,19 @@
   },
   {
    "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-09-13",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
    "repo": "duneyou/dune",
    "type": "release",
    "tag": "v1.10.0",
@@ -45277,6 +45825,19 @@
    "count": 1,
    "summary": "Dune IDE v1.10.0",
    "url": "https://github.com/duneyou/dune/releases/tag/v1.10.0"
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.10.0",
+   "name": "v1.10.0",
+   "date": "2026-09-13",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
   },
   {
    "projectId": "popcraft",
@@ -45374,6 +45935,32 @@
    "url": null
   },
   {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-09-19",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.10.2",
+   "name": "v1.10.1",
+   "date": "2026-09-19",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
    "projectId": "popcraft",
    "repo": "getpopcraft/plugins",
    "type": "created",
@@ -45448,7 +46035,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "bovanova started (creator, 50 commits)",
+   "summary": "bovanova started (creator, 74 commits)",
    "url": null
   },
   {
@@ -45622,6 +46209,19 @@
   },
   {
    "projectId": "moo",
+   "repo": "knoeone/moo",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-03",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "moo started (creator, 47 commits)",
+   "url": null
+  },
+  {
+   "projectId": "moo",
    "repo": "moomoi/moo",
    "type": "created",
    "tag": null,
@@ -45645,19 +46245,6 @@
    "count": 1,
    "summary": "plugins started (creator, 11 commits)",
    "url": "https://github.com/moomoi/plugins"
-  },
-  {
-   "projectId": "moo",
-   "repo": "knoeone/moo",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-10-03",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "moo started (creator, 47 commits)",
-   "url": null
   },
   {
    "projectId": "saaspop",
@@ -45725,7 +46312,7 @@
    "url": null
   },
   {
-   "projectId": "knoeone",
+   "projectId": "knoeone-brand",
    "repo": "knoeone/knoeone-brand",
    "type": "created",
    "tag": null,
@@ -45734,7 +46321,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "knoeone-brand started (creator, 40 commits)",
+   "summary": "knoe.one started (40 commits)",
    "url": null
   },
   {
@@ -45749,6 +46336,45 @@
    "count": 1,
    "summary": "fix: run Lattish on non-DOM hosts (the tish VM, AppKit) (#18) (2ca8a67)",
    "url": "https://github.com/tishlang/lattish/releases/tag/v4.0.4"
+  },
+  {
+   "projectId": "moo",
+   "repo": "knoeone/moo",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-05",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "moo",
+   "repo": "moomoi/moo",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-05",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": "https://github.com/moomoi/moo/releases/tag/undefined"
+  },
+  {
+   "projectId": "moo",
+   "repo": "knoeone/moo",
+   "type": "release",
+   "tag": "v0.1.0",
+   "name": "v0.1.0",
+   "date": "2026-10-05",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
   },
   {
    "projectId": "moo",
@@ -45768,26 +46394,13 @@
    "repo": "knoeone/moo",
    "type": "release",
    "tag": "v0.2.0",
-   "name": "v0.1.0",
-   "date": "2026-10-05",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "summary": null,
-   "url": null
-  },
-  {
-   "projectId": "moo",
-   "repo": "moomoi/moo",
-   "type": "tag",
-   "tag": "v0.2.0",
-   "name": null,
+   "name": "v0.2.0",
    "date": "2026-10-05",
    "prerelease": false,
    "major": false,
    "count": 1,
    "summary": null,
-   "url": "https://github.com/moomoi/moo/releases/tag/v0.2.0"
+   "url": null
   },
   {
    "projectId": "popcraft",
@@ -45849,13 +46462,39 @@
   {
    "projectId": "moo",
    "repo": "knoeone/moo",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-06",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "moo",
+   "repo": "moomoi/moo",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-06",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": "https://github.com/moomoi/moo/releases/tag/undefined"
+  },
+  {
+   "projectId": "moo",
+   "repo": "knoeone/moo",
    "type": "release",
-   "tag": "v0.3.0",
+   "tag": "v0.3.1",
    "name": "v0.3.0",
    "date": "2026-10-06",
    "prerelease": false,
    "major": false,
-   "count": 1,
+   "count": 2,
    "summary": null,
    "url": null
   },
@@ -45877,26 +46516,13 @@
    "repo": "knoeone/moo",
    "type": "release",
    "tag": "v0.4.0",
-   "name": "v0.3.1",
+   "name": "v0.4.0",
    "date": "2026-10-06",
    "prerelease": false,
    "major": false,
-   "count": 2,
+   "count": 1,
    "summary": null,
    "url": null
-  },
-  {
-   "projectId": "moo",
-   "repo": "moomoi/moo",
-   "type": "tag",
-   "tag": "v0.4.0",
-   "name": null,
-   "date": "2026-10-06",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "summary": null,
-   "url": "https://github.com/moomoi/moo/releases/tag/v0.3.0"
   },
   {
    "projectId": "popcraft",
@@ -46209,9 +46835,9 @@
   {
    "projectId": "moo",
    "repo": "knoeone/moo",
-   "type": "release",
-   "tag": "v0.7.0",
-   "name": "v0.4.1",
+   "type": "tag",
+   "tag": null,
+   "name": null,
    "date": "2026-10-07",
    "prerelease": false,
    "major": false,
@@ -46223,14 +46849,27 @@
    "projectId": "moo",
    "repo": "moomoi/moo",
    "type": "tag",
-   "tag": "v0.7.0",
+   "tag": null,
    "name": null,
    "date": "2026-10-07",
    "prerelease": false,
    "major": false,
    "count": 4,
    "summary": null,
-   "url": "https://github.com/moomoi/moo/releases/tag/v0.4.1"
+   "url": "https://github.com/moomoi/moo/releases/tag/undefined"
+  },
+  {
+   "projectId": "moo",
+   "repo": "knoeone/moo",
+   "type": "release",
+   "tag": "v0.7.0",
+   "name": "v0.4.1",
+   "date": "2026-10-07",
+   "prerelease": false,
+   "major": false,
+   "count": 4,
+   "summary": null,
+   "url": null
   },
   {
    "projectId": "popcraft",
@@ -46496,14 +47135,14 @@
    "projectId": "tish",
    "repo": "tishlang/orbit",
    "type": "tag",
-   "tag": "v0.1.0",
+   "tag": null,
    "name": null,
    "date": "2026-10-07",
    "prerelease": false,
    "major": false,
-   "count": 1,
+   "count": 3,
    "summary": null,
-   "url": "https://github.com/tishlang/orbit/releases/tag/v0.1.0"
+   "url": "https://github.com/tishlang/orbit/releases/tag/undefined"
   },
   {
    "projectId": "tish",
@@ -46572,23 +47211,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-desktop",
-   "type": "release",
-   "tag": "v3.0.0",
-   "name": null,
-   "date": "2026-10-07",
-   "prerelease": false,
-   "major": true,
-   "count": 2,
-   "tags": [
-    "v2.0.0",
-    "v3.0.0"
-   ],
-   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
-   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v3.0.0"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish-apple",
    "type": "release",
    "tag": "v3.0.0",
@@ -46620,6 +47242,23 @@
    ],
    "summary": "fix(cargo): declare the MIT license by its SPDX name (#755) (c998bda)",
    "url": "https://github.com/tishlang/tish/releases/tag/v4.0.1"
+  },
+  {
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "release",
+   "tag": "v3.0.0",
+   "name": null,
+   "date": "2026-10-07",
+   "prerelease": false,
+   "major": true,
+   "count": 2,
+   "tags": [
+    "v2.0.0",
+    "v3.0.0"
+   ],
+   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
+   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v3.0.0"
   },
   {
    "projectId": "tishdoc",
@@ -46688,6 +47327,45 @@
   },
   {
    "projectId": "moo",
+   "repo": "knoeone/moo",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-08",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "moo",
+   "repo": "moomoi/moo",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-08",
+   "prerelease": false,
+   "major": false,
+   "count": 4,
+   "summary": null,
+   "url": "https://github.com/moomoi/moo/releases/tag/undefined"
+  },
+  {
+   "projectId": "moo",
+   "repo": "moomoi/plugins",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-08",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/moomoi/plugins/releases/tag/undefined"
+  },
+  {
+   "projectId": "moo",
    "repo": "moomoi/plugins",
    "type": "release",
    "tag": "v0.1.0",
@@ -46711,19 +47389,6 @@
    "count": 2,
    "summary": null,
    "url": null
-  },
-  {
-   "projectId": "moo",
-   "repo": "moomoi/moo",
-   "type": "tag",
-   "tag": "v0.8.1",
-   "name": null,
-   "date": "2026-10-08",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "summary": null,
-   "url": "https://github.com/moomoi/moo/releases/tag/v0.8.0"
   },
   {
    "projectId": "moo",
@@ -46910,6 +47575,19 @@
   {
    "projectId": "tish",
    "repo": "tishlang/orbit",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-08",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tishlang/orbit/releases/tag/undefined"
+  },
+  {
+   "projectId": "tish",
+   "repo": "tishlang/orbit",
    "type": "release",
    "tag": "v0.1.3",
    "name": "v0.1.3",
@@ -46945,6 +47623,58 @@
    "count": 1,
    "summary": "feat: highlight tish and shell code (#2) (8769615)",
    "url": "https://github.com/tishlang/tish-syntax-highlight/releases/tag/v1.1.0"
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-08",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.0.0",
+   "name": "v1.0.0",
+   "date": "2026-10-08",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "moo",
+   "repo": "moomoi/moo",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-09",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": "https://github.com/moomoi/moo/releases/tag/undefined"
+  },
+  {
+   "projectId": "moo",
+   "repo": "moomoi/plugins",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-09",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/moomoi/plugins/releases/tag/undefined"
   },
   {
    "projectId": "moo",
@@ -47144,6 +47874,19 @@
   {
    "projectId": "tish",
    "repo": "tishlang/tish-ms",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-09",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": "https://github.com/tishlang/tish-ms/releases/tag/undefined"
+  },
+  {
+   "projectId": "tish",
+   "repo": "tishlang/tish-ms",
    "type": "release",
    "tag": "v1.1.0",
    "name": "v1.0.0",
@@ -47172,6 +47915,45 @@
    "url": "https://github.com/tishlang/tish/releases/tag/v4.1.1"
   },
   {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-09",
+   "prerelease": false,
+   "major": false,
+   "count": 7,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.4.0",
+   "name": "v1.1.0",
+   "date": "2026-10-09",
+   "prerelease": false,
+   "major": false,
+   "count": 7,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "moo",
+   "repo": "moomoi/moo",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-10",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": "https://github.com/moomoi/moo/releases/tag/undefined"
+  },
+  {
    "projectId": "moo",
    "repo": "moomoi/moo",
    "type": "release",
@@ -47194,7 +47976,7 @@
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": "mootropic started (creator, 19 commits)",
+   "summary": "mootropic started (creator, 51 commits)",
    "url": null
   },
   {
@@ -47395,6 +48177,19 @@
   {
    "projectId": "tish",
    "repo": "tishlang/tish-ms",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-10",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/tishlang/tish-ms/releases/tag/undefined"
+  },
+  {
+   "projectId": "tish",
+   "repo": "tishlang/tish-ms",
    "type": "release",
    "tag": "v1.2.0",
    "name": "v1.2.0",
@@ -47404,6 +48199,58 @@
    "count": 1,
    "summary": null,
    "url": "https://github.com/tishlang/tish-ms/releases/tag/v1.2.0"
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-10",
+   "prerelease": false,
+   "major": false,
+   "count": 9,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.9.0",
+   "name": "v1.4.1",
+   "date": "2026-10-10",
+   "prerelease": false,
+   "major": false,
+   "count": 9,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-11",
+   "prerelease": false,
+   "major": false,
+   "count": 11,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.14.1",
+   "name": "v1.11.0",
+   "date": "2026-10-11",
+   "prerelease": false,
+   "major": false,
+   "count": 11,
+   "summary": null,
+   "url": null
   },
   {
    "projectId": "moo",
@@ -47417,6 +48264,19 @@
    "count": 1,
    "summary": ".github started (creator, 6 commits)",
    "url": "https://github.com/moomoi/.github"
+  },
+  {
+   "projectId": "moo",
+   "repo": "moomoi/moo",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-11",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/moomoi/moo/releases/tag/undefined"
   },
   {
    "projectId": "moo",
@@ -48047,6 +48907,58 @@
    "url": "https://github.com/tishlang/tish/releases/tag/v4.1.5"
   },
   {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-11",
+   "prerelease": false,
+   "major": false,
+   "count": 5,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.11.0",
+   "name": "v1.10.0",
+   "date": "2026-10-11",
+   "prerelease": false,
+   "major": false,
+   "count": 5,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-12",
+   "prerelease": false,
+   "major": false,
+   "count": 8,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.17.0",
+   "name": "v1.15.0",
+   "date": "2026-10-12",
+   "prerelease": false,
+   "major": false,
+   "count": 8,
+   "summary": null,
+   "url": null
+  },
+  {
    "projectId": "popcraft",
    "repo": "knoeone/popcraft-desktop",
    "type": "release",
@@ -48515,6 +49427,32 @@
    "url": null
   },
   {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-13",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.18.0",
+   "name": "v1.18.0",
+   "date": "2026-10-13",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
    "projectId": "hypery",
    "repo": "hyperyai/hypery-sdk",
    "type": "release",
@@ -48736,6 +49674,71 @@
    "url": "https://github.com/tishlang/tish/releases/tag/v4.2.0"
   },
   {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-13",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-runners-test",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-13",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "zectre-runners-test started (creator, 35 commits)",
+   "url": "https://github.com/knoeone/zectre-runners-test"
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.11.1",
+   "name": "v1.11.1",
+   "date": "2026-10-13",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-14",
+   "prerelease": false,
+   "major": false,
+   "count": 10,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.25.0",
+   "name": "v1.18.1",
+   "date": "2026-10-14",
+   "prerelease": false,
+   "major": false,
+   "count": 10,
+   "summary": null,
+   "url": null
+  },
+  {
    "projectId": "hypery",
    "repo": "hyperyai/hypery-sdk",
    "type": "release",
@@ -48846,19 +49849,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-desktop",
-   "type": "release",
-   "tag": "v3.0.1",
-   "name": null,
-   "date": "2026-10-14",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
-   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v3.0.1"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "release",
    "tag": "v4.2.5",
@@ -48876,6 +49866,71 @@
    ],
    "summary": "fix: package exports, Promise/delay with build features, scoped collection locals, generic .d.ts types (#773) (97a7972)",
    "url": "https://github.com/tishlang/tish/releases/tag/v4.2.5"
+  },
+  {
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "release",
+   "tag": "v3.0.1",
+   "name": null,
+   "date": "2026-10-14",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
+   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v3.0.1"
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-14",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.13.0",
+   "name": "v1.11.2",
+   "date": "2026-10-14",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.26.2",
+   "name": "v1.26.0",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
   },
   {
    "projectId": "popcraft",
@@ -48944,19 +49999,6 @@
   },
   {
    "projectId": "sciiio-scii",
-   "repo": "sciiio/.github",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-10-15",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": ".github started (creator, 1 commits)",
-   "url": "https://github.com/sciiio/.github"
-  },
-  {
-   "projectId": "sciiio-scii",
    "repo": "sciiio/homebrew-scii",
    "type": "created",
    "tag": null,
@@ -48967,19 +50009,6 @@
    "count": 1,
    "summary": "homebrew-scii started (creator, 1 commits)",
    "url": "https://github.com/sciiio/homebrew-scii"
-  },
-  {
-   "projectId": "sciiio-scii",
-   "repo": "sciiio/scii-popcraft",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-10-15",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "scii-popcraft started (creator, 1 commits)",
-   "url": "https://github.com/sciiio/scii-popcraft"
   },
   {
    "projectId": "sciiio-scii",
@@ -48996,16 +50025,185 @@
   },
   {
    "projectId": "sciiio-scii",
-   "repo": "sciiio/scii-releases",
-   "type": "release",
-   "tag": "v0.4.0",
-   "name": "v0.2.0",
+   "repo": "sciiio/scii-popcraft",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "scii-popcraft started (creator, 1 commits)",
+   "url": "https://github.com/sciiio/scii-popcraft"
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/.github",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": ".github started (creator, 1 commits)",
+   "url": "https://github.com/sciiio/.github"
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii",
+   "type": "tag",
+   "tag": null,
+   "name": null,
    "date": "2026-10-15",
    "prerelease": false,
    "major": false,
    "count": 5,
    "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii-releases",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": "https://github.com/sciiio/scii-releases/releases/tag/undefined"
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii",
+   "type": "release",
+   "tag": "v0.2.0",
+   "name": "v0.1.0",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii-releases",
+   "type": "release",
+   "tag": "v0.2.0",
+   "name": "v0.2.0",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
    "url": "https://github.com/sciiio/scii-releases/releases/tag/v0.2.0"
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii",
+   "type": "release",
+   "tag": "v0.3.1",
+   "name": "v0.3.0",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii-releases",
+   "type": "release",
+   "tag": "v0.3.1",
+   "name": "v0.3.1",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": "https://github.com/sciiio/scii-releases/releases/tag/v0.3.1"
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii",
+   "type": "release",
+   "tag": "v0.4.0",
+   "name": "v0.4.0",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii-releases",
+   "type": "release",
+   "tag": "v0.4.0",
+   "name": "v0.4.0",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": "https://github.com/sciiio/scii-releases/releases/tag/v0.4.0"
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 7,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.18.0",
+   "name": "v1.14.0",
+   "date": "2026-10-15",
+   "prerelease": false,
+   "major": false,
+   "count": 7,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-16",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.26.5",
+   "name": "v1.26.3",
+   "date": "2026-10-16",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
   },
   {
    "projectId": "nihmbus",
@@ -49071,13 +50269,499 @@
    "count": 1,
    "summary": null,
    "url": null
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-16",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "sciiio-scii",
+   "repo": "sciiio/scii",
+   "type": "release",
+   "tag": "v0.4.2",
+   "name": "v0.4.1",
+   "date": "2026-10-16",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-16",
+   "prerelease": false,
+   "major": false,
+   "count": 12,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.24.3",
+   "name": "v1.19.0",
+   "date": "2026-10-16",
+   "prerelease": false,
+   "major": false,
+   "count": 11,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-17",
+   "prerelease": false,
+   "major": false,
+   "count": 4,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.26.7",
+   "name": "v1.26.6",
+   "date": "2026-10-17",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "release",
+   "tag": "v3.1.0",
+   "name": null,
+   "date": "2026-10-17",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
+   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v3.1.0"
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-17",
+   "prerelease": false,
+   "major": false,
+   "count": 5,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.27.0",
+   "name": "v1.24.4",
+   "date": "2026-10-17",
+   "prerelease": false,
+   "major": false,
+   "count": 6,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-18",
+   "prerelease": false,
+   "major": false,
+   "count": 14,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.34.4",
+   "name": "v1.26.8",
+   "date": "2026-10-18",
+   "prerelease": false,
+   "major": false,
+   "count": 16,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-19",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.35.1",
+   "name": "v1.35.0",
+   "date": "2026-10-19",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-20",
+   "prerelease": false,
+   "major": false,
+   "count": 9,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.39.0",
+   "name": "v1.36.0",
+   "date": "2026-10-20",
+   "prerelease": false,
+   "major": false,
+   "count": 9,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-20",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.28.0",
+   "name": "v1.27.1",
+   "date": "2026-10-20",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-21",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune",
+   "type": "release",
+   "tag": "v1.39.1",
+   "name": null,
+   "date": "2026-10-21",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "Dune IDE v1.39.1",
+   "url": "https://github.com/duneyou/dune/releases/tag/v1.39.1"
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.39.1",
+   "name": "v1.39.1",
+   "date": "2026-10-21",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "tish-desktop",
+   "repo": "tishlang/tish-desktop",
+   "type": "release",
+   "tag": "v3.1.1",
+   "name": null,
+   "date": "2026-10-21",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
+   "url": "https://github.com/tishlang/tish-desktop/releases/tag/v3.1.1"
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-22",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune",
+   "type": "release",
+   "tag": "v1.39.2",
+   "name": null,
+   "date": "2026-10-22",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "Dune IDE v1.39.2",
+   "url": "https://github.com/duneyou/dune/releases/tag/v1.39.2"
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.39.2",
+   "name": "v1.39.2",
+   "date": "2026-10-22",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-24",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.40.0",
+   "name": "v1.40.0",
+   "date": "2026-10-24",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-25",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.40.1",
+   "name": "v1.40.1",
+   "date": "2026-10-25",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-26",
+   "prerelease": false,
+   "major": false,
+   "count": 8,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune",
+   "type": "release",
+   "tag": "v1.45.0",
+   "name": null,
+   "date": "2026-10-26",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "Dune IDE v1.45.0",
+   "url": "https://github.com/duneyou/dune/releases/tag/v1.45.0"
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.45.0",
+   "name": "v1.40.2",
+   "date": "2026-10-26",
+   "prerelease": false,
+   "major": false,
+   "count": 8,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-29",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "zectre-platform",
+   "repo": "knoeone/zectre-platform",
+   "type": "release",
+   "tag": "v1.30.0",
+   "name": "v1.29.0",
+   "date": "2026-10-29",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "hypery",
+   "repo": "hyperyai/hypery-sdk",
+   "type": "release",
+   "tag": "v2.2.0",
+   "name": null,
+   "date": "2026-11-01",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "agents: off / auto / ultra orchestration with model roles, advisor and router (#43) (c6118ea)",
+   "url": "https://github.com/hyperyai/hypery-sdk/releases/tag/v2.2.0"
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-11-02",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "dune",
+   "repo": "duneyou/dune-ide",
+   "type": "release",
+   "tag": "v1.47.0",
+   "name": "v1.46.0",
+   "date": "2026-11-02",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": null
+  },
+  {
+   "projectId": "hypery",
+   "repo": "hyperyai/hypery-sdk",
+   "type": "release",
+   "tag": "v3.1.1",
+   "name": null,
+   "date": "2026-11-02",
+   "prerelease": false,
+   "major": true,
+   "count": 3,
+   "tags": [
+    "v2.2.1",
+    "v3.1.0",
+    "v3.1.1"
+   ],
+   "summary": "agents: no regex literals in orchestration skills (native backend) (#47) (f03e965)",
+   "url": "https://github.com/hyperyai/hypery-sdk/releases/tag/v3.1.1"
   }
  ],
  "lines": {
-  "measured": 6995468,
-  "deleted": 2179676,
+  "measured": 6960092,
+  "deleted": 2172628,
   "estimated": 6731484,
-  "total": 13726952,
+  "total": 13691576,
   "byYear": {
    "2010": {
     "measured": 22485,
@@ -49088,7 +50772,7 @@
     "estimated": 0
    },
    "2012": {
-    "measured": 121012,
+    "measured": 114522,
     "estimated": 0
    },
    "2013": {
@@ -49096,19 +50780,19 @@
     "estimated": 0
    },
    "2014": {
-    "measured": 180859,
+    "measured": 175552,
     "estimated": 0
    },
    "2015": {
-    "measured": 219118,
+    "measured": 218668,
     "estimated": 0
    },
    "2016": {
-    "measured": 88906,
+    "measured": 88800,
     "estimated": 0
    },
    "2017": {
-    "measured": 146610,
+    "measured": 146392,
     "estimated": 0
    },
    "2018": {
@@ -49116,7 +50800,7 @@
     "estimated": 0
    },
    "2019": {
-    "measured": 491152,
+    "measured": 479140,
     "estimated": 0
    },
    "2020": {
@@ -49124,7 +50808,7 @@
     "estimated": 0
    },
    "2021": {
-    "measured": 14954,
+    "measured": 14933,
     "estimated": 0
    },
    "2022": {
@@ -49144,7 +50828,7 @@
     "estimated": 2025972
    },
    "2026": {
-    "measured": 3971283,
+    "measured": 3960511,
     "estimated": 2341878
    }
   },

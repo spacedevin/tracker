@@ -36,11 +36,11 @@ const CAP_PER_COMMIT = 3000;
 
 // Work on accounts and orgs the token can't read. Rate = lines per contribution measured over the last 12 months.
 const HIDDEN = {
-  project: "work-aeg-presents",
-  // 9-5 work on a separate GitHub account: none of it is visible, so assume the visible work rate below.
-  separate: { from: "2023-11", to: "2026-02", note: "separate work account; assumes the median monthly rate of the visible period" },
-  // From here 9-5 work lands on this account in orgs the token can't read; GitHub only reports how many contributions.
-  visible: { from: "2026-03", note: "restricted (private org) contributions above my personal baseline" },
+  // AEG (Nov 2023 - Feb 2026) on a separate GitHub account: none of it is visible, so assume the visible work rate below.
+  separate: { from: "2023-11", to: "2026-02", project: "work-aeg-presents", note: "AEG Presents on a separate work account; assumes the median monthly rate of the visible period" },
+  // After AEG: my own private repos in knoeone, dune, tish, nihmbus, hypery and popcraft orgs the token can't read.
+  // GitHub only reports how many contributions; they count toward the total, not any one project.
+  visible: { from: "2026-03", project: null, note: "restricted (private org) contributions above my personal baseline" },
   // Months before the switch give the baseline of restricted contributions that aren't work.
   baseline: { from: "2023-11", to: "2026-01" },
 };
@@ -183,12 +183,14 @@ async function main() {
   const est = {};
   for (const m of months(HIDDEN.separate.from, HIDDEN.separate.to)) est[m] = Math.round(workRate * perContribution);
   for (const [m, n] of Object.entries(work)) est[m] = Math.round(n * perContribution);
+  const hosts = {};
+  for (const p of [HIDDEN.separate, HIDDEN.visible]) if (p.project) hosts[p.project] = months(p.from, p.to || now).reduce((n, m) => n + (est[m] || 0), hosts[p.project] || 0);
 
   const out = {
     generatedAt: new Date().toISOString().slice(0, 19) + "Z",
     logins: LOGINS, capPerCommit: CAP_PER_COMMIT,
     estimate: {
-      project: HIDDEN.project, linesPerCommit: Math.round(perCommit), commitShare: Math.round(share * 100) / 100, linesPerContribution: perContribution, restrictedBaseline: baseline, workContributionsPerMonth: workRate,
+      hosts, linesPerCommit: Math.round(perCommit), commitShare: Math.round(share * 100) / 100, linesPerContribution: perContribution, restrictedBaseline: baseline, workContributionsPerMonth: workRate,
       periods: [{ ...HIDDEN.separate }, { ...HIDDEN.visible, to: now }],
       restricted: r, months: est, added: Object.values(est).reduce((a, b) => a + b, 0),
     },

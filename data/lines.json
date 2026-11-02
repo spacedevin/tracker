@@ -8,7 +8,9 @@
  ],
  "capPerCommit": 3000,
  "estimate": {
-  "project": "work-aeg-presents",
+  "hosts": {
+   "work-aeg-presents": 4727268
+  },
   "linesPerCommit": 349,
   "commitShare": 0.64,
   "linesPerContribution": 222,
@@ -18,10 +20,12 @@
    {
     "from": "2023-11",
     "to": "2026-02",
-    "note": "separate work account; assumes the median monthly rate of the visible period"
+    "project": "work-aeg-presents",
+    "note": "AEG Presents on a separate work account; assumes the median monthly rate of the visible period"
    },
    {
     "from": "2026-03",
+    "project": null,
     "note": "restricted (private org) contributions above my personal baseline",
     "to": "2026-10"
    }

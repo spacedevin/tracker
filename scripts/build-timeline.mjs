@@ -173,13 +173,15 @@ function linesOf(projects) {
     added += a; deleted += d;
   }
   const e = L.estimate;
-  const host = e && projects.get(e.project);
-  if (host) host.lines = { ...(host.lines || { added: 0, deleted: 0, commits: 0 }), estimated: e.added };
+  for (const [id, n] of Object.entries(e?.hosts || {})) {
+    const host = projects.get(id);
+    if (host) host.lines = { ...(host.lines || { added: 0, deleted: 0, commits: 0 }), estimated: n };
+  }
   for (const [m, n] of Object.entries(e?.months || {})) year(m.slice(0, 4)).estimated += n;
   const estimated = e?.added || 0;
   return {
     measured: added, deleted, estimated, total: added + estimated, byYear,
-    estimate: e && { project: e.project, linesPerCommit: e.linesPerCommit, commitShare: e.commitShare, linesPerContribution: e.linesPerContribution, workContributionsPerMonth: e.workContributionsPerMonth, periods: e.periods },
+    estimate: e && { hosts: e.hosts, linesPerCommit: e.linesPerCommit, commitShare: e.commitShare, linesPerContribution: e.linesPerContribution, workContributionsPerMonth: e.workContributionsPerMonth, periods: e.periods },
   };
 }
 

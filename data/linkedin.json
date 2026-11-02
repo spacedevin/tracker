@@ -1,0 +1,303 @@
+{
+ "generatedAt": "2026-11-02T20:22:58Z",
+ "profile": "https://www.linkedin.com/in/spacedevin/",
+ "positions": [
+  {
+   "id": "3046508958",
+   "title": "Founder & Innovator",
+   "company": "Knoeone",
+   "type": "Full-time",
+   "start": "2023-03-01",
+   "end": null,
+   "location": "Los Angeles, California, United States · On-site",
+   "description": [
+    "Directed enterprise architecture, fractional CTO services, and full-stack agile development for a diverse portfolio of client projects while concurrently incubating proprietary internal technology products.",
+    "Client Architecture & Fractional Leadership: Directed the end-to-end product lifecycles for external clients, bridging the gap between aggressive commercial goals, user-centric UI/UX design, and elite engineering execution.",
+    "Internal R&D & Product Incubation: Spearheaded the technical architecture for proprietary internal ventures, driving concepts from initial R&D to public launch. This includes a custom memory-safe compiler ecosystem (Tishlang), a WebGPU-rendered developer environment (Dune), and a cross-platform vector design application (PopCraft).",
+    "Zero-Trust & Cloud Optimization: Architected scalable, zero-trust cloud infrastructures and advanced CI/CD pipelines, significantly optimizing client performance, security, and overarching cloud spend.",
+    "Cross-Functional Alignment: Excelled in fulfilling client expectations and mitigating inter-departmental friction by applying agile methodology, transparent communication, and acting as a central authority aligning product, marketing, and engineering.",
+    "Full-Stack Engineering: Engineered robust web and systems solutions utilizing a modern technical arsenal including TypeScript, JavaScript, Rust, C++, Next.js, WebGL, WebGPU, and React Three Fiber."
+   ]
+  },
+  {
+   "id": "3046529212",
+   "title": "Founder & Principal UX Architect",
+   "company": "PopCraft",
+   "type": null,
+   "start": "2026-03-01",
+   "end": null,
+   "location": null,
+   "description": [
+    "Founded and directed the product strategy for PopCraft, a highly versatile, WebGPU-powered multiplayer design application. Led the overarching creative and technical vision, managing the product lifecycle from initial rapid prototyping to full architectural implementation, bridging the gap between rigorous technical performance and a bold, mid-century pop-art aesthetic.",
+    "Architected a unified, high-performance rendering engine capable of simultaneously supporting vector UI design, raster painting, and full pixel art sprite animation within a single collaborative workspace. Directed the development of complex real-time multiplayer features, including live cursors, version history, and interactive widgets.",
+    "Championed developer and creator experience by designing a highly modular plugin ecosystem with custom API integrations and AI-assisted workflows. Streamlined complex technical requirements into a cohesive, user-centric product strategy aimed at redefining cross-functional design and prototyping for modern creative teams."
+   ]
+  },
+  {
+   "id": "3046511809",
+   "title": "Founder & Head of Product",
+   "company": "Dune IDE",
+   "type": null,
+   "start": "2026-04-01",
+   "end": null,
+   "location": null,
+   "description": [
+    "Directed the product vision and enterprise architecture for Dune IDE, a proprietary AI-first native desktop developer environment. Led the strategic development from initial concept to a fully realized workspace ecosystem, prioritizing a frictionless developer experience and high-performance system execution.",
+    "Architected the foundational platform strategy, integrating an autonomous AI coding agent with a remote-capable headless workspace server. Managed the product roadmap for ecosystem extensibility, ensuring seamless integration with enterprise deployment pipelines and existing extension marketplaces.",
+    "Championed a zero-compromise approach to product design and UI/UX, driving the creation of a highly modular interactive environment. Streamlined complex architectural requirements into a cohesive product strategy aimed at redefining modern software development workflows."
+   ]
+  },
+  {
+   "id": "3046533155",
+   "title": "Founder & Head of Product",
+   "company": "Nihmbus",
+   "type": null,
+   "start": "2026-05-01",
+   "end": null,
+   "location": null,
+   "description": [
+    "Directed the product vision and overarching strategy for Nihmbus, an autonomous-agent marketing and collaborative social media platform. Led the venture from initial conceptualization to a fully scalable enterprise solution, enabling marketing teams to deploy and manage autonomous AI agents for comprehensive digital campaigns.",
+    "Architected a unified, enterprise-grade platform strategy centered on a single action registry, ensuring seamless alignment across UI surfaces, API endpoints, and AI tool execution. Engineered robust governance features—including workspace isolation, role-based access control, and multi-step approval chains—to meet stringent enterprise compliance requirements.",
+    "Championed a seamless user experience that bridges advanced AI automation with human oversight. Streamlined complex architectural demands into a cohesive product that scales autonomously from individual creators to large-scale agency operations, fundamentally optimizing modern digital marketing workflows."
+   ]
+  },
+  {
+   "id": "3046510935",
+   "title": "Creator & Lead Systems Architect",
+   "company": "Tishlang",
+   "type": null,
+   "start": "2026-02-01",
+   "end": null,
+   "location": "Remote",
+   "description": [
+    "Spearheaded the foundation and technical strategy of Tishlang, an open-source memory-safe programming language ecosystem. Directed the end-to-end product lifecycle from core compiler R&D to public community launch, bridging the gap between familiar web syntax and high-performance native systems engineering.",
+    "Architected the overarching systems strategy, designing a secure-by-default runtime and a comprehensive developer toolchain. Drove the open-source community distribution and adoption strategy, positioning the language for widespread use across web, desktop, and embedded platforms.",
+    "Led strategic business development and R&D funding initiatives, including authoring formal grant proposals for the National Science Foundation (SBIR Phase I) and the Sovereign Tech Fund. Championed developer experience (DX) and managed the technical roadmap to ensure seamless cross-platform deployment and ecosystem growth."
+   ]
+  },
+  {
+   "id": "3046528311",
+   "title": "Founder & Program Manager",
+   "company": "Hypery",
+   "type": null,
+   "start": "2023-08-01",
+   "end": null,
+   "location": null,
+   "description": [
+    "Spearheaded the technical foundation and product lifecycle for Hypery, a unified AI infrastructure platform delivering authentication, an OpenAI-compatible gateway with over 200 models, and usage-based billing. Directed the strategic vision to simplify complex AI application development by consolidating essential infrastructure into a single streamlined SDK and endpoint.",
+    "Architected the platform's core infrastructure, enabling seamless integration with top-tier model providers while engineering a robust metered billing and auto-replenishment system. Led the design of comprehensive developer tooling, ensuring scalable OAuth 2.0 application flows, fine-grained access controls, and secure workspace scoping.",
+    "Drove the overarching business and developer experience strategy, prioritizing frictionless onboarding and enterprise-grade reliability. Translated complex API and payment infrastructure requirements into a cohesive, high-performance product that accelerates go-to-market timelines for AI-driven software ventures."
+   ]
+  },
+  {
+   "id": "2363418448",
+   "title": "Founder & Chief Swag Officer",
+   "company": "AE Studio",
+   "type": "Full-time",
+   "start": "2023-09-01",
+   "end": null,
+   "location": "Hybrid",
+   "description": [
+    "Tshirts and hoodies don't design themselves you know."
+   ]
+  },
+  {
+   "id": "1778825586",
+   "title": "Founder & Director of Technology Innovation",
+   "company": "AE Studio",
+   "type": "Full-time",
+   "start": "2022-02-01",
+   "end": "2023-09-01",
+   "location": null,
+   "description": [
+    "Regularly engage in super conversations, conferences & retreats, to discover and impliment new technologies and strategies to improve our products and systems.",
+    "Lead our efforts of internal peer to peer rewards, getgratz.com. Design and drop 8 new rewards every month since launching in 2021 with over 85% monthly employee engagement.",
+    "Participate in company hackathons delivering great projects on a tight timeline winning awards several years in a row. Co-won a lobser in a bottle of booze once. It did not end well.",
+    "Chamption new tech, PoC to leads, build and mentor the teams that use it. Support the team and product throught its lifecycle as it grows and evolves. Cry when the product is taken over by the clients new team."
+   ]
+  },
+  {
+   "id": "2363423703",
+   "title": "Founder & Lead Architect",
+   "company": "AE Studio",
+   "type": "Full-time",
+   "start": "2020-02-01",
+   "end": "2022-02-01",
+   "location": "On-site",
+   "description": [
+    "PoC and stress test client ideas & requirements to rapidly iterate with full platform architecture.",
+    "Create & manage internal projects, tools, and skunkworks ideas. Develop full stack products, navigate goals & setbacks, manage business strategies & expectations. Create designs & UX for some of our greatest apps and websites.",
+    "Architect and design the company website and oversee some of its changes and evolution as the company evolves; and it has evolved.",
+    "Champion UI/UX initiatives across our spectrum of projects so that end users didnt have to push the \"I dont know what this is\" button."
+   ]
+  },
+  {
+   "id": "2363428011",
+   "title": "Founder & CTO",
+   "company": "AE Studio",
+   "type": "Full-time",
+   "start": "2016-02-01",
+   "end": "2020-02-01",
+   "location": "On-site",
+   "description": [
+    "Co-founder and passionate tech lead actively contributing to company success and growth from 4 founding employees to over 150 by 2022.",
+    "Stand at the corner flipping a sign that says \"Fractional CTO for hire.\"",
+    "Build and manage dev teams to create the best version of clients visions. Work with clients to create project scope, estimates, roadmaps, sprints, and deliverables. Lead and participate in standups, acceptance meetings, account management meetings, dev discussions, and design/ux discussions.",
+    "Work with clients with diverse backgrounds across many industries including healthcare, blockchain, tech, finance, wellness, business management, cannabis, fashion, entertainment, education and media."
+   ]
+  },
+  {
+   "id": "2363425382",
+   "title": "Principal Software Architect",
+   "company": "AEG Presents",
+   "type": "Full-time",
+   "start": "2023-11-01",
+   "end": "2026-02-01",
+   "location": "Los Angeles, California, United States · On-site",
+   "description": [
+    "Directed enterprise platform architecture, cloud infrastructure optimization, and DevOps modernization for a multi-billion-dollar global live entertainment division.",
+    "Directed Enterprise CI/CD Overhaul: Personally architected, led, and delivered a massive interdepartmental migration from Azure DevOps (ADO) to GitHub Actions (GHA). Successfully navigated one of the most complex cross-departmental technical initiatives in the organization’s history to modernize the deployment pipeline and accelerate build/deploy speeds by 80% with zero downtime.",
+    "Championed Cloud-Agnostic Infrastructure: Defined and enforced cloud-agnostic development standards across the engineering organization using tools like Atmos, future-proofing enterprise architecture and preventing vendor lock-in.",
+    "Cross-Functional Leadership: Directed inter-project communications and technical strategy across 7 distributed pods and 4 concurrent projects, ensuring architectural alignment and seamless collaboration across international teams.",
+    "Team Building & Talent Acquisition: Spearheaded organizational scaling by building out multiple high-performing engineering teams. Drove the end-to-end hiring process and successfully recruited top-tier engineering talent, including strategic hires from previous professional networks.",
+    "Substantial Operational Savings: Negotiated high-leverage vendor contracts and optimized cloud infrastructure resource allocation to slash overarching cloud spend by 30%.",
+    "Rebuilt Mission-Critical Infrastructure: Spearheaded the architectural design of core systems, reducing systemic errors and tour creation time by 60% for global live tours."
+   ]
+  },
+  {
+   "id": "300924427",
+   "title": "Chief Technology Officer",
+   "company": "Crunchbutton",
+   "type": "Full-time",
+   "start": "2012-04-01",
+   "end": "2016-02-01",
+   "location": "Marina del Rey, Los Angeles, CA",
+   "description": [
+    "Co-founder of a Los Angeles based product team focused on simplifying the online food ordering experience. Joined the startup incubator BetaSpring and had our fully working prototype working the first day, and was profitable from day one, long before uber eats.",
+    "Created designs and product roadmap to leadership spec. Developed a PHP + MySQL backend and a responsive AngularJS web frontend with MySQL geospatial queries. Launched two separate apps for customers and drivers built on top of a PhoneGap stack. Built a robust admin system for customer service, restaurants, drivers, and management to track orders in real time, schedule, run payroll, and get restaurants paid."
+   ]
+  },
+  {
+   "id": "80391354",
+   "title": "Chief Technology Officer",
+   "company": "Give.mobi LLC",
+   "type": null,
+   "start": "2008-07-01",
+   "end": "2012-09-01",
+   "location": "Orange County, California, United States",
+   "description": [
+    "Created a lightning fast mobile web donation and engagement platform for non-profits. Built using a PHP, MySQL, CentOS and PayPal stack. Created designs, branding and creative direction. Launched and provided support for a robust management and reporting platform for both individual NPOs and those that had many under their umbrella."
+   ]
+  },
+  {
+   "id": "92985059",
+   "title": "PHP Architect",
+   "company": "Luma Pictures",
+   "type": null,
+   "start": "2009-09-01",
+   "end": "2012-08-01",
+   "location": "Los Angeles Metropolitan Area",
+   "description": [
+    "Created a customizable suite of VFX internal project and resource management tools used by virtually every member of the company and more. Ported hundreds of existing internal tools to a single PHP MVC framework using the existing MySQL database. Built a real time asset and resource scheduler using mootools. Created the front facing company web site. Created a custom ticket integrated with Redmine. Created payroll management with Administaff payroll integration. Built external tools for client and internal deliveries and engagement. Won the company wide mustache march contest."
+   ]
+  },
+  {
+   "id": "80502050",
+   "title": "Senior Software Developer",
+   "company": "Eyemagine Tech",
+   "type": null,
+   "start": "2009-03-01",
+   "end": "2009-09-01",
+   "location": "Irvine, CA",
+   "description": [
+    "Worked on backend architecture to client spec and coding standards using PHP, Zend Framework and Magento. Built a payment management backoffice for the Archdiocese of Chicago. Created sleek front experiences using mootools and jQuery."
+   ]
+  },
+  {
+   "id": "2144143234",
+   "title": "Chief Executive Officer",
+   "company": "FriendBot",
+   "type": "Full-time",
+   "start": "2005-04-01",
+   "end": "2009-08-01",
+   "location": "Remote",
+   "description": [
+    "Founded and led a product focused tech company to unlock and amplify the potential of social media. Built the first sellable version in Visual Basic and sold it on eBay. Quickly realizing its potential, hired several developers to build out a whole suite of products for MySpace in C# for both Windows and Mac.",
+    "I primarily focused my time on building, marketing and selling a tiered suite of software that had friend request accepting, bulk messages, event notifications, friend finding, etc. This included a remote licensing system which allowed labels to purchase a license per account, shifting sales to B2B, making it much easier on me. And to make it even easier, I created a scalable affiliate & reseller platform with built in analytics, payroll dashboards, and customizable hosted ecommerce stores that only sold our products.",
+    "With more growth I negotiated reseller agreements with competitors and partners to maintain our industry position. Created an aggressive set of Google Ads campaigns. Built a PayPal clone payment platform from scratch to support FriendBot, partners and competitors. Created our largest team, the customer support team. Maintained profitability from day one and a multimillion dollar revenue on year one."
+   ]
+  },
+  {
+   "id": "270569750",
+   "title": "Software Engineer",
+   "company": "Owl Technology",
+   "type": null,
+   "start": "2005-03-01",
+   "end": "2007-01-01",
+   "location": "TN",
+   "description": [
+    "Once upon a time, there was no YouTube, no Spotify, no SoundCloud. It was a very quiet time for the internet. So with RadioRadio, we tried to change that. Built a platform for media promotion, distribution and sales using a PHP, Perl, Flash, ActionScript, MySQL and JavaScript stack. Created an internet radio station, artist engagement forums and tour location map."
+   ]
+  },
+  {
+   "id": "66684696",
+   "title": "Web Engineer",
+   "company": "Simple Star",
+   "type": null,
+   "start": "2005-10-01",
+   "end": "2006-05-01",
+   "location": "San Francisco Bay Area",
+   "description": [
+    "Created user facing tools for users to view and manage their photos online at photoshow.net. Built smarty templates to design spec for use on our PHP/MySQL as well as developing and integrating multi-lingual localization functionality and implementation into a PHP/Java backend. Created multiple microsites for both Wallgreens and Flickr integrations."
+   ]
+  },
+  {
+   "id": "66685073",
+   "title": "Senior Web Developer",
+   "company": "E-mpire Ltd. Co.",
+   "type": null,
+   "start": "2005-05-01",
+   "end": "2005-10-01",
+   "location": null,
+   "description": [
+    "Develop and manage innovative, dynamic content management system ideas utilizing mainly PHP, MySQL, and DHTML. Create and develop architecturally sound new ideas for the dynamic web content industry with built-in advanced SEO strategic systems. All systems designed to be platform independent on FreeBSD and RedHat Enterprise 3."
+   ]
+  },
+  {
+   "id": "270569944",
+   "title": "Senior Programmer",
+   "company": "Zepa Studios",
+   "type": null,
+   "start": "2004-04-01",
+   "end": "2005-02-01",
+   "location": "Canada",
+   "description": [
+    "Creation of online multiplayer environments with the use of MS VC, mSQL, Bryce 3D, MilkDrop, and PhotoShop. Developed server-client connection classes, server environment, multiplayer engine, and client side world maps for Windows, Mac, and Linux. Managed team responsibilities and day to day activities."
+   ]
+  },
+  {
+   "id": "270570089",
+   "title": "Web Developer / Designer",
+   "company": "AspenTreeMedia",
+   "type": null,
+   "start": "2003-12-01",
+   "end": "2005-01-01",
+   "location": "Sandy, UT",
+   "description": [
+    "Built interactive websites using Flash MX, ActionScript and Javascript. Created backends using PHP to Flash remoting, ColdFusion and MySQL. Work with clients and leadership to develop products and websites to spec and on time. Participate in product design and technical architecture meetings."
+   ]
+  },
+  {
+   "id": "270570238",
+   "title": "Technical / Network Support",
+   "company": "M2 / DCTI",
+   "type": null,
+   "start": "2001-07-01",
+   "end": "2003-01-01",
+   "location": "Murray, UT",
+   "description": [
+    "Maintained datacenter composed of HPUX, RedHat Linux, Windows 2000 Server, Windows 2003 Server, Cisco Pix, Tandem (HP Nonstop Himalaya Series) and other Cisco infrastructures. Received merchant processing troubleshooting calls and addressed accordingly. Main use of monitor tools included mSQL and in-house developed ColdFusion apps. Daily tasks included fraud prevention / reporting, and server maintenance."
+   ]
+  }
+ ]
+}

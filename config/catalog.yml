@@ -47,10 +47,10 @@ items:
     github: tishlang/tish-desktop
     npm: false
     cargo: false
-    description: "Cross-device Tish app runtime (umbrella): shell Tish + BrokerCore + Tauri desktop webviews"
+    description: "The cross-device app runtime for Tish: a Tish shell and a capability broker driving Tauri webviews, with one CLI to scaffold, run, sign and ship desktop apps"
     status: shipped
     family: tish
-    project: tish
+    project: tish-desktop
     kind: company
 
   - id: tish-apple
@@ -71,7 +71,7 @@ items:
     github: tishlang/lattish
     npm: "@tishlang/lattish"
     cargo: false
-    description: React-like APIs for tish and tish native
+    description: "React-style JSX, hooks and a DOM runtime for Tish, with an automatic JSX runtime and hot reload through Vite"
     status: shipped
     family: tish
     project: lattish
@@ -131,10 +131,10 @@ items:
     github: tishlang/learn
     npm: false
     cargo: false
-    description: Interactive tutorials for learning to code in Tish
+    description: "A learn-to-code platform written entirely in Tish: 95 chapters across beginner, in-depth and capstone tracks, with the compiler, VM and every exercise running in the browser tab"
     status: shipped
     family: tish
-    project: tish
+    project: learn-tishlang
     kind: company
 
   - id: tish-sh
@@ -143,10 +143,10 @@ items:
     github: tishlang/tish-playground
     npm: false
     cargo: false
-    description: A tish playground with web embedded tish
+    description: "A CodePen-style Tish sandbox: multi-file editor, compiler and VM in WebAssembly, and pens shared or embedded straight from the URL with no backend"
     status: shipped
     family: tish
-    project: tish
+    project: tish-sh
     kind: company
 
   - id: tish-browser-server
@@ -203,7 +203,7 @@ items:
     github: spacedevin/tish-audio
     npm: false
     cargo: false
-    description: Pedal and rack friendly web audio platform
+    description: "A live audio rig in Tish: guitar, mic and MIDI through 50+ pedals, amps and synth instruments on a WebGL patch board, with a guitar tuner, chord detection, Jam mode and Guitarcade; browser and desktop"
     status: shipped
     family: tish
     project: tish-audio
@@ -628,7 +628,7 @@ items:
     description: GBA toolchain image that chuggie's CI runs on
     status: shipped
     family: schlop
-    project: chuggie-ci
+    project: chuggie
     kind: company
 
   - id: spider-gwen-webgpu
