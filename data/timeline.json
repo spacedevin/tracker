@@ -3987,44 +3987,6 @@
     "packagist": []
    },
    "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-2025-41",
-   "title": "41 (the archive)",
-   "family": "personal",
-   "kind": "tool",
-   "status": "archived",
-   "description": "Working folder for the 2025 project-archive effort: an objective note, scripts and logs enumerating apps, archives, files and images across old machines.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2025-08-28",
-   "end": "2025-08-28",
-   "lastActivity": "2025-08-28",
-   "attachTo": null,
-   "drivePaths": [
-    "2025/41"
-   ],
-   "files": 11,
-   "tags": [
-    "archive",
-    "scripts",
-    "inventory"
-   ],
-   "descriptionConfidence": 0.5,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
    "languages": [
     "Rust"
    ],
@@ -39608,19 +39570,6 @@
    "major": false,
    "count": 1,
    "summary": "tray-icon-portable started (creator, 2 commits)",
-   "url": null
-  },
-  {
-   "projectId": "drive-2025-41",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2025-08-28",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "41 (11 files on the drive)",
    "url": null
   },
   {
