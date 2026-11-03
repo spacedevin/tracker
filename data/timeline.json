@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-03T00:05:17Z",
+ "generatedAt": "2026-11-03T03:05:57Z",
  "families": [
   "ae-studio",
   "aeg",
@@ -57,6 +57,201 @@
    ],
    "commits": 0,
    "source": "manual"
+  },
+  {
+   "id": "learn-tishlang",
+   "title": "learn.tishlang.com",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "A learn-to-code platform written entirely in Tish: 95 chapters across beginner, in-depth and capstone tracks, with the compiler, VM and every exercise running in the browser tab",
+   "url": "https://learn.tishlang.com/",
+   "repos": [
+    "tishlang/learn"
+   ],
+   "packages": {
+    "npm": [],
+    "cargo": []
+   },
+   "items": [
+    "learn-tishlang"
+   ],
+   "start": "2026-04-29",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "stars": 1,
+   "languages": [
+    "HTML"
+   ],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "lines": {
+    "added": 10954,
+    "deleted": 4190,
+    "commits": 15
+   }
+  },
+  {
+   "id": "tish",
+   "title": "tish",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "AI native hybrid AOT/JIT language and tooling (monorepo; crates publish from here)",
+   "url": "https://github.com/tishlang/tish",
+   "repos": [
+    "tishlang/tishlang.com",
+    "tishlang/tish",
+    "tishlang/tish-browser-server",
+    "tishlang/tish-ide-panels",
+    "tishlang/tish-docs",
+    "tishlang/tish-pg",
+    "tishlang/.github"
+   ],
+   "packages": {
+    "npm": [
+     "@tishlang/tish",
+     "@tishlang/create-tish-app",
+     "@tishlang/cargo-bindgen",
+     "@tishlang/pg",
+     "@tishlang/tish-ide-panels",
+     "@tishlang/tish-browser-server",
+     "@tishlang/tish-format",
+     "@tishlang/tish-lint",
+     "@tishlang/tish-lsp",
+     "@tishlang/vite-plugin-tish"
+    ],
+    "cargo": [
+     "tishlang",
+     "tishlang_build_utils",
+     "tishlang_ast",
+     "tishlang_lexer",
+     "tishlang_runtime_gba",
+     "tishlang_compile",
+     "tishlang_runtime",
+     "tishlang_cranelift",
+     "tishlang_compile_js",
+     "tishlang_wasm",
+     "tishlang_wasm_runtime",
+     "tishlang_lsp",
+     "tishlang_core",
+     "tishlang_ffi",
+     "tishlang_resolve",
+     "tishlang_ui",
+     "tishlang_jsx_web",
+     "tishlang_builtins",
+     "tishlang_parser",
+     "tishlang_opt",
+     "tishlang_bytecode",
+     "tishlang_js_to_tish",
+     "tishlang_pg",
+     "tishlang_eval",
+     "tishlang_cargo_bindgen",
+     "tishlang_vm",
+     "tishlang_llvm",
+     "tishlang_native",
+     "tishlang_compiler_wasm",
+     "tishlang_cranelift_runtime",
+     "tishlang_fmt",
+     "tishlang_lint",
+     "tishlang_test"
+    ]
+   },
+   "items": [
+    "tishlang-com",
+    "tish",
+    "tish-browser-server",
+    "tish-ide-panels",
+    "tishlang_build_utils",
+    "tishlang_ast",
+    "tishlang_lexer",
+    "tishlang_runtime_gba",
+    "tishlang_compile",
+    "tishlang_runtime",
+    "tishlang_cranelift",
+    "tishlang_compile_js",
+    "tishlang_wasm",
+    "tishlang_wasm_runtime",
+    "tishlang_lsp",
+    "tishlang_core",
+    "tishlang_ffi",
+    "tishlang_resolve",
+    "tishlang_ui",
+    "tishlang_jsx_web",
+    "tishlang_builtins",
+    "tishlang_parser",
+    "tishlang_opt",
+    "tishlang_bytecode",
+    "tishlang_js_to_tish",
+    "tishlang_pg",
+    "tishlang_eval",
+    "tishlang_cargo_bindgen",
+    "tishlang_vm",
+    "tishlang_llvm",
+    "tishlang_native",
+    "tishlang_compiler_wasm",
+    "tishlang_cranelift_runtime",
+    "tishlang_fmt",
+    "tishlang_lint",
+    "tishlang_test"
+   ],
+   "start": "2026-03-04",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "stars": 4,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "JavaScript",
+    "CSS"
+   ],
+   "releases": 58,
+   "majors": 8,
+   "latestRelease": {
+    "tag": "v4.2.5",
+    "date": "2026-10-14",
+    "repo": "tishlang/tish"
+   },
+   "lines": {
+    "added": 215812,
+    "deleted": 39051,
+    "commits": 753
+   }
+  },
+  {
+   "id": "tish-sh",
+   "title": "tish.sh",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "A CodePen-style Tish sandbox: multi-file editor, compiler and VM in WebAssembly, and pens shared or embedded straight from the URL with no backend",
+   "url": "https://tish.sh/",
+   "repos": [
+    "tishlang/tish-playground"
+   ],
+   "packages": {
+    "npm": [],
+    "cargo": []
+   },
+   "items": [
+    "tish-sh"
+   ],
+   "start": "2026-03-20",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "stars": 0,
+   "languages": [
+    "CSS"
+   ],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "lines": {
+    "added": 4850,
+    "deleted": 2918,
+    "commits": 35
+   }
   },
   {
    "id": "work-agency-enterprise-aka-ae-studio",
@@ -381,7 +576,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "active",
-   "description": "A Solana-scale layer-1 blockchain designed for Mac server farms, written in Rust: proof of work runs on Apple Silicon's matrix units and Metal, with a proof-of-history hash chain, stake-weighted leaders and votes, and a Capacitor mobile wallet. 50 commits, September to October 2026.",
+   "description": "A Solana-scale layer-1 blockchain designed for Mac server farms, written in Rust: proof of work runs on Apple Silicon's matrix units and Metal, with a proof-of-history hash chain, stake-weighted leaders and votes, and a Capacitor mobile wallet.",
    "url": "https://bovanova-one.vercel.app",
    "repos": [
     "knoeone/bovanova"
@@ -553,7 +748,7 @@
    "family": "personal",
    "kind": "app",
    "status": "active",
-   "description": "Nihmbus (nihmbus.ai), a Next.js platform started in v0 for researching subjects, drafting and publishing content, running missions and workflows and managing tickets, with Drizzle/Postgres, multi-tenancy, a search index, a collab server and a first-party MCP server that exposes every platform action to external AI agents. 177 commits, May-July 2026.",
+   "description": "Nihmbus (nihmbus.ai), a Next.js platform for researching subjects, drafting and publishing content, running missions and workflows and managing tickets, with Drizzle/Postgres, multi-tenancy, a search index, a collaboration server and a first-party MCP server that exposes every platform action to outside AI agents.",
    "url": "https://nihmbus.ai",
    "repos": [
     "knoeone/nihmbus",
@@ -607,7 +802,7 @@
    "family": "popcraft",
    "kind": "app",
    "status": "active",
-   "description": "My design tool that actually pops: one file holds vector UI, raster painting, pixel art, comic pages and whiteboards, all drawn on WebGPU in the browser or a Tauri desktop shell. Figma-class layout and components, a Procreate-class brush engine, an Aseprite-class pixel canvas, multiplayer, version history, a plugin marketplace with Illustrator, EPS and Publisher importers, and a Homebrew-installed CLI. Local-first, so it keeps working offline. About 2,400 commits and 230 releases, June to October 2026.",
+   "description": "My design tool that actually pops: one document holds vector UI, raster painting, pixel art, comic pages and whiteboards, all drawn on WebGPU in the browser or a Tauri desktop shell. Figma-class layout and components, a Procreate-class brush engine, an Aseprite-class pixel canvas, multiplayer, version history, a plugin marketplace with Illustrator, EPS and Publisher importers, and a Homebrew-installed CLI. Local-first, so it keeps working offline.",
    "url": "https://popcraft.app",
    "repos": [
     "getpopcraft/eps-io",
@@ -718,7 +913,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "active",
-   "description": "A GitHub Actions job (Node, no PAT) that syncs a YAML catalog of my companies, projects and releases into a public GitHub Projects board, pulling latest release, push, npm and crates timestamps per product. Fourteen commits, August 2026.",
+   "description": "A GitHub Actions job that syncs a YAML catalog of my companies, projects and releases into a public GitHub Projects board, pulling the latest release, push, npm and crates.io activity for each product.",
    "url": null,
    "repos": [
     "spacedevin/tracker"
@@ -741,133 +936,6 @@
     "added": 39669,
     "deleted": 25637,
     "commits": 37
-   }
-  },
-  {
-   "id": "tish",
-   "title": "tish",
-   "family": "tish",
-   "kind": "company",
-   "status": "shipped",
-   "description": "AI native hybrid AOT/JIT language and tooling (monorepo; crates publish from here)",
-   "url": "https://github.com/tishlang/tish",
-   "repos": [
-    "tishlang/tishlang.com",
-    "tishlang/tish",
-    "tishlang/tish-browser-server",
-    "tishlang/tish-ide-panels",
-    "tishlang/tish-docs",
-    "tishlang/tish-pg",
-    "tishlang/.github"
-   ],
-   "packages": {
-    "npm": [
-     "@tishlang/tish",
-     "@tishlang/create-tish-app",
-     "@tishlang/cargo-bindgen",
-     "@tishlang/pg",
-     "@tishlang/tish-ide-panels",
-     "@tishlang/tish-browser-server",
-     "@tishlang/tish-format",
-     "@tishlang/tish-lint",
-     "@tishlang/tish-lsp",
-     "@tishlang/vite-plugin-tish"
-    ],
-    "cargo": [
-     "tishlang",
-     "tishlang_build_utils",
-     "tishlang_ast",
-     "tishlang_lexer",
-     "tishlang_runtime_gba",
-     "tishlang_compile",
-     "tishlang_runtime",
-     "tishlang_cranelift",
-     "tishlang_compile_js",
-     "tishlang_wasm",
-     "tishlang_wasm_runtime",
-     "tishlang_lsp",
-     "tishlang_core",
-     "tishlang_ffi",
-     "tishlang_resolve",
-     "tishlang_ui",
-     "tishlang_jsx_web",
-     "tishlang_builtins",
-     "tishlang_parser",
-     "tishlang_opt",
-     "tishlang_bytecode",
-     "tishlang_js_to_tish",
-     "tishlang_pg",
-     "tishlang_eval",
-     "tishlang_cargo_bindgen",
-     "tishlang_vm",
-     "tishlang_llvm",
-     "tishlang_native",
-     "tishlang_compiler_wasm",
-     "tishlang_cranelift_runtime",
-     "tishlang_fmt",
-     "tishlang_lint",
-     "tishlang_test"
-    ]
-   },
-   "items": [
-    "tishlang-com",
-    "tish",
-    "tish-browser-server",
-    "tish-ide-panels",
-    "tishlang_build_utils",
-    "tishlang_ast",
-    "tishlang_lexer",
-    "tishlang_runtime_gba",
-    "tishlang_compile",
-    "tishlang_runtime",
-    "tishlang_cranelift",
-    "tishlang_compile_js",
-    "tishlang_wasm",
-    "tishlang_wasm_runtime",
-    "tishlang_lsp",
-    "tishlang_core",
-    "tishlang_ffi",
-    "tishlang_resolve",
-    "tishlang_ui",
-    "tishlang_jsx_web",
-    "tishlang_builtins",
-    "tishlang_parser",
-    "tishlang_opt",
-    "tishlang_bytecode",
-    "tishlang_js_to_tish",
-    "tishlang_pg",
-    "tishlang_eval",
-    "tishlang_cargo_bindgen",
-    "tishlang_vm",
-    "tishlang_llvm",
-    "tishlang_native",
-    "tishlang_compiler_wasm",
-    "tishlang_cranelift_runtime",
-    "tishlang_fmt",
-    "tishlang_lint",
-    "tishlang_test"
-   ],
-   "start": "2026-03-04",
-   "end": null,
-   "lastActivity": "2026-10-15",
-   "stars": 4,
-   "languages": [
-    "TypeScript",
-    "Rust",
-    "JavaScript",
-    "CSS"
-   ],
-   "releases": 57,
-   "majors": 8,
-   "latestRelease": {
-    "tag": "v4.2.5",
-    "date": "2026-10-14",
-    "repo": "tishlang/tish"
-   },
-   "lines": {
-    "added": 215812,
-    "deleted": 39051,
-    "commits": 753
    }
   },
   {
@@ -1207,7 +1275,7 @@
     "lattish",
     "lattish-com"
    ],
-   "start": "2024-01-01",
+   "start": "2026-03-21",
    "end": null,
    "lastActivity": "2026-10-07",
    "stars": 1,
@@ -1226,40 +1294,6 @@
     "added": 7497,
     "deleted": 1546,
     "commits": 48
-   }
-  },
-  {
-   "id": "learn-tishlang",
-   "title": "learn.tishlang.com",
-   "family": "tish",
-   "kind": "company",
-   "status": "shipped",
-   "description": "A learn-to-code platform written entirely in Tish: 95 chapters across beginner, in-depth and capstone tracks, with the compiler, VM and every exercise running in the browser tab",
-   "url": "https://learn.tishlang.com/",
-   "repos": [
-    "tishlang/learn"
-   ],
-   "packages": {
-    "npm": [],
-    "cargo": []
-   },
-   "items": [
-    "learn-tishlang"
-   ],
-   "start": "2026-04-29",
-   "end": null,
-   "lastActivity": "2026-10-07",
-   "stars": 1,
-   "languages": [
-    "HTML"
-   ],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "lines": {
-    "added": 10954,
-    "deleted": 4190,
-    "commits": 15
    }
   },
   {
@@ -1346,40 +1380,6 @@
     "added": 3016,
     "deleted": 29,
     "commits": 2
-   }
-  },
-  {
-   "id": "tish-sh",
-   "title": "tish.sh",
-   "family": "tish",
-   "kind": "company",
-   "status": "shipped",
-   "description": "A CodePen-style Tish sandbox: multi-file editor, compiler and VM in WebAssembly, and pens shared or embedded straight from the URL with no backend",
-   "url": "https://tish.sh/",
-   "repos": [
-    "tishlang/tish-playground"
-   ],
-   "packages": {
-    "npm": [],
-    "cargo": []
-   },
-   "items": [
-    "tish-sh"
-   ],
-   "start": "2026-03-20",
-   "end": null,
-   "lastActivity": "2026-10-07",
-   "stars": 0,
-   "languages": [
-    "CSS"
-   ],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "lines": {
-    "added": 4850,
-    "deleted": 2918,
-    "commits": 35
    }
   },
   {
@@ -1479,7 +1479,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "active",
-   "description": "Tish and Uzu with LLaMA on Apple Silicon: an experimental Rust crate exposing the Uzu inference engine to Tish so local Llama models can be downloaded and run from Tish scripts on Apple chips. Twelve commits, March 2026, PIF licensed.",
+   "description": "Tish and Uzu with LLaMA on Apple Silicon: a Rust crate that exposes the Uzu inference engine to Tish, so local Llama models can be downloaded and run from Tish scripts on Apple chips.",
    "url": null,
    "repos": [
     "spacedevin/tulas"
@@ -1524,7 +1524,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "active",
-   "description": "A directory of the SaaS products founders are promoting on X. Cron jobs pull posts and replies from tracked accounts, a parser scores the outbound links to pick out real product sites, Claude fleshes each one out, and the site lists them credited to the account that shared it, with per-product and per-handle pages. Next.js, Drizzle on Postgres and Vitest, deployed to saaspop.vercel.app; 11 commits in one day in October 2026.",
+   "description": "A directory of the SaaS products founders are promoting on X. Cron jobs pull posts and replies from tracked accounts, a parser scores the outbound links to pick out real product sites, Claude fleshes each one out, and the site lists them credited to the account that shared it, with per-product and per-handle pages. Next.js, Drizzle on Postgres and Vitest.",
    "url": "https://saaspop.vercel.app",
    "repos": [
     "spacedevin/saaspop"
@@ -1701,7 +1701,7 @@
    "family": "personal",
    "kind": "game",
    "status": "active",
-   "description": "A platform of small, customizable casual games (solitaire, blackjack, minesweeper, sudoku, poker, mahjong, slots, roulette and more) rendered with WebGPU in a React shell, with an in-game Hypery AI panel that restyles each game. Every game is built to ship standalone to the web, Steam and mobile through Tauri, Reddit and Facebook Instant Games. 64 commits over two days in September 2026.",
+   "description": "A platform of small, customizable casual games (solitaire, blackjack, minesweeper, sudoku, poker, mahjong, slots, roulette and more) rendered with WebGPU in a React shell, with an in-game Hypery AI panel that restyles each game. Every game ships standalone to the web, Steam and mobile through Tauri, Reddit and Facebook Instant Games.",
    "url": null,
    "repos": [
     "knoeone/gamewiz"
@@ -1746,7 +1746,7 @@
    "family": "schlop",
    "kind": "game",
    "status": "active",
-   "description": "Four card-battle RPG cartridges for the Game Boy Advance written in Tish on the Chuggie engine as an external consumer: Triple Triad, Queen's Blood, Gwent and Netherblood, each with a walkable town, challengers and a campaign driven by match results, with Python asset generation. 128 commits, August 2026.",
+   "description": "Four card-battle RPG cartridges for the Game Boy Advance written in Tish on the Chuggie engine: Triple Triad, Ninja Blood, Gwent and Netherblood, each with a walkable town, challengers and a campaign driven by match results.",
    "url": null,
    "repos": [
     "schlopai/card-gba"
@@ -1791,7 +1791,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "active",
-   "description": "Project scaffolder for Tish, published to npm as create-tish-app (npm create tish-app). 49 versions from 1.3.2 in April 2026 to 2.0.x in June 2026, tracking the Tish release line.",
+   "description": "The project scaffolder for Tish, published to npm as create-tish-app (npm create tish-app), released alongside each Tish version.",
    "url": "https://github.com/tishlang/tish#readme",
    "repos": [
     "tishlang/tish"
@@ -1874,7 +1874,7 @@
    "family": "spacekinematics",
    "kind": "site",
    "status": "active",
-   "description": "The Space Kinematics company website, a v0-generated Next.js 16 site with Tailwind 4 and a Three.js hero, deployed on Vercel; seven commits from June 2026.",
+   "description": "The Space Kinematics company website: Next.js 16 with Tailwind 4 and a Three.js hero, deployed on Vercel.",
    "url": "https://v0-aerospace-website-xi.vercel.app",
    "repos": [
     "spacekinematics/spacekinematics.com"
@@ -1919,7 +1919,7 @@
    "family": "schlop",
    "kind": "game",
    "status": "active",
-   "description": "Magical Drop for the Game Boy Advance, written in Tish on the tish-gba/Chuggie engine: two cartridges (a 7-column Magical Drop III build with datamined tables and a 6-column Pocket build) with Story, Self Challenge, Puzzle and VS modes, save data, pre-match dialogue and a 19-track soundtrack, plus Python table and music generators. Thirteen commits, August 2026.",
+   "description": "Magical Drop for the Game Boy Advance, written in Tish on the Chuggie engine: two cartridges (a 7-column Magical Drop III build and a 6-column Pocket build) with Story, Self Challenge, Puzzle and VS modes, save data, pre-match dialogue and a 19-track soundtrack.",
    "url": null,
    "repos": [
     "schlopai/drop-gba"
@@ -2015,7 +2015,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "active",
-   "description": "A modular AI-driven chip design toolkit planned as a uv workspace of Python packages (forge-spec, hdl, verify, synth, pnr, data, agents, cli, dashboard) wrapping Yosys, OpenROAD, Verilator and cocotb so LLM agents or engineers can take a design from spec to layout; seven commits in one day of August 2026 with early ALU and counter gate-level sims. Apache-2.0.",
+   "description": "A modular AI-driven chip design toolkit: Python packages for spec, HDL, verification, synthesis, place-and-route, agents, a CLI and a dashboard, wrapping Yosys, OpenROAD, Verilator and cocotb so LLM agents or engineers can take a design from spec to layout. Apache-2.0.",
    "url": null,
    "repos": [
     "spacedevin/chipforge"
@@ -2110,14 +2110,16 @@
    "family": "personal",
    "kind": "personal",
    "status": "active",
-   "description": "Two later versions of my personal site: a 2015 build on my Tipsy PHP framework with OAuth login (devin-la-beta, 61 commits) and a December 2020 rewrite in Next.js with highlight.js and Luxon deployed on Vercel (devin-la, 12 commits).",
+   "description": "Two later versions of my personal site: a 2015 build on my Tipsy PHP framework with OAuth login, and a 2020 rewrite in Next.js with highlight.js and Luxon, deployed on Vercel.",
    "url": "devin-la.arzynik.now.sh",
    "repos": [
     "spacedevin/devin-la-beta",
-    "spacedevin/devin-la"
+    "spacedevin/devin-la",
+    "spacedevin/devin",
+    "spacedevin/devin-node-test"
    ],
    "privateRepos": 2,
-   "start": "2014-12-04",
+   "start": "2010-12-23",
    "end": null,
    "lastActivity": "2026-08-07",
    "attachTo": null,
@@ -2132,9 +2134,9 @@
    "commits": 73,
    "source": "github",
    "lines": {
-    "added": 9713,
-    "deleted": 1467,
-    "commits": 73
+    "added": 24675,
+    "deleted": 12847,
+    "commits": 239
    }
   },
   {
@@ -2156,7 +2158,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "active",
-   "description": "A boilerplate for PHP + AngularJS web applications inspired by the Node.js Hackathon Starter, built on Tipsy and tipsy-mvc with OAuth, SCSS, Redis and Mailgun wired up and a Heroku deploy button; marked work in progress, 31 commits from December 2015.",
+   "description": "A boilerplate for PHP + AngularJS web applications inspired by the Node.js Hackathon Starter, built on Tipsy and tipsy-mvc with OAuth, SCSS, Redis and Mailgun wired up and a Heroku deploy button.",
    "url": "https://php-hackathon-starter.herokuapp.com/",
    "repos": [
     "spacedevin/hackathon-starter"
@@ -2250,7 +2252,7 @@
    "family": "personal",
    "kind": "personal",
    "status": "active",
-   "description": "My GitHub index page: a static list of pinned projects generated at build time by a Tish script (tish run with fs and fetch) that parses the profile README and reads descriptions and languages from each repo, shipping as one HTML file with no client JavaScript. Six commits, August 2026.",
+   "description": "My GitHub index page: a static list of pinned projects generated at build time by a Tish script that reads the profile and each repo's description and languages, shipping as one HTML page with no client JavaScript.",
    "url": "https://spacedevin.github.io/",
    "repos": [
     "spacedevin/spacedevin.github.io"
@@ -2576,7 +2578,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "active",
-   "description": "A JavaScript-to-Rust transpiler in Rust organised as a cargo workspace (core, runtime, CLI, examples, test262 integration) that aimed to compile ECMAScript-compliant JS to native code; over 1,100 commits from May 2025 before it was abandoned in favour of Tish because of JavaScript scoping complexity. tumeric-web was a Builder.io-generated Vite/Express marketing site for it.",
+   "description": "A JavaScript-to-Rust transpiler written in Rust (core, runtime, CLI and test262 integration) that aimed to compile ECMAScript-compliant JavaScript to native code. I set it aside in favour of Tish, because JavaScript's scoping rules made the approach too complex.",
    "url": "https://tishlang.com",
    "repos": [
     "spacedevin/tumeric",
@@ -2657,7 +2659,7 @@
    "family": "spacekinematics",
    "kind": "app",
    "status": "active",
-   "description": "A WebGPU object tracker and solar-system visualiser for Space Kinematics: a Vite/TypeScript workspace with an SGP4 satellite-propagation package, planet terrain fetching, a WebGPU boundary lint and a public-build mode. 28 commits, late May 2026, Apache-2.0.",
+   "description": "A WebGPU object tracker and solar-system visualiser for Space Kinematics: SGP4 satellite propagation, planets, moons, comets and the asteroid belts, with orbits, trails and time controls. Apache-2.0.",
    "url": null,
    "repos": [
     "spacekinematics/solar-system-webgpu"
@@ -2792,7 +2794,7 @@
    "family": "schlop",
    "kind": "site",
    "status": "active",
-   "description": "The Schlop monorepo and website: schlop-web renders a hidden HTML micro-DOM onto a 2D canvas with a WebGL CRT pass, alongside schlop-ui (canvas/WebGL engine), schlop-mini (microgames, libraries, archetypes) and schlop-mcp (AI MCP tools), all compiled with Tish. 48 commits, April-May 2026.",
+   "description": "The Schlop monorepo and website: schlop-web renders a hidden HTML micro-DOM onto a 2D canvas with a WebGL CRT pass, alongside schlop-ui (a canvas/WebGL engine), schlop-mini (microgames) and schlop-mcp (AI MCP tools), all written in Tish.",
    "url": "https://schlop-ai.vercel.app",
    "repos": [
     "schlopai/schlop.ai",
@@ -2877,7 +2879,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "active",
-   "description": "Local Next.js tool that scans directory trees into SQLite (sql.js), shows which folders are git repos, and bulk-creates GitHub remotes and pushes for archival; one commit, April 2026.",
+   "description": "A local Next.js tool that scans directory trees into SQLite, shows which folders are git repos, and bulk-creates GitHub remotes and pushes them for archival.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -2918,7 +2920,7 @@
    "family": "personal",
    "kind": "library",
    "status": "active",
-   "description": "A native macOS AppKit host for Tish JSX (tish:macos) built on objc2, so Tish UI trees render as real AppKit windows and controls, with hello and kitchen-sink examples. 24 commits, April 2026.",
+   "description": "A native macOS AppKit host for Tish JSX (tish:macos) built on objc2, so Tish UI trees render as real AppKit windows and controls.",
    "url": null,
    "repos": [
     "spacedevin/tish-appkit"
@@ -3098,7 +3100,7 @@
    "family": "personal",
    "kind": "app",
    "status": "active",
-   "description": "Tauri 2 desktop shell for the Zectre platform that wraps the zectre-platform dashboard and points it at a local API on port 47080, with CI build scripts. Two commits on the Tauri React template.",
+   "description": "A Tauri 2 desktop shell for the Zectre platform that wraps the dashboard and points it at a local API.",
    "url": null,
    "repos": [
     "knoeone/zectre-desktop"
@@ -3221,7 +3223,7 @@
    "family": "personal",
    "kind": "library",
    "status": "active",
-   "description": "An experimental Rust host that renders Tish native JSX through the Floem UI toolkit, with hello-world and kitchen-sink examples compiled via the tish compiler's Rust backend. Seven commits, March 2026.",
+   "description": "An experimental Rust host that renders Tish native JSX through the Floem UI toolkit, compiled via the Tish compiler's Rust backend.",
    "url": null,
    "repos": [
     "spacedevin/tish-floem"
@@ -3338,7 +3340,7 @@
    "family": "personal",
    "kind": "game",
    "status": "active",
-   "description": "An 8-bit roguelite action game mixing Zelda-style overworld exploration with bullet-hell dungeon runs: five classes, inventory and levelling, chunked tile maps and touch controls, written in TypeScript on HTML5 Canvas with a custom ECS and Howler audio, bundled with Vite. 57 commits over winter 2025-26.",
+   "description": "An 8-bit roguelite action game mixing Zelda-style overworld exploration with bullet-hell dungeon runs: five classes, inventory and levelling, chunked tile maps and touch controls, in TypeScript on HTML5 Canvas with a custom ECS and Howler audio.",
    "url": null,
    "repos": [
     "spacedevin/bullet-hell-dungeon"
@@ -3637,7 +3639,7 @@
    "family": "personal",
    "kind": "game",
    "status": "active",
-   "description": "A digital party-RPG board game in the browser: Three.js rendering, Cannon.js dice physics and Tone.js procedural audio, with a Unity-like GameObject/Component architecture, board generation, dice and HUD systems, bundled with Vite (an earlier Babylon.js version is kept alongside). 92 commits, July to September 2025.",
+   "description": "A digital party-RPG board game in the browser: Three.js rendering, Cannon.js dice physics and Tone.js procedural audio, on a Unity-like GameObject/Component architecture with board generation, dice and HUD systems.",
    "url": null,
    "repos": [
     "spacedevin/fableandfortune"
@@ -3682,7 +3684,7 @@
    "family": "personal",
    "kind": "app",
    "status": "active",
-   "description": "A modular admin panel and personal productivity dashboard built with Next.js 15, TypeScript, Tailwind and shadcn/ui, with task tracking (status, priority, due dates, tags), a Tiptap markdown editor, table management and dnd-kit drag and drop. Seven commits, mid 2025.",
+   "description": "A modular admin panel and personal productivity dashboard built with Next.js 15, TypeScript, Tailwind and shadcn/ui: task tracking with status, priority, due dates and tags, a Tiptap markdown editor, table management and drag and drop.",
    "url": null,
    "repos": [
     "spacedevin/productivity"
@@ -3864,7 +3866,7 @@
    "family": "personal",
    "kind": "framework",
    "status": "active",
-   "description": "A React-like UI framework that runs TSX in Bun and renders it natively through Rust/egui over Bun's FFI: a cargo workspace with core, components, an egui renderer and a Tailwind-style class layer, supporting basic elements, inputs, windows and inline CSS. 31 commits, September 2025; the most complete of the egui experiments.",
+   "description": "A React-like UI framework that runs TSX in Bun and renders it natively through Rust and egui over Bun's FFI, with components, an egui renderer and a Tailwind-style class layer supporting basic elements, inputs, windows and inline CSS. The most complete of my egui experiments.",
    "url": null,
    "repos": [
     "spacedevin/gouda"
@@ -3954,7 +3956,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "Mutation (repo urmuted), a global-hotkey and system-tray controller for Microsoft Teams meetings, built as an Nx monorepo of Node packages for hotkeys, systray and the Teams local API. 25 commits, August 2025.",
+   "description": "Mutation, a global-hotkey and system-tray controller for Microsoft Teams meetings, built as an Nx monorepo of Node packages for hotkeys, the tray and the Teams local API.",
    "url": null,
    "repos": [
     "spacedevin/urmuted"
@@ -4179,7 +4181,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A Builder.io Fusion Starter (React 18, Vite, Express, Radix) prototype built around TradingView's lightweight-charts, with docs on chart drawing tools, a simulation refactor, theming and volume-bar colours; eight commits in August 2025. What the finished product was intended to be is not documented.",
+   "description": "A React and Vite prototype built around TradingView's lightweight-charts, with chart drawing tools, a market simulation, theming and volume-bar colours.",
    "url": null,
    "repos": [
     "spacedevin/builder-swoosh-studio"
@@ -4309,7 +4311,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A benchmark study of Rust GUI approaches on macOS (native AppKit via objc2, SwiftUI, winit, egui, iced, glow, wgpu) comparing memory and GPU use, concluding objc2 AppKit at ~19MB was the best base for a minimal native Rust desktop shell. Seven commits, June 2025.",
+   "description": "A benchmark of Rust GUI approaches on macOS (native AppKit via objc2, SwiftUI, winit, egui, iced, glow, wgpu) comparing memory and GPU use, which found objc2 AppKit, at about 19 MB, the best base for a minimal native Rust desktop shell.",
    "url": null,
    "repos": [
     "spacedevin/gazpacho-base"
@@ -4399,7 +4401,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A multiplatform desktop app experiment with a Rust core exposed through UniFFI to a native SwiftUI macOS shell (sidebar plus content panel), built as groundwork for cross-platform bindings. Fifteen commits, June 2025.",
+   "description": "A multiplatform desktop app experiment with a Rust core exposed through UniFFI to a native SwiftUI macOS shell, built as groundwork for cross-platform bindings.",
    "url": null,
    "repos": [
     "spacedevin/kumato"
@@ -4489,7 +4491,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Anise, a JavaScript/TypeScript-to-Rust compiler written in Rust: version 2 parses with oxc and emits Rust directly through a visitor, replacing an earlier three-stage JAST-to-RAST pipeline. 118 commits in four days of May 2025, immediately preceding Tumeric and ultimately Tish.",
+   "description": "Anise, a JavaScript/TypeScript-to-Rust compiler written in Rust: version 2 parses with oxc and emits Rust directly, replacing an earlier three-stage pipeline. It came just before Tumeric, and eventually Tish.",
    "url": null,
    "repos": [
     "spacedevin/gazpacho"
@@ -4534,7 +4536,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "A TypeScript benchmarking harness that deploys the same JavaScript backend to Docker/Node, Oracle Cloud Functions, Vercel Functions and WasmEdge and measures latency, throughput and cold starts across CPU, memory, IO and API scenarios, with Pulumi and docker-compose infrastructure. Six commits, May 2025.",
+   "description": "A TypeScript benchmarking harness that deploys the same JavaScript backend to Docker/Node, Oracle Cloud Functions, Vercel Functions and WasmEdge and measures latency, throughput and cold starts across CPU, memory, IO and API workloads, with Pulumi and docker-compose infrastructure.",
    "url": null,
    "repos": [
     "spacedevin/cloud-runtime-bench"
@@ -4579,7 +4581,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A follow-up experiment implementing a virtual DOM for egui with a Bun/TypeScript front end and a Rust eframe renderer, so JSX-style trees could be rendered natively. Seven commits, May 2025.",
+   "description": "A virtual DOM for egui with a Bun/TypeScript front end and a Rust eframe renderer, so JSX-style trees render natively.",
    "url": null,
    "repos": [
     "spacedevin/egui-vdom"
@@ -4670,7 +4672,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "\"Blazingly Fast Guava Script\", a tongue-in-cheek lightweight JavaScript/TypeScript runtime wrapper around the Boa engine in Rust with a clap CLI and tokio for promises; nine commits in one day in May 2025 while exploring JS-to-Rust tooling.",
+   "description": "Blazingly Fast Guava Script, a tongue-in-cheek lightweight JavaScript/TypeScript runtime around the Boa engine in Rust, with a clap CLI and tokio for promises.",
    "url": null,
    "repos": [
     "spacedevin/js-engine"
@@ -4803,7 +4805,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "An experiment binding the Rust egui immediate-mode GUI to JavaScript via Neon so native desktop UIs can be driven from Bun/TypeScript without IPC, along the lines of GTK bindings. Seven commits in May 2025; a precursor to egui-vdom and Gouda.",
+   "description": "Binds Rust's egui immediate-mode GUI to JavaScript through Neon, so native desktop UIs can be driven from Bun/TypeScript without IPC. It led to egui-vdom and Gouda.",
    "url": null,
    "repos": [
     "spacedevin/egui-reactive-js"
@@ -4848,7 +4850,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Custom Universal Blue (Fedora bootc) OS image built from the ublue-os image-template with a Containerfile, Justfile and GitHub Actions build-and-sign workflow. Three commits of personal desktop-image customization.",
+   "description": "A custom Universal Blue (Fedora bootc) OS image: my personal desktop customisations on the ublue-os image template, built and signed by GitHub Actions.",
    "url": null,
    "repos": [
     "knoeone/ublue-os-template"
@@ -4983,7 +4985,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "A desktop markdown notes app built with Tauri 2 and the Milkdown/ProseMirror editor, first as a vanilla TypeScript + Vite shell (released as app v0.1.0) and then re-scaffolded on Next.js with Radix UI. About 38 commits over a week in early 2025.",
+   "description": "A desktop markdown notes app built with Tauri 2 and the Milkdown/ProseMirror editor, first as a TypeScript and Vite shell and then rebuilt on Next.js with Radix UI.",
    "url": "https://totes-lyart.vercel.app",
    "repos": [
     "spacedevin/totes",
@@ -5078,7 +5080,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Browser music tool prototype scaffolded on bolt.new: Vite + React + TypeScript with Tone.js synthesis, tonal music theory, MIDI parsing, TensorFlow.js and MP3 export via lamejs.",
+   "description": "A browser music tool prototype built with Vite, React and TypeScript: Tone.js synthesis, tonal music theory, MIDI parsing, TensorFlow.js and MP3 export through lamejs.",
    "url": null,
    "repos": [
     "spacedevin/wavy"
@@ -5345,7 +5347,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A Vite web spreadsheet prototype (the package is named web-excel) from November 2024, a sibling of the EEEP Excel library; two commits and no README.",
+   "description": "A Vite web spreadsheet prototype (web-excel), a sibling of my EEEP Excel library.",
    "url": null,
    "repos": [
     "spacedevin/matrix"
@@ -5470,7 +5472,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "Nanana.ai, an AI recipe product under Knoeone: a Next.js 14 web app and API (OpenAI, Replicate, MongoDB, S3, Apple sign-in and App Store receipt verification) plus a Flutter/Dart mobile app. Roughly 490 commits between October 2023 and January 2024.",
+   "description": "Nanana.ai, an AI recipe product under Knoeone: a Next.js 14 web app and API (OpenAI, Replicate, MongoDB, S3, Apple sign-in and App Store receipt verification) plus a Flutter mobile app.",
    "url": "https://nanana.ai",
    "repos": [
     "knoeone/nanana-web",
@@ -5517,7 +5519,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A four-commit test of the Vercel Rust runtime (vercel_runtime + tokio) for merging API routes into one binary; the README is a placeholder.",
+   "description": "A test of the Vercel Rust runtime (vercel_runtime + tokio) for merging API routes into one binary.",
    "url": "https://rsmerge.vercel.app",
    "repos": [
     "spacedevin/rsmerge"
@@ -5558,7 +5560,7 @@
    "family": "freelance",
    "kind": "app",
    "status": "archived",
-   "description": "My Pie project (devin-la/pie, 14 commits, Oct 2012): a node backend and a web front end using codebird.js for the Twitter API, with a matching Titanium mobile app. Details of the product are not documented.",
+   "description": "Pie: a Node backend and web front end built on the Twitter API through codebird.js, with a matching Titanium mobile app.",
    "url": null,
    "repos": [
     "devin-la/pie"
@@ -5598,7 +5600,7 @@
    "family": "personal",
    "kind": "personal",
    "status": "archived",
-   "description": "My personal portfolio site devin-smith.com in three snapshots (_VERYOLD, 2009.06.16 and 2011.01.05); the 2009 build is a PHP site with inc/cache/public_html layout. 11,395 files.",
+   "description": "My personal portfolio site devin-smith.com across three versions, from an early build to the 2009 and 2011 PHP sites.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -5818,7 +5820,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A private Flutter game prototype from the 2023 holidays, started from the stock Flutter template; the README is a design brainstorm for a steampunk action-adventure (\"steampunk willie\") with melee and steam weapons, music puzzles, robot enemies and dungeons with mini-bosses. Seventeen commits, no evidence of a finished build.",
+   "description": "A Flutter game prototype from the 2023 holidays: a steampunk action-adventure (\"steampunk willie\") with melee and steam weapons, music puzzles, robot enemies and dungeons with mini-bosses.",
    "url": null,
    "repos": [
     "spacedevin/will"
@@ -5862,7 +5864,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "MacOS-native markdown editor prototype in Flutter using macos_ui, the AppFlowy editor, Isar storage, secure bookmarks and window management; the README sketches planned hotkeys, focus mode and cloud sync targets (GitHub, Dropbox, iCloud, Drive).",
+   "description": "A macOS-native markdown editor in Flutter using macos_ui, the AppFlowy editor, Isar storage, secure bookmarks and window management, with hotkeys, focus mode and cloud sync (GitHub, Dropbox, iCloud, Drive) planned.",
    "url": null,
    "repos": [
     "knoeone/mud"
@@ -5995,7 +5997,7 @@
    "family": "personal",
    "kind": "company",
    "status": "archived",
-   "description": "Repos for Knoeone, my personal product label: a 2023 storefront cloned from Vercel's Next.js Commerce turborepo (knoeone, 43 commits) and a separate static landing site (knoeone-landing, 10 commits); both private.",
+   "description": "Knoeone, my label: it started in 2023 as a storefront and a landing site, and pivoted into a software agency with my own products alongside.",
    "url": "https://knoeone.vercel.app",
    "repos": [
     "knoeone/knoeone",
@@ -6174,7 +6176,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "Flutter push-to-talk mobile app prototype; three commits in one day on top of the default Flutter scaffold.",
+   "description": "A Flutter push-to-talk mobile app prototype.",
    "url": null,
    "repos": [
     "spacedevin/pitbull"
@@ -6219,7 +6221,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Next.js 13 experiment that converts uploaded images to ASCII art using image-to-ascii and GraphicsMagick, as the seed of an ASCII-art social feed. Two commits in one day.",
+   "description": "A Next.js 13 experiment that converts uploaded images to ASCII art with image-to-ascii and GraphicsMagick, as the seed of an ASCII-art social feed.",
    "url": null,
    "repos": [
     "knoeone/next-social"
@@ -6264,7 +6266,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "Expo / React Native 0.72 mobile prototype for browsing and picking AI-generated images, using expo-image-picker, carousel components and touchable-scale animations. Four commits over two days.",
+   "description": "An Expo / React Native mobile prototype for browsing and picking AI-generated images, with carousels and touchable-scale animations.",
    "url": null,
    "repos": [
     "knoeone/expo-ai-images"
@@ -6347,12 +6349,12 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-elioarmato-sunnyswap",
+   "id": "sunnyswap",
    "title": "SunnySwap",
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "Ethereum token-swap dApp (ElioArmato/SunnySwap) for an outside client, built with RainbowKit, wagmi and Next.js. Contract work over summer 2023; 165 of its 331 commits are mine.",
+   "description": "SunnySwap, an Ethereum token-swap dApp built for an outside client with RainbowKit, wagmi and Next.js over summer 2023.",
    "url": null,
    "repos": [
     "elioarmato/sunnyswap"
@@ -6394,7 +6396,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "Agency Enterprise work on the SpaceX online store: a Ruby on Rails app with a Shopify script editor (2019) and a Shopify Liquid theme (2022, 75 commits).",
+   "description": "Agency Enterprise work on the SpaceX online store: a Ruby on Rails app with a Shopify script editor (2019) and a Shopify Liquid theme (2022).",
    "url": null,
    "repos": [
     "agencyenterprise/spacex-shopify",
@@ -6440,7 +6442,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Next.js 13 web3 prototype that looks up NFTs by wallet address through Alchemy and OpenSea API routes, with RainbowKit and wagmi for wallet connection and Tailwind for UI. Two commits over two days.",
+   "description": "A Next.js 13 web3 prototype that looks up NFTs by wallet address through Alchemy and OpenSea, with RainbowKit and wagmi wallet connection and a Tailwind UI.",
    "url": null,
    "repos": [
     "knoeone/wear3"
@@ -6569,7 +6571,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "Next.js 13 app-router social app (discover, community, messages, dashboard, create) with Tailwind, in the sunny folder; one commit, August 2023.",
+   "description": "A Next.js 13 social app (discover, community, messages, dashboard, create) built with the app router and Tailwind.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -6607,7 +6609,7 @@
    "family": "ae-studio",
    "kind": "site",
    "status": "archived",
-   "description": "Same Day Skunkworks (Agency Enterprise) micro-product: a Next.js + Tailwind site offering 'prompt suggestions from beyond' for AI image generation; 16 commits, June 2022.",
+   "description": "A Same Day Skunkworks micro-product at Agency Enterprise: a Next.js + Tailwind site offering 'prompt suggestions from beyond' for AI image generation.",
    "url": null,
    "repos": [
     "agencyenterprise/sds-ghostlystock"
@@ -6654,7 +6656,7 @@
    "family": "ae-studio",
    "kind": "company",
    "status": "archived",
-   "description": "OTT streaming platform, codenamed Otter: Next.js UI, backend with twenty releases in ten months, and a 7,810-commit second-generation codebase.",
+   "description": "Instill Video, an OTT streaming platform codenamed Otter: a Next.js UI, a backend, and a second-generation codebase.",
    "url": null,
    "repos": [
     "spacedevin/otter-vercel-wtf"
@@ -6689,51 +6691,6 @@
    "stars": 0,
    "languages": [],
    "items": []
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "JavaScript"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "gratz",
-   "title": "Gratz",
-   "family": "personal",
-   "kind": "app",
-   "status": "archived",
-   "description": "Next.js 13 app-router prototype with Google OAuth via Passport, Tailwind and Sass, an admin route group and an advertising landing route. Two-day private build; purpose beyond the name is not documented.",
-   "url": null,
-   "repos": [
-    "spacedevin/gratz-next"
-   ],
-   "privateRepos": 1,
-   "start": "2023-02-01",
-   "end": "2023-02-02",
-   "lastActivity": "2023-02-02",
-   "attachTo": null,
-   "tags": [
-    "nextjs",
-    "react",
-    "tailwind",
-    "oauth",
-    "prototype"
-   ],
-   "descriptionConfidence": 0.55,
-   "commits": 4,
-   "source": "github",
-   "lines": {
-    "added": 1498,
-    "deleted": 28,
-    "commits": 4
-   }
   },
   {
    "packages": {
@@ -6782,12 +6739,62 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
+   "id": "drive-agencyenterprise-grats",
+   "title": "Gratz",
+   "family": "ae-studio",
+   "kind": "company",
+   "status": "archived",
+   "description": "Gratz (originally Agencyudos), a peer-appreciation app built at Agency Enterprise with Nullstack, MongoDB, S3, Mailgun, Printful and Slack: organizations invite members, who send each other thanks.",
+   "url": null,
+   "repos": [
+    "agencyenterprise/grats",
+    "spacedevin/gratz-archive",
+    "spacedevin/gratz-next",
+    "spacedevin/gratz-next-archive"
+   ],
+   "privateRepos": 1,
+   "start": "2021-01-01",
+   "end": "2021-12-06",
+   "lastActivity": "2023-02-01",
+   "attachTo": null,
+   "drivePaths": [
+    "macbook2019/grats/grats"
+   ],
+   "tags": [
+    "nullstack",
+    "mongodb",
+    "slack",
+    "printful",
+    "ae-studio",
+    "gratz"
+   ],
+   "descriptionConfidence": 0.75,
+   "commits": 184,
+   "source": "drive",
+   "lines": {
+    "added": 1586,
+    "deleted": 41,
+    "commits": 10
+   }
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [],
+   "items": [],
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
    "id": "drive-agencyenterprise-headphonesrule",
    "title": "Headphones Rule / Postit Rule",
    "family": "ae-studio",
    "kind": "site",
    "status": "archived",
-   "description": "Next.js one-pager explaining the office 'post-it on your headphones' rule as a follow-up to headphonesrule.com, with a GSAP marquee; 12 commits, May 2022.",
+   "description": "A Next.js one-pager explaining the office 'post-it on your headphones' rule, a follow-up to headphonesrule.com, with a GSAP marquee.",
    "url": null,
    "repos": [
     "agencyenterprise/headphonesrule"
@@ -6828,7 +6835,7 @@
    "family": "ae-studio",
    "kind": "site",
    "status": "archived",
-   "description": "Satirical static site (theonlyhumanemeat.com) about 'consensual' lab-grown meat, with illustrated product images; Agency Enterprise hackathon gag, six commits.",
+   "description": "A satirical site (theonlyhumanemeat.com) about 'consensual' lab-grown meat, with illustrated products; an Agency Enterprise hackathon gag.",
    "url": null,
    "repos": [
     "agencyenterprise/meat"
@@ -6912,7 +6919,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "My commercial Ionic starter sold on the Ionic Market: a WhatsApp/Viber-style video and group text chat app using WebRTC (cordova-plugin-iosrtc) with a socket.io signaling server and a Node/MongoDB backend for users and chat history, shipped as Ionic 1 and Ionic 2/3 versions with a marketing site at ionicvideochat.com; 179 commits across four repos, 2017.",
+   "description": "My commercial Ionic starter sold on the Ionic Market: a WhatsApp/Viber-style video and group text chat app using WebRTC (cordova-plugin-iosrtc), a socket.io signaling server and a Node/MongoDB backend for users and chat history, in Ionic 1 and Ionic 2/3 versions with a marketing site at ionicvideochat.com.",
    "url": "http://ionicvideochat.com",
    "repos": [
     "knoeone/ionic-video-chat",
@@ -7007,7 +7014,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A Unity 2D pixel-art creature game prototype with a WebGL build; the README is a list of itch.io sprite packs, tilesets and pixel-perfect and color-scale references. 6 commits, June 2022, private.",
+   "description": "A Unity 2D pixel-art creature game prototype with a WebGL build.",
    "url": null,
    "repos": [
     "spacedevin/kreatura-backend",
@@ -7137,7 +7144,7 @@
    "family": "personal",
    "kind": "design",
    "status": "archived",
-   "description": "A brand landing page for Space Water, a 'spiked hard seltzer made with potato vodka' concept: a pink-to-red gradient page with halftone corners and the Space Water logo SVG and sticker artwork, served from GitHub Pages with a CNAME; 5 commits, June 2022, private.",
+   "description": "A brand landing page for Space Water, a 'spiked hard seltzer made with potato vodka' concept, with a pink-to-red gradient, halftone corners and sticker artwork.",
    "url": null,
    "repos": [
     "spacedevin/spacewater"
@@ -7180,7 +7187,7 @@
    "family": "ae-studio",
    "kind": "experiment",
    "status": "archived",
-   "description": "Calorie/food tracking prototype at Agency Enterprise: an Expo 45 dev-client app reading Apple Health via react-native-health, plus a caloreat-web companion; a handful of commits from May 2022.",
+   "description": "A calorie and food tracking prototype at Agency Enterprise: an Expo app reading Apple Health through react-native-health, with a web companion.",
    "url": null,
    "repos": [
     "agencyenterprise/caloreat-app",
@@ -7310,7 +7317,7 @@
    "family": "personal",
    "kind": "company",
    "status": "archived",
-   "description": "Moonshyne (moonshyne.co), a 2017 startup app connecting bartenders with events: a Node/Express/MongoDB API with Stripe, socket.io, AWS and cron jobs, and an Ionic 2 native app by me; 177 commits across two private repos, March-June 2017.",
+   "description": "Moonshyne (moonshyne.co), a 2017 startup app connecting bartenders with events: a Node/Express/MongoDB API with Stripe, socket.io, AWS and scheduled jobs, and an Ionic 2 native app I built.",
    "url": null,
    "repos": [
     "knoeone/moonshyne-native",
@@ -7360,7 +7367,7 @@
    "family": "personal",
    "kind": "site",
    "status": "archived",
-   "description": "A static site for spacebar.la with a three.js particle text effect driven by custom GLSL shaders and an Enriqueta font JSON; 12 commits, June 2021, private.",
+   "description": "A site for spacebar.la with a three.js particle text effect driven by custom GLSL shaders.",
    "url": null,
    "repos": [
     "spacedevin/spacebar"
@@ -7403,7 +7410,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "Next.js 12 + Tailwind + MongoDB backend at Agency Enterprise for a video/audio product using Mux uploads, AWS Transcribe and Google Speech transcription, SendGrid and Twilio; 119 commits from late 2021.",
+   "description": "BeClear, a video and audio product at Agency Enterprise: a Next.js + Tailwind + MongoDB backend with Mux uploads, AWS Transcribe and Google Speech transcription, SendGrid and Twilio.",
    "url": null,
    "repos": [
     "agencyenterprise/beclear-backend"
@@ -7445,7 +7452,7 @@
    "family": "personal",
    "kind": "framework",
    "status": "archived",
-   "description": "My PHP CMS/framework, described in its README as the 12th iteration of my framework work (Caffeine 3), with App, Config (XML), Db (MySQL), Model, Table, Changeset, Crypt, Curl, File, Thumb (ImageMagick) and browser-detection classes. Used as the base for e338, Out and other 2009-era sites, and the predecessor of Cana.",
+   "description": "Caffeine, my PHP CMS and framework (the twelfth iteration of my framework work), with app, XML config, MySQL, model, table, changeset, crypto, curl, file, ImageMagick thumbnail and browser-detection classes. It ran e338, Out and other 2009-era sites, and led to Cana.",
    "url": null,
    "repos": [
     "arzynik/caffeine"
@@ -7506,7 +7513,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "CPanel backup of ben-katie.com, a small wedding site with its own database that I hosted in 2006-2007.",
+   "description": "ben-katie.com, a small wedding site with its own database that I hosted in 2006-2007.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -7567,59 +7574,12 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-agencyenterprise-grats",
-   "title": "Gratz",
-   "family": "ae-studio",
-   "kind": "company",
-   "status": "archived",
-   "description": "Peer-appreciation app (originally Agencyudos) built at Agency Enterprise with Nullstack, MongoDB, S3, Mailgun, Printful and Slack integrations; organizations invite members who send thanks to each other. 184 commits from 2021.",
-   "url": null,
-   "repos": [
-    "agencyenterprise/grats"
-   ],
-   "privateRepos": 1,
-   "start": "2021-01-01",
-   "end": "2021-12-06",
-   "lastActivity": "2021-12-06",
-   "attachTo": null,
-   "drivePaths": [
-    "macbook2019/grats/grats"
-   ],
-   "tags": [
-    "nullstack",
-    "mongodb",
-    "slack",
-    "printful",
-    "ae-studio",
-    "gratz"
-   ],
-   "descriptionConfidence": 0.75,
-   "commits": 184,
-   "source": "drive",
-   "lines": {
-    "added": 88,
-    "deleted": 13,
-    "commits": 6
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
    "id": "drive-agencyenterprise-tacoboutbot-pdg-hackathon-2021",
    "title": "Tacoboutbot (Moodbot)",
    "family": "ae-studio",
    "kind": "tool",
    "status": "archived",
-   "description": "Slack bot from the Agency Enterprise PDG hackathon 2021 that polls team mood: Slack Bolt + Express + MongoDB with a cron worker and Procfile for Heroku; 14 commits.",
+   "description": "Tacoboutbot, a Slack bot from the Agency Enterprise PDG hackathon 2021 that polls the team's mood: Slack Bolt, Express and MongoDB with a scheduled worker on Heroku.",
    "url": null,
    "repos": [
     "agencyenterprise/tacoboutbot-pdg-hackathon-2021"
@@ -7660,7 +7620,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "Expo 42 read-it-later style app at Agency Enterprise that extracts article content with Mozilla Readability, Mercury parser and oEmbed and renders it as markdown; six commits, October 2021.",
+   "description": "Tactile, a read-it-later app at Agency Enterprise that extracts article content with Mozilla Readability, the Mercury parser and oEmbed and renders it as markdown, built on Expo.",
    "url": null,
    "repos": [
     "agencyenterprise/tactile-app"
@@ -7713,7 +7673,7 @@
    "family": "crunchbutton",
    "kind": "company",
    "status": "archived",
-   "description": "The core platform of Crunchbutton, my on-demand food delivery startup: a PHP monolith on my own Cana framework (Stripe, Twilio, Mailgun, Redis, APNS, AWS) serving the customer site, the admin area and the Cockpit driver/logistics app, with 19 sibling repos including Cordova iOS/Android apps for Crunchbutton and Cockpit, a Node/socket.io pubsub event server and log server, a thumbnail image server, a MariaDB Galera cluster setup, dev DB and cron containers, gift card generator, landing and down pages, the Cluckbutton spinoff with its Flappy Bird clone, and side domains (youbeo.com, onebuttonwenzel). Around 5,100 commits from 2012 to 2021.",
+   "description": "The core platform of Crunchbutton, my on-demand food delivery startup: a PHP monolith on my own Cana framework (Stripe, Twilio, Mailgun, Redis, APNS, AWS) serving the customer site, the admin area and the Cockpit driver and logistics app. Around it: Cordova iOS and Android apps for Crunchbutton and Cockpit, a Node/socket.io event server and log server, an image thumbnail server, a MariaDB Galera cluster, dev database and cron containers, a gift card generator, landing and down pages, the Cluckbutton spinoff with its Flappy Bird clone, and side domains like youbeo.com and onebuttonwenzel.",
    "url": "http://crunchbutton.com",
    "repos": [
     "crunchbutton/crunchbutton",
@@ -7809,7 +7769,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "NFT marketplace for Raregoods built at Agency Enterprise in 2021 on a Next.js boilerplate with Storybook, Jest and component generators; 263 commits.",
+   "description": "An NFT marketplace for Raregoods, built at Agency Enterprise in 2021 on Next.js with Storybook and Jest.",
    "url": null,
    "repos": [
     "agencyenterprise/rg-nft-platform"
@@ -7852,7 +7812,7 @@
    "family": "personal",
    "kind": "site",
    "status": "archived",
-   "description": "A single-page joke manifesto site at darkmodefirst.com declaring dark mode a design principle; static HTML with OpenGraph share image and favicon, 9 commits, April-May 2021.",
+   "description": "A one-page joke manifesto at darkmodefirst.com declaring dark mode a design principle.",
    "url": null,
    "repos": [
     "spacedevin/darkmodefirst.com"
@@ -7894,7 +7854,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "Delivery logistics platform built at Agency Enterprise in 2021: Next.js 10 + Tailwind backend with MongoDB migrations, Routific route optimization, Twilio, Mailgun and Google Maps; 203 commits.",
+   "description": "Bound, a delivery logistics platform built at Agency Enterprise in 2021: a Next.js + Tailwind backend on MongoDB with Routific route optimization, Twilio, Mailgun and Google Maps.",
    "url": null,
    "repos": [
     "agencyenterprise/bound-backend"
@@ -7938,7 +7898,7 @@
    "family": "personal",
    "kind": "personal",
    "status": "archived",
-   "description": "The 2021 version of my personal site space.la: a Next.js app (package name devin2020) with glslify/glsl-noise shader effects and highlight.js, deployed on Vercel; 66 commits, April-June 2021, private.",
+   "description": "The 2021 version of my personal site space.la: a Next.js app with glslify shader effects and highlight.js, deployed on Vercel.",
    "url": "space-la-arzynik.vercel.app",
    "repos": [
     "spacedevin/space-la",
@@ -8065,7 +8025,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "Bill-pay fintech app built at Agency Enterprise from January 2021: Next.js with MongoDB, deployed to Vercel (peachypay.vercel.app) and Aptible; 1277 commits.",
+   "description": "Billbox (PeachyPay), a bill-pay fintech app built at Agency Enterprise from January 2021 on Next.js and MongoDB, deployed to Vercel and Aptible.",
    "url": null,
    "repos": [
     "agencyenterprise/billbox"
@@ -8107,7 +8067,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "React Native mobile client for the Point app at Agency Enterprise, TypeScript with GraphQL, screens/services/state layers and CocoaPods setup; 516 local commits from 2020.",
+   "description": "The React Native mobile client for Point at Agency Enterprise, in TypeScript with GraphQL.",
    "url": null,
    "repos": [
     "agencyenterprise/point-client"
@@ -8138,38 +8098,39 @@
     "packagist": []
    },
    "stars": 0,
-   "languages": [
-    "JavaScript"
-   ],
+   "languages": [],
    "items": [],
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "colaby-fauna",
+   "id": "drive-sites-colaby",
    "title": "Colaby",
    "family": "personal",
-   "kind": "experiment",
+   "kind": "app",
    "status": "archived",
-   "description": "A kanban-style collaboration board prototype (completed / current / backlog / icebox columns) built in Next.js with Auth0 login and FaunaDB storage; 8 commits, April 2021, private.",
+   "description": "Collaboration web app by me with separate app and main databases (dumps dated 2016), PHP include/www layout and utilities; Luma forked it as colaby-bb for their production tracker. Started around 2012.",
    "url": null,
    "repos": [
     "spacedevin/colaby-fauna"
    ],
-   "privateRepos": 1,
-   "start": "2021-04-02",
-   "end": "2021-04-05",
-   "lastActivity": "2021-04-05",
+   "privateRepos": 0,
+   "start": "2010-12-22",
+   "end": "2010-12-22",
+   "lastActivity": "2021-04-02",
    "attachTo": null,
-   "tags": [
-    "nextjs",
-    "faunadb",
-    "auth0",
-    "kanban",
-    "prototype"
+   "drivePaths": [
+    "_Sites/colaby"
    ],
-   "descriptionConfidence": 0.8,
-   "commits": 8,
-   "source": "github",
+   "files": 309,
+   "tags": [
+    "php",
+    "collaboration",
+    "saas",
+    "mysql"
+   ],
+   "descriptionConfidence": 0.6,
+   "commits": 0,
+   "source": "drive",
    "lines": {
     "added": 1332,
     "deleted": 569,
@@ -8247,7 +8208,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "Unity URP top-down game prototype built on TopDownEngine with custom characters, loot-drop feedbacks, a shadow activator script and a design.psd; single initial commit.",
+   "description": "A Unity URP top-down game prototype on TopDownEngine, with custom characters, loot-drop feedback and shadow effects.",
    "url": null,
    "repos": [
     "spacedevin/ziven"
@@ -8292,7 +8253,7 @@
    "family": "chibotle",
    "kind": "app",
    "status": "archived",
-   "description": "A Chipotle ordering chatbot for Zoom: Next.js 9.5 app with serverless API routes, MongoDB Atlas and Fuse.js menu search, deployed on Vercel; 94 commits in one September 2020 sprint.",
+   "description": "A Chipotle ordering chatbot for Zoom: a Next.js app with serverless API routes, MongoDB Atlas and Fuse.js menu search, deployed on Vercel and built in one September 2020 sprint.",
    "url": "https://chibotle.vercel.app",
    "repos": [
     "chibotle/chibotle"
@@ -8336,7 +8297,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "React Native mobile app for Kiko (woosh-agency repo) with Detox e2e tests, TestFlight release flow and a screens/logic/services/store architecture; 571 local commits from 2020.",
+   "description": "The React Native mobile app for Kiko, with Detox end-to-end tests and a TestFlight release flow.",
    "url": null,
    "repos": [
     "woosh-agency/kiko-mobile"
@@ -8461,7 +8422,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "Expo + Next.js universal weather app built at Agency Enterprise in 2020 (93 commits), later wrapped with Capacitor; sits beside a second expo-next scaffold on the drive.",
+   "description": "A universal Expo + Next.js weather app built at Agency Enterprise in 2020, later wrapped with Capacitor.",
    "url": null,
    "repos": [
     "agencyenterprise/weather-next",
@@ -8539,7 +8500,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "An Expo + Next.js universal app experiment (expo/next-adapter) that authenticates with GitHub via Octokit and stores data in MongoDB; 5 commits, March 2020, private.",
+   "description": "An Expo + Next.js universal app experiment that signs in with GitHub through Octokit and stores data in MongoDB.",
    "url": null,
    "repos": [
     "knoeone/tissue-nexpo"
@@ -8584,7 +8545,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "An Electron menubar weather app built with React 16 and FontAwesome Pro icons, storing settings in local JSON; 20 commits, November 2017, private.",
+   "description": "An Electron menubar weather app built with React 16 and FontAwesome Pro icons.",
    "url": null,
    "repos": [
     "knoeone/weather-app",
@@ -8628,7 +8589,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "Next.js 9 app deployed with Now (Vercel) using serverless MySQL, S3 streaming, JSZip exports and Recharts, built at Agency Enterprise in March 2020. Purpose not documented; 36 commits.",
+   "description": "A Next.js app built at Agency Enterprise in 2020 on serverless MySQL, with S3 streaming, zipped exports and Recharts dashboards.",
    "url": null,
    "repos": [
     "agencyenterprise/abstract-next"
@@ -8671,7 +8632,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A Next.js 9 + MongoDB app started in March 2020 from my Now/Homestead starter with FontAwesome Pro, apparently revisiting the Give donation idea; 37 commits with no README beyond setup steps, private.",
+   "description": "A 2020 return to the Give donation idea: a Next.js + MongoDB app built on my Now/Homestead starter.",
    "url": null,
    "repos": [
     "knoeone/give-next"
@@ -8716,7 +8677,7 @@
    "family": "personal",
    "kind": "company",
    "status": "archived",
-   "description": "The codebase for my mobile charity donation platform (CharityCall / MobileDonor / Give.mobi, 2008-2012): a PHP 5.6 application with MySQL/T-SQL schemas, Mailgun mail, cron jobs, subdomain sites, native app assets and a Heroku Procfile, with a getting-started guide. 479 commits, kept private.",
+   "description": "My mobile charity donation platform (CharityCall / MobileDonor / Give.mobi, 2008-2012): a PHP application on MySQL with Mailgun mail, scheduled jobs, subdomain sites and native app assets, deployed to Heroku.",
    "url": "http://give.mobi",
    "repos": [
     "knoeone/give-mobi",
@@ -8761,7 +8722,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "Expo SDK 36 mobile app (slug cbt-app) built at Agency Enterprise in late 2019, using Apollo GraphQL, Facebook login and Galio UI; 152 local commits suggest a real client build, likely a CBT/mental-health app.",
+   "description": "Quokka, an Expo mobile app built at Agency Enterprise in late 2019 with Apollo GraphQL, Facebook login and Galio UI.",
    "url": null,
    "repos": [
     "agencyenterprise/quokka-app"
@@ -8927,7 +8888,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A Unity multiplayer top-down city game prototype using Photon Unity Networking and NavMesh, with a small Node toolchain for C# linting (uncrustify) and icon formatting; 379 commits, Oct-Dec 2019, private.",
+   "description": "A Unity multiplayer top-down city game using Photon Unity Networking and NavMesh pathfinding, with a small Node toolchain for C# linting and icon formatting.",
    "url": null,
    "repos": [
     "spacedevin/topdowncity",
@@ -9020,7 +8981,7 @@
    "family": "personal",
    "kind": "site",
    "status": "archived",
-   "description": "Landing page for functionalprototy.pe, a logo-only static site with a matching minimal Express API repo.",
+   "description": "The landing page for functionalprototy.pe, a minimal static site with a small Express API.",
    "url": "http://functionalprototy.pe",
    "repos": [
     "spacedevin/functionalprototype-web",
@@ -9065,7 +9026,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Expo SDK 35 React Native app (with web target and markdown rendering) plus a Fastify + MongoDB + Stripe API with JWT auth, a storefront prototype in two repos.",
+   "description": "A storefront prototype: an Expo React Native app (with a web target and markdown rendering) and a Fastify + MongoDB + Stripe API with JWT auth.",
    "url": null,
    "repos": [
     "spacedevin/softshop",
@@ -9333,7 +9294,7 @@
    "family": "personal",
    "kind": "site",
    "status": "archived",
-   "description": "My first personal site, hosted at arzynik.tripod.com; static HTML pages with a news section dated 2001-2002 and copyright notices spanning 1997-2002. 287 files survive from the Tripod era.",
+   "description": "My first personal site, hosted at arzynik.tripod.com from 1997 to 2002: static HTML pages with a news section.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -9375,7 +9336,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "Unity zombie game prototype; two commits ('initial', 'pushing buttons').",
+   "description": "A Unity zombie game prototype.",
    "url": null,
    "repos": [
     "spacedevin/zombie",
@@ -9727,7 +9688,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A React Native for Web (Expo 27) game prototype named Creature Summoner; only the scaffold and src survive from 12 commits in August 2018, private.",
+   "description": "Creature Summoner, a React Native for Web game prototype on Expo.",
    "url": null,
    "repos": [
     "spacedevin/creature-summoner"
@@ -9751,50 +9712,6 @@
     "added": 5188,
     "deleted": 823,
     "commits": 12
-   }
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [
-    "PHP"
-   ],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "devin",
-   "title": "devin.la",
-   "family": "personal",
-   "kind": "personal",
-   "status": "archived",
-   "description": "The 2010-2013 version of my personal site, a PHP include/www codebase I describe as my 'personal sloppy code of a site', with 226 commits. Later devin.la rewrites live in separate repos.",
-   "url": "http://devin.la",
-   "repos": [
-    "spacedevin/devin"
-   ],
-   "privateRepos": 1,
-   "start": "2010-12-23",
-   "end": "2013-12-30",
-   "lastActivity": "2018-08-09",
-   "attachTo": null,
-   "tags": [
-    "php",
-    "personal-site",
-    "devin.la",
-    "portfolio"
-   ],
-   "descriptionConfidence": 0.85,
-   "commits": 226,
-   "source": "github",
-   "lines": {
-    "added": 14962,
-    "deleted": 11380,
-    "commits": 166
    }
   },
   {
@@ -10062,7 +9979,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A React Native (Expo 27) Ethereum wallet prototype using ethers.js; 10 commits, July 2018, private.",
+   "description": "A React Native (Expo) Ethereum wallet prototype using ethers.js.",
    "url": null,
    "repos": [
     "spacedevin/eth-wallet"
@@ -10153,7 +10070,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Expo React Native prototype combining a styled map with an ARKit camera view via expo-three and expo-graphics, a Pokemon Go-style capture experiment.",
+   "description": "A Pokemon Go-style capture experiment in Expo React Native: a styled map combined with an ARKit camera view through expo-three.",
    "url": null,
    "repos": [
     "spacedevin/go-map-ar"
@@ -10198,7 +10115,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A React Native for Web (Expo 27) game prototype named Poke with colony artwork, one of my react-native-games experiments; 12 commits, June 2018, private.",
+   "description": "Poke, a React Native for Web game prototype on Expo with colony artwork, one of my react-native-games experiments.",
    "url": null,
    "repos": [
     "spacedevin/poke"
@@ -10243,7 +10160,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Expo/React Native (with react-native-web via webpack) prototype of a cruise list UI with drag-and-drop and JSON document data; two commits of experiments.",
+   "description": "An Expo / React Native prototype of a cruise list UI with drag and drop, running on the web through react-native-web.",
    "url": null,
    "repos": [
     "spacedevin/cruise"
@@ -10332,7 +10249,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Expo/React Native prototype showing the user's live location on a MapView with Expo Location permissions; single initial commit.",
+   "description": "An Expo / React Native prototype showing the rider's live location on a map.",
    "url": null,
    "repos": [
     "spacedevin/ride"
@@ -10377,7 +10294,7 @@
    "family": "personal",
    "kind": "personal",
    "status": "archived",
-   "description": "My personal art and design site at e338.com, a PHP app booted through my Caffeine engine with an include/source/www layout and a history section. Private repo; 24 commits in 2010-2011 covering design work that dates back to 2004.",
+   "description": "The site for e338, the illustrator Loic Zimmermann, at e338.com: a PHP app on my Caffeine engine, built in 2010 and 2011, pulling his work from Flickr, with a history section.",
    "url": "http://e338.com",
    "repos": [
     "knoeone/e338"
@@ -10629,7 +10546,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "A diet tracking app built with Create React Native App (Expo) named Diet Victory, paired with a Node server that uses the FatSecret food API and Facebook login; 41 commits, November 2017, private.",
+   "description": "Diet Victory, a diet tracking app in React Native (Expo) with a Node server using the FatSecret food API and Facebook login.",
    "url": null,
    "repos": [
     "knoeone/diet",
@@ -10846,7 +10763,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A space shooter game built in Unity (C# and UnityScript, with an iOS build) from 2014, plus a 2017 Node/Express/MongoDB backend with bcrypt and JWT auth for accounts and scores; 164 commits in two private repos.",
+   "description": "Juryoku, a space shooter built in Unity with an iOS build in 2014, plus a 2017 Node/Express/MongoDB backend with JWT auth for accounts and scores.",
    "url": null,
    "repos": [
     "knoeone/juryoku",
@@ -11024,7 +10941,7 @@
    "family": "personal",
    "kind": "personal",
    "status": "archived",
-   "description": "My 2017 personal site and resume: a Node/Express app with Handlebars views, MongoDB, a Tumblr feed via my own node-tumblr fork, Mailgun, Stripe, AWS SDK and a JSON resume loaded at Heroku post-build; 122 commits, private.",
+   "description": "My 2017 personal site and resume: a Node/Express app with Handlebars views, MongoDB, a Tumblr feed through my own node-tumblr fork, Mailgun, Stripe, AWS and a JSON resume.",
    "url": null,
    "repos": [
     "spacedevin/devin-2017"
@@ -11068,7 +10985,7 @@
    "family": "ae-studio",
    "kind": "client",
    "status": "archived",
-   "description": "An AE Studio React Native (Expo SDK 21) app with a Node/Express/MongoDB server (babel-node, JWT auth) for a wireless client; the readme only says to use yarn.",
+   "description": "A React Native (Expo) app with a Node/Express/MongoDB server and JWT auth, built at AE Studio for a wireless client.",
    "url": null,
    "repos": [
     "agencyenterprise/wireless-app",
@@ -11155,7 +11072,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A Unity C# virtual-pet game prototype, one of my 2017 pet-game experiments alongside pettactoe and deformpet; 7 commits, private.",
+   "description": "A Unity virtual-pet game prototype, one of my 2017 pet-game experiments alongside pettactoe and deformpet.",
    "url": null,
    "repos": [
     "spacedevin/betapet"
@@ -11363,7 +11280,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A Unity C# VR car experiment kept in a vr_nosync folder, May 2016 to May 2017 (2,595 files).",
+   "description": "A Unity VR car experiment from 2016-2017.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -11402,7 +11319,7 @@
    "family": "luma",
    "kind": "tool",
    "status": "archived",
-   "description": "A node REST service for Luma Pictures' ftrack delivery matrix, packaged as a Docker container with install/update/build shell scripts for the VM; 170 commits, LumaPictures/ftrack_deliv_matrix.",
+   "description": "A Node REST service for Luma Pictures' ftrack delivery matrix, packaged as a Docker container with install, update and build scripts for the VM.",
    "url": null,
    "repos": [
     "lumapictures/ftrack_deliv_matrix",
@@ -11537,7 +11454,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "An Electron desktop utility (macOS/Windows builds via electron-builder) cloned from my WoW Stat app and re-targeted at Dota 2 server status; the readme was never rewritten.",
+   "description": "Dota 2 Stat, an Electron desktop utility for macOS and Windows that shows Dota 2 server status, adapted from my WoW Stat app.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -11787,7 +11704,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "Two map prototypes: a Unity C# project and an Ionic 2 / Angular 2 starter using ionic-native, apparently exploring native map integration for a mobile app.",
+   "description": "Two map prototypes, one in Unity and one an Ionic 2 / Angular 2 app using ionic-native, exploring native map integration for a mobile app.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -11895,7 +11812,7 @@
    "family": "personal",
    "kind": "design",
    "status": "archived",
-   "description": "My personal color theme for the Brackets code editor, a small CSS theme; 6 commits, 2016.",
+   "description": "Yummy, my personal color theme for the Brackets code editor.",
    "url": null,
    "repos": [
     "spacedevin/yummy"
@@ -11937,7 +11854,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A tiny canvas colour-picker experiment (an HTML page that reads pixel RGB values and shows the hex) with a stub Node server, presumably for controlling Philips Hue lights.",
+   "description": "A small canvas colour-picker experiment that reads the pixel colour under the cursor and shows its hex value.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -12061,7 +11978,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "Two small Electron desktop utilities scaffolded from the WoW Stat codebase (the package.json and README still carry WoW Stat's name): a hosts-file manager and a todo app. 15 commits, Dec 2016 - Jan 2017, private.",
+   "description": "Two small Electron desktop utilities built from my WoW Stat app: a hosts-file manager and a todo app (Todoitron).",
    "url": null,
    "repos": [
     "knoeone/hosts"
@@ -12104,7 +12021,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "An Ionic 1 / Cordova app named tabitron with a Gulp/Sass build and iOS platform; a personal tab-tracking app idea, no readme.",
+   "description": "Tabitron, an Ionic / Cordova iOS app for keeping track of tabs.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -12145,7 +12062,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "An Ionic 1 / Cordova iOS app built by me as freelance work for MPC in December 2016 (the repo's design folder holds the invoice and NDA), packaged with an Express server and a Gulp/Sass build; 92 commits, private.",
+   "description": "Nova, an Ionic / Cordova iOS app I built as freelance work for MPC in December 2016, with an Express server.",
    "url": null,
    "repos": [
     "knoeone/nova"
@@ -12272,7 +12189,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A Unity (C#) roguelike game prototype; about 260 files of project and assets, no readme.",
+   "description": "A Unity roguelike game prototype.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -12478,7 +12395,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A Unity (C#) RPG prototype in the bear game series (see the beargame design references); about 300 files of project and assets.",
+   "description": "A Unity RPG prototype in my series of bear games.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -12518,7 +12435,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A Unity (C#) action-RPG game prototype; around 900 files of Unity project and assets, no readme.",
+   "description": "Slash RPG, a Unity action-RPG prototype.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -12775,7 +12692,7 @@
    "family": "personal",
    "kind": "site",
    "status": "archived",
-   "description": "A single-page static site for an Adventure Fest 2016 event at adventurefe.st, hand-coded HTML/CSS with Google Fonts and full-screen photo backgrounds of Barcelona, Berlin, Tokyo and Kyoto, published on GitHub Pages; 4 commits.",
+   "description": "A one-page site for the Adventure Fest 2016 event at adventurefe.st, with full-screen photo backgrounds of Barcelona, Berlin, Tokyo and Kyoto.",
    "url": "http://adventurefe.st",
    "repos": [
     "spacedevin/adventurefest"
@@ -12818,7 +12735,7 @@
    "family": "personal",
    "kind": "game",
    "status": "archived",
-   "description": "A Unity (C#) game project, one of a set of bear-themed game prototypes I built in Unity; only the project skeleton and assets survive.",
+   "description": "Bear Brawl, a Unity game in my series of bear-themed game prototypes.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -12859,7 +12776,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "An iOS/iPad app for controlling Philips Hue lights with preset animated colour transitions, built with Cordova (config.xml, platforms, plugins, www) in a private repo; 54 commits from December 2013.",
+   "description": "Colos, an iOS and iPad app for controlling Philips Hue lights with preset animated colour transitions, built with Cordova in 2013.",
    "url": null,
    "repos": [
     "knoeone/colos.io",
@@ -13144,7 +13061,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "Website for A Solitary Mann, a film by Loic Zimmermann (asolitarymann.com): a static AngularJS site with synopsis, trailer, gallery, soundtrack and news pages using angular-carousel, Instafeed and codebird for social feeds, hosted on GitHub Pages; 52 commits, 2015-2016.",
+   "description": "The website for A Solitary Mann, a film by Loic Zimmermann (asolitarymann.com): an AngularJS site with synopsis, trailer, gallery, soundtrack and news pages and live social feeds.",
    "url": "http://asolitarymann.com",
    "repos": [
     "spacedevin/asolitarymann"
@@ -13365,7 +13282,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "Kidadmit, a preschool admissions startup and Agency Enterprise client: I worked on its Django 1.7/Python API with Braintree payments (599 commits) and its AngularJS/gulp front end (762 commits), from 2015.",
+   "description": "Kidadmit, a preschool admissions startup and Agency Enterprise client: I worked on its Django API with Braintree payments and its AngularJS front end, from 2015.",
    "url": null,
    "repos": [
     "kidadmit/api",
@@ -13447,7 +13364,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "A tiny black-background site for DJ WitGi that embeds a Flash mp3 player (player.swf/player.js) with a folder of mp3s, an ArzDev-era freelance build.",
+   "description": "WitGi, a music experiment: a black Flash page with an mp3 player and a playlist of tracks I made myself, up from 2004 to about 2010.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -13488,7 +13405,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "Promo site for Gamma Wray, Loic Zimmermann's documentary about painter William Wray: a static AngularJS single-page site with teaser, trailer, film and story views, hosted on GitHub Pages at gamma-wray.com; 20 commits, 2014-2016.",
+   "description": "The promo site for Gamma Wray, Loic Zimmermann's documentary about the painter William Wray: an AngularJS single-page site with teaser, trailer, film and story views at gamma-wray.com.",
    "url": "http://www.gamma-wray.com/",
    "repos": [
     "spacedevin/gamma-wray"
@@ -13533,7 +13450,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A one-day demo showing how to serve an AngularJS single-page app from GitHub Pages using a 404.html fallback and symlinked routes; 6 commits, May 2016.",
+   "description": "A demo of serving an AngularJS single-page app from GitHub Pages, using a 404.html fallback and symlinked routes.",
    "url": null,
    "repos": [
     "spacedevin/gh-pages-spa"
@@ -13577,7 +13494,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "A social app for giving karma to people nearby ('conversations, not data'): an Ionic/Cordova mobile app with a Node/Express server using Mongoose models for users, karma, conversations, locations and avatars, socket.io and JWT auth. 157 commits from Feb-May 2016 including several Ionic 2 rewrites; private.",
+   "description": "Karma, a social app for giving karma to people nearby ('conversations, not data'): an Ionic/Cordova mobile app with a Node/Express server for users, karma, conversations, locations and avatars, live over socket.io, rebuilt several times on Ionic 2.",
    "url": null,
    "repos": [
     "knoeone/karma"
@@ -13701,45 +13618,6 @@
     "packagist": []
    },
    "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-development-betapet",
-   "title": "Betapet",
-   "family": "personal",
-   "kind": "game",
-   "status": "archived",
-   "description": "A Unity game project (C#) called betapet, worked on from Mar 2015 to Apr 2016 with 2,784 files. Looks like a virtual-pet game experiment; no README.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2015-03-16",
-   "end": "2016-04-23",
-   "lastActivity": "2016-04-23",
-   "attachTo": null,
-   "drivePaths": [
-    "_Development/ios/betapet"
-   ],
-   "files": 2784,
-   "tags": [
-    "unity",
-    "csharp",
-    "game",
-    "experiment"
-   ],
-   "descriptionConfidence": 0.5,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
    "languages": [
     "HTML"
    ],
@@ -13798,7 +13676,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "A four-repo private product from 2012-2013 at droplet.la: a JavaScript desktop/macOS component (droplet), a PHP web backend and API (droplet-web, droplet-api) and a Cordova iOS app (droplet-app). No README survives, so the product's purpose is not documented.",
+   "description": "Droplet (droplet.la, 2012-2013): a macOS desktop component, a PHP web backend and API, and a Cordova iOS app.",
    "url": null,
    "repos": [
     "knoeone/droplet",
@@ -13919,31 +13797,31 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-design-dislexikfilms",
+   "id": "drive-web-dislexik",
    "title": "Dislexik Films",
-   "family": "design",
-   "kind": "design",
+   "family": "personal",
+   "kind": "client",
    "status": "archived",
-   "description": "Flash site design for dislexikfilms.com, an indie film outfit: Photoshop layouts, a Flash intro and custom Flash video players (.fla sources) built by me around 2005-2008. The matching cPanel account (dislexik) hosted the site on ArzHost.",
+   "description": "Dislexikfilms.com (2004), a client site running on my Simple SMS/Gemini-derived PHP portal engine (version 5.1) with pages, themes, admin and a SQL dump.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
-   "start": "2004-12-14",
-   "end": "2008-09-09",
+   "start": "2004-11-03",
+   "end": "2004-11-05",
    "lastActivity": "2016-01-10",
    "attachTo": null,
    "drivePaths": [
-    "_Design/dislexikfilms"
+    "web/dislexik"
    ],
-   "files": 51,
+   "files": 291,
    "tags": [
-    "flash",
-    "photoshop",
-    "film",
-    "client",
-    "arzdev"
+    "php",
+    "mysql",
+    "portal",
+    "client-work",
+    "film"
    ],
-   "descriptionConfidence": 0.75,
+   "descriptionConfidence": 0.7,
    "commits": 0,
    "source": "drive"
   },
@@ -13966,7 +13844,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "A Docker image (Dockerfile, nginx.conf, run.sh) bundling Nginx and PHP 7 with a GitHub pull/deploy hook, used as a base image for my Tipsy-based PHP apps; 32 commits, late 2015.",
+   "description": "A Docker base image bundling Nginx and PHP 7 with a GitHub pull-and-deploy hook, used for my Tipsy-based PHP apps.",
    "url": null,
    "repos": [
     "spacedevin/dockerphish"
@@ -14320,7 +14198,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "A small buildstep/buildpack shim (bin/ scripts) that fixes the PHP mcrypt extension not working on PHP 7 in Heroku-style PHP builds; 9 commits, November 2015.",
+   "description": "A small buildpack shim that fixes the PHP mcrypt extension on PHP 7 in Heroku-style builds.",
    "url": null,
    "repos": [
     "spacedevin/buildstep-php-mcrypt-fix"
@@ -14369,7 +14247,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "A Node webhook service that groups GitHub issue-close events with their closing comments into a single Slack notification, replacing Slack's noisy default GitHub integration; configured via environment variables and deployable to Heroku. 56 commits, 2015.",
+   "description": "A Node webhook service that groups GitHub issue-close events with their closing comments into a single Slack notification, replacing Slack's noisy default GitHub integration; deployable to Heroku.",
    "url": null,
    "repos": [
     "spacedevin/github-to-slack"
@@ -14412,7 +14290,7 @@
    "family": "ae-studio",
    "kind": "app",
    "status": "archived",
-   "description": "Nody, a server provisioning and monitoring service built at Agency Enterprise: PHP 7 on the Tipsy framework using the Linode API, PubNub realtime messaging and a Dokku/Docker deployment (Procfile, DOKKU_SCALE, nginx.conf), with a companion Dockerised agent (nody-agent); 100 commits from Sep 2015.",
+   "description": "Nody, a server provisioning and monitoring service built at Agency Enterprise: PHP 7 on the Tipsy framework with the Linode API, PubNub realtime messaging and Dokku/Docker deployment, plus a Dockerised agent that runs on each server.",
    "url": null,
    "repos": [
     "agencyenterprise/nody"
@@ -14456,7 +14334,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "A tiny Heroku buildpack (bin/ shell scripts) that runs whatever command is in a project's .buildrun file at the end of the build, used to run custom build steps such as writing the git version; 7 commits, 2015.",
+   "description": "A tiny Heroku buildpack that runs the command in a project's .buildrun file at the end of the build, for custom steps such as writing the git version.",
    "url": null,
    "repos": [
     "spacedevin/heroku-buildpack-cmd"
@@ -14498,7 +14376,7 @@
    "family": "freelance",
    "kind": "app",
    "status": "archived",
-   "description": "A 2015 rebuild of Give.mobi on Laravel Lumen 5.1 with Mailgun, alongside the original give-dot-mobi-beta code; 6 commits.",
+   "description": "A 2015 rebuild of Give.mobi on Laravel Lumen with Mailgun.",
    "url": null,
    "repos": [
     "devin-la/give"
@@ -14612,51 +14490,12 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-sites-colaby",
-   "title": "Colaby",
-   "family": "personal",
-   "kind": "app",
-   "status": "archived",
-   "description": "Collaboration web app by me with separate app and main databases (dumps dated 2016), PHP include/www layout and utilities; Luma forked it as colaby-bb for their production tracker. Started around 2012.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2010-12-22",
-   "end": "2010-12-22",
-   "lastActivity": "2014-05-17",
-   "attachTo": null,
-   "drivePaths": [
-    "_Sites/colaby"
-   ],
-   "files": 309,
-   "tags": [
-    "php",
-    "collaboration",
-    "saas",
-    "mysql"
-   ],
-   "descriptionConfidence": 0.6,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
    "id": "drive-web-arzdev",
    "title": "ArzDev",
    "family": "personal",
    "kind": "company",
    "status": "archived",
-   "description": "The arzdev.com site (2004-2005), my freelance PHP/Flash development shop: _NEW is a PHP portal with admin, auth, pages, themes and a Flash gateway; _OLD and arc hold prior versions. 11,195 files including ArzHost graphics.",
+   "description": "arzdev.com (2004-2005), the site of my freelance PHP and Flash development shop: a PHP portal with admin, auth, pages, themes and a Flash gateway.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -14737,7 +14576,7 @@
    "family": "personal",
    "kind": "site",
    "status": "archived",
-   "description": "A private PHP site for regpuppy.com built on my Cana framework with an OAuth directory and Google site verification; 45 commits from 2011 to 2014. No documentation survives, so its purpose (the name suggests a registration or signup service) is unconfirmed.",
+   "description": "regpuppy.com, a PHP site built on my Cana framework with an OAuth directory.",
    "url": "http://regpuppy.com",
    "repos": [
     "knoeone/regpuppy"
@@ -15379,7 +15218,7 @@
    "family": "freelance",
    "kind": "game",
    "status": "archived",
-   "description": "My mobile/web game (\"Help Calvin survive the giant worms\") with an ios folder, a node backend and a www build; 34 local commits from 2012. Later reworked as a WebGL build and a Unity platformer.",
+   "description": "Cluckbutton, my mobile and web game (\"Help Calvin survive the giant worms\") with an iOS build and a Node backend. Later reworked as a WebGL build and a Unity platformer.",
    "url": null,
    "repos": [
     "devin-la/cluckbutton",
@@ -15471,7 +15310,7 @@
    "family": "freelance",
    "kind": "tool",
    "status": "archived",
-   "description": "A node/Express app with Twilio, Sequelize, Passport and socket.io that handles SMS-based customer support conversations in a live web view; 30 commits from Feb 2013, built during the Crunchbutton years.",
+   "description": "Textsupport, a Node/Express app with Twilio, Sequelize, Passport and socket.io that runs SMS customer support conversations in a live web view, built during the Crunchbutton years.",
    "url": null,
    "repos": [
     "devin-la/textsupport"
@@ -15552,7 +15391,7 @@
    "family": "luma",
    "kind": "site",
    "status": "archived",
-   "description": "Lumapictures.com company site built and maintained by me in PHP with content, cron, uploads and a 2011 database dump; README notes storage/stills image dirs and a pymel tools folder. 2009-2012.",
+   "description": "The lumapictures.com company site, which I built and maintained in PHP from 2009 to 2012, with a stills library and pipeline tools.",
    "url": null,
    "repos": [
     "lumapictures/luma-web"
@@ -15633,7 +15472,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "HTML5 canvas game built on the ImpactJS engine with the Weltmeister level editor and Faye for messaging, bundled with a tiny Windows web server. Appears to be an experiment rather than a released game.",
+   "description": "An HTML5 canvas game experiment on the ImpactJS engine, with levels built in the Weltmeister editor and Faye messaging.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -15672,7 +15511,7 @@
    "family": "freelance",
    "kind": "site",
    "status": "archived",
-   "description": "Cana-engine PHP crowdfunding site (devin-la/crowdfund) with a July 2012 database dump; likely paired with the SmartCrowding design.",
+   "description": "A crowdfunding site in PHP on my Cana engine, from 2012.",
    "url": null,
    "repos": [
     "devin-la/crowdfund"
@@ -15835,7 +15674,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "A macOS Dashboard widget (iSuck.wdgt) built for the isuck project; three commits covering an initial build plus URL and SSL fixes.",
+   "description": "A macOS Dashboard widget for the isuck project.",
    "url": null,
    "repos": [
     "knoeone/isuck-widget"
@@ -15995,7 +15834,7 @@
    "family": "personal",
    "kind": "library",
    "status": "archived",
-   "description": "JQuery plugin that persists an overflow element's scrollLeft/scrollTop in cookies so the position survives page loads, with optional snap-to-item and padding options. MIT/GPLv2.",
+   "description": "A jQuery plugin that remembers an overflow element's scroll position in cookies across page loads, with optional snap-to-item and padding. MIT/GPLv2.",
    "url": null,
    "repos": [
     "spacedevin/jquery-storescrolloffset"
@@ -16591,7 +16430,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "A root-level PHP script that imports cPanel account backups onto a plain LAMP server without cPanel: creates users and groups, Apache vhost files, log directories and MySQL databases and users, and moves the home directory. Written in August 2011 while migrating hosting accounts off cPanel.",
+   "description": "A PHP script that imports cPanel account backups onto a plain LAMP server without cPanel: it creates users and groups, Apache vhosts, log directories and MySQL databases and users, and moves the home directory. Written in 2011 while moving hosting accounts off cPanel.",
    "url": "http://devin.la/",
    "repos": [
     "spacedevin/cpanel-import"
@@ -16634,7 +16473,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "Web app at outapp.co built on my Caffeine engine (authored as devins@luma-pictures.com), with an app/include/www layout and a matching PhoneGap iOS wrapper with push certificates. Purpose beyond the name is not documented.",
+   "description": "Out (outapp.co), a web app on my Caffeine engine with a PhoneGap iOS wrapper and push notifications.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -16880,7 +16719,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "Cocoa/Core Data document-based Mac port of FriendBot with login and preferences XIBs and service icons for MySpace, Facebook, Flickr, Yelp and YouTube, suggesting a multi-network automation client. Early Xcode prototype, likely 2008-2010.",
+   "description": "A Cocoa / Core Data Mac port of FriendBot with login and preferences windows and support for MySpace, Facebook, Flickr, Yelp and YouTube.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -17348,7 +17187,7 @@
    "family": "personal",
    "kind": "personal",
    "status": "archived",
-   "description": "CPanel backup of arzynik.com, my personal domain (with a phone subdomain), 2006-2009.",
+   "description": "arzynik.com, my personal domain from 2006 to 2009, with a phone subdomain.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -17385,7 +17224,7 @@
    "family": "personal",
    "kind": "site",
    "status": "archived",
-   "description": "CPanel backup of osfilemanager.com (site database), the product site for my Libra/osFileManager PHP file manager, 2008-2009.",
+   "description": "osfilemanager.com, the product site for my Libra / osFileManager PHP file manager, 2008-2009.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -17700,7 +17539,7 @@
    "family": "design",
    "kind": "client",
    "status": "archived",
-   "description": "Flash site source (6833.fla and numbered SWF revisions) and older files for vampyredork.com, a client site hosted on ArzHost, 2004-2005.",
+   "description": "The Flash site for vampyredork.com, a client site hosted on ArzHost, 2004-2005.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -17758,46 +17597,6 @@
     "branding"
    ],
    "descriptionConfidence": 0.85,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "id": "drive-web-arzhost",
-   "title": "ArzHost",
-   "family": "personal",
-   "kind": "hosting",
-   "status": "archived",
-   "description": "Source of arzhost.com, my shared web hosting company (2004, 2007 and 2008 site versions plus the xhost MySQL dump): PHP signup, hosting plan pages, cPanel/WHM marketing and support docs.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2003-08-26",
-   "end": "2008-10-01",
-   "lastActivity": "2008-10-01",
-   "attachTo": null,
-   "drivePaths": [
-    "web/ArzHost"
-   ],
-   "files": 2038,
-   "tags": [
-    "php",
-    "mysql",
-    "hosting",
-    "cpanel",
-    "company"
-   ],
-   "descriptionConfidence": 0.9,
    "commits": 0,
    "source": "drive"
   },
@@ -17929,52 +17728,12 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-web-regpuppy",
-   "title": "RegPuppy",
-   "family": "personal",
-   "kind": "app",
-   "status": "archived",
-   "description": "Source of regpuppy.com (regpup.com), my 2006-2007 domain registration site built on my own PHP framework: accounts, cart, domains, alerts, articles, banners, events and a full template system with GD-rendered font themes.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2006-05-31",
-   "end": "2007-12-13",
-   "lastActivity": "2007-12-13",
-   "attachTo": null,
-   "drivePaths": [
-    "web/regpuppy"
-   ],
-   "files": 614,
-   "tags": [
-    "php",
-    "mysql",
-    "domains",
-    "ecommerce",
-    "registrar"
-   ],
-   "descriptionConfidence": 0.75,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
    "id": "drive-cpanel-lux",
    "title": "Lux Aeternia",
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "CPanel backup for luxaeternia.com with forums, admin and a custom CMS database; a gaming community site I hosted and built out in 2007.",
+   "description": "luxaeternia.com, a gaming community site with forums, an admin area and a custom CMS that I built and hosted in 2007.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -18002,7 +17761,7 @@
    "family": "career",
    "kind": "work",
    "status": "archived",
-   "description": "Web Application Systems Engineer",
+   "description": "Software Engineer",
    "url": null,
    "repos": [],
    "packages": {},
@@ -18191,7 +17950,7 @@
    "family": "design",
    "kind": "experiment",
    "status": "archived",
-   "description": "A Flash/ActionScript experiment (SOAP header fix and a 'cheat' movie) from July 2006, probably a Flash front end for FriendBot.",
+   "description": "FriendStorm, a 2006 Flash / ActionScript front end for FriendBot.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -18446,7 +18205,7 @@
    "family": "design",
    "kind": "client",
    "status": "archived",
-   "description": "My working folder from Simple Star (photoshow.net), 2005-2006: PhotoShow CN builds (PSCN 1.4-1.7), a 1.6 release, header art and a simplestar.com landing site with CVS. 16,167 files.",
+   "description": "My work at Simple Star (photoshow.net), 2005-2006: PhotoShow CN builds 1.4 to 1.7, header art and the simplestar.com landing site.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -18725,7 +18484,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "A 2005 PHP/MySQL online music store and label catalog (artists, albums, genres, labels, tracks, cart, download and an embedded player) with a full admin backend for approving artists, tracks and news. Built by me as ArzDev freelance work; the site and admin source survive.",
+   "description": "GrooveGate, a 2005 PHP/MySQL online music store and label catalog (artists, albums, genres, labels, tracks, cart, downloads and an embedded player) with an admin backend for approving artists, tracks and news. Built as ArzDev freelance work.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -18842,7 +18601,7 @@
    "family": "personal",
    "kind": "experiment",
    "status": "archived",
-   "description": "A tiny Visual Basic 6 project from October 2005, apparently the first prototype of the MySpace friend bot before it moved to .NET.",
+   "description": "A small Visual Basic 6 project from October 2005, the first prototype of the MySpace friend bot before it moved to .NET.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -19179,7 +18938,7 @@
    "family": "personal",
    "kind": "framework",
    "status": "archived",
-   "description": "RawCMS (2005), my modular PHP content management system with admin, modules, templates, language packs, rich-text editing and an installer; several revisions (_new, new, old, real, arc). 2,748 files.",
+   "description": "RawCMS (2005), my modular PHP content management system with admin, modules, templates, language packs, rich-text editing and an installer.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -19336,7 +19095,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "Easy Web Mailer (2003-2005), a PHP+MySQL bulk mailing tool by me with attachments, send-interval throttling and language files; this copy was configured for the RadioRadio database.",
+   "description": "Easy Web Mailer (2003-2005), my PHP and MySQL bulk mailing tool with attachments, send-interval throttling and language files, set up for the RadioRadio mailing list.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -19688,7 +19447,7 @@
    "family": "personal",
    "kind": "app",
    "status": "archived",
-   "description": "DinoResume (2005), a template- and class-based online resume builder by me: users enter details, pick an HTML tpl template and generate a resume; PHP with language files, templates and user panel.",
+   "description": "DinoResume (2005), my online resume builder: users enter their details, pick an HTML template and generate a resume, with language files and a user panel, in PHP.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -19767,7 +19526,7 @@
    "family": "personal",
    "kind": "site",
    "status": "archived",
-   "description": "Arzbeta.com, my donation-supported backend and free-services hub (2003-2005) that hosted my side projects: apez, arzenc, chat, dino, eltoro, gemini, groovegate, hydrus, gallery, cards and more. PHP with a shared content.php wrapper; 9,469 files.",
+   "description": "Arzbeta.com (2003-2005), my donation-supported hub of free services that hosted my side projects: apez, arzenc, chat, dino, eltoro, gemini, groovegate, hydrus, gallery, cards and more.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -19885,11 +19644,11 @@
    "family": "personal",
    "kind": "hosting",
    "status": "archived",
-   "description": "ArzHost (arzhost.com), my cPanel-based web hosting business (2004-2005): the PHP marketing site with plans and signup, plus the hosted client sites it served (dislexikfilms.com, my-sms.net, omish.org, qlint.com, superfriends.biz, tdusgaming.com, toujoursphotography.com, vampyredork.com and others). 9,660 files.",
+   "description": "ArzHost (arzhost.com), my cPanel web hosting business from 2004 to 2005: the PHP marketing site with plans and signup, and the client sites it hosted, including dislexikfilms.com, my-sms.net, omish.org, qlint.com, superfriends.biz, tdusgaming.com, toujoursphotography.com and vampyredork.com.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
-   "start": "2004-07-31",
+   "start": "2003-08-26",
    "end": "2005-06-12",
    "lastActivity": "2005-06-12",
    "attachTo": null,
@@ -20042,7 +19801,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "Radioradio.us, the indie music label and MP3 store site I built at Owl Technology (2004-2005, with a 2009 revision): PHP with music upload (addmusic, ftpup, getid3), checkout, member and contact pages, replacing an earlier GoLive 'coming soon' site. 16,101 files across two copies.",
+   "description": "radioradio.us, the indie music label and MP3 store I built at Owl Technology (2004-2005, revised in 2009): PHP with music uploads, ID3 tagging, checkout, members and contact pages.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -20123,7 +19882,7 @@
    "family": "personal",
    "kind": "client",
    "status": "archived",
-   "description": "A March 2005 client job: PHP+MySQL integration with admin panel for a Silver Lake site, delivered with README and encoded source. 616 files.",
+   "description": "A 2005 client job: a PHP and MySQL integration with an admin panel for a Silver Lake site.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -20162,7 +19921,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "A PHP+MySQL Usenet/NNTP group downloader and viewer I wrote in March 2005: imports posts into a database and displays them; README plus encoded source.",
+   "description": "A PHP and MySQL Usenet / NNTP group downloader I wrote in 2005 that imports posts into a database and displays them.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -20315,46 +20074,6 @@
    "releases": 0,
    "majors": 0,
    "latestRelease": null,
-   "id": "drive-web-dislexik",
-   "title": "Dislexik Films",
-   "family": "personal",
-   "kind": "client",
-   "status": "archived",
-   "description": "Dislexikfilms.com (2004), a client site running on my Simple SMS/Gemini-derived PHP portal engine (version 5.1) with pages, themes, admin and a SQL dump.",
-   "url": null,
-   "repos": [],
-   "privateRepos": 0,
-   "start": "2004-11-03",
-   "end": "2004-11-05",
-   "lastActivity": "2004-11-05",
-   "attachTo": null,
-   "drivePaths": [
-    "web/dislexik"
-   ],
-   "files": 291,
-   "tags": [
-    "php",
-    "mysql",
-    "portal",
-    "client-work",
-    "film"
-   ],
-   "descriptionConfidence": 0.7,
-   "commits": 0,
-   "source": "drive"
-  },
-  {
-   "packages": {
-    "npm": [],
-    "cargo": [],
-    "packagist": []
-   },
-   "stars": 0,
-   "languages": [],
-   "items": [],
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
    "id": "drive-web-the-gemini-portal",
    "title": "The Gemini Portal",
    "family": "personal",
@@ -20362,9 +20081,11 @@
    "status": "archived",
    "description": "The Gemini Portal 3.6 (2004), my PHP+MySQL content management system with users, links, downloads, articles, news, forums, gallery and its own ArzFS database file system; free for non-commercial use with $250 licensed versions sold via arzynik.com.",
    "url": null,
-   "repos": [],
+   "repos": [
+    "spacedevin/gemini-portal"
+   ],
    "privateRepos": 0,
-   "start": "2004-03-05",
+   "start": "2004-02-15",
    "end": "2004-10-17",
    "lastActivity": "2004-10-17",
    "attachTo": null,
@@ -20520,7 +20241,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "Hydrus Stat-Track Lite 1.0 (2004), a PHP+MySQL hit tracker by me that logs IP, URL, referrer, OS and browser via an image tag; released as free software with a README.",
+   "description": "Hydrus Stat-Track Lite (2004), my free PHP and MySQL hit tracker that logs IP, URL, referrer, OS and browser through an image tag.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -20639,7 +20360,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "A web-based IRC client for arzynik.biz (2003-2004) built around the PJIRC Java applet with custom language files and a noob.php landing page.",
+   "description": "A web-based IRC client for arzynik.biz (2003-2004), built around the PJIRC Java applet with custom language files.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -20911,7 +20632,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "PHP Source Viewer v1.0-1.4 (February 2004), a small script by me for displaying syntax-highlighted PHP source on a web page; five release zips survive.",
+   "description": "PHP Source Viewer (2004), a small script of mine for showing syntax-highlighted PHP source on a web page, released in versions 1.0 to 1.4.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -20950,7 +20671,7 @@
    "family": "personal",
    "kind": "tool",
    "status": "archived",
-   "description": "Crux Gallery v1.32 (2004), my PHP+MySQL image gallery that reads server directories and serves on-the-fly thumbnails and multiple resolutions without storing extra files; includes an admin panel and README. Released as free software.",
+   "description": "Crux Gallery (2004), my free PHP and MySQL image gallery that reads server directories and serves thumbnails and multiple resolutions on the fly without storing extra files, with an admin panel.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -21167,7 +20888,7 @@
    "family": "personal",
    "kind": "site",
    "status": "archived",
-   "description": "A Dragon Ball Z fan site I built on Tripod as a teenager; static HTML with a last-updated date of November 2001. 243 files survive.",
+   "description": "A Dragon Ball Z fan site I built on Tripod as a teenager, last updated in 2001.",
    "url": null,
    "repos": [],
    "privateRepos": 0,
@@ -21740,7 +21461,7 @@
    "url": null
   },
   {
-   "projectId": "drive-web-arzhost",
+   "projectId": "drive-web-arzhosted",
    "repo": null,
    "type": "created",
    "tag": null,
@@ -22017,6 +21738,19 @@
    "url": null
   },
   {
+   "projectId": "drive-web-the-gemini-portal",
+   "repo": "spacedevin/gemini-portal",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2004-02-15",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": null,
+   "url": null
+  },
+  {
    "projectId": "drive-web-php-encrypter-decrypter",
    "repo": null,
    "type": "created",
@@ -22066,6 +21800,19 @@
    "major": false,
    "count": 1,
    "summary": "License (4 files on the drive, dated from path years)",
+   "url": null
+  },
+  {
+   "projectId": "drive-web-the-gemini-portal",
+   "repo": "spacedevin/gemini-portal",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2004-02-23",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "gemini-portal started (creator, 2 commits)",
    "url": null
   },
   {
@@ -22572,7 +22319,7 @@
    "url": null
   },
   {
-   "projectId": "drive-design-dislexikfilms",
+   "projectId": "drive-web-dislexik",
    "repo": null,
    "type": "created",
    "tag": null,
@@ -22659,12 +22406,12 @@
    "repo": null,
    "type": "work",
    "tag": null,
-   "name": "Web Application Systems Engineer",
+   "name": "Software Engineer",
    "date": "2005-03-01",
    "prerelease": false,
    "major": true,
    "count": 1,
-   "summary": "Web Application Systems Engineer at Owl Technology (March 2005 till January 2007)",
+   "summary": "Software Engineer at Owl Technology (March 2005 till January 2007)",
    "url": "/me/"
   },
   {
@@ -23176,19 +22923,6 @@
    "url": null
   },
   {
-   "projectId": "drive-design-dislexikfilms",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2005-07-28",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "dislexikfilms (51 files on the drive)",
-   "url": null
-  },
-  {
    "projectId": "drive-design-okami",
    "repo": null,
    "type": "created",
@@ -23269,19 +23003,6 @@
     "photography",
     "php"
    ]
-  },
-  {
-   "projectId": "drive-web-arzhost",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2005-08-18",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "ArzHost (2038 files on the drive, dated from path years)",
-   "url": null
   },
   {
    "projectId": "drive-web-ultimamusic",
@@ -24085,23 +23806,6 @@
    "url": "https://web.archive.org/web/20060403/http://thelata.com/"
   },
   {
-   "projectId": "legacy-portfolio",
-   "repo": null,
-   "type": "project",
-   "tag": null,
-   "name": "Ben & Katie",
-   "date": "2006-04-06",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "/portfolio/ben-katie/",
-   "tags": [
-    "php",
-    "wedding"
-   ]
-  },
-  {
    "projectId": "drive-design-whoiskeep-com",
    "repo": null,
    "type": "created",
@@ -24190,19 +23894,6 @@
    "major": false,
    "count": 1,
    "summary": "thelata last touched",
-   "url": null
-  },
-  {
-   "projectId": "drive-web-regpuppy",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2006-05-31",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "regpuppy (614 files on the drive, dated from path years)",
    "url": null
   },
   {
@@ -24887,19 +24578,6 @@
    "url": "https://web.archive.org/web/20071012/http://wow-stat.net/"
   },
   {
-   "projectId": "drive-web-regpuppy",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2007-12-13",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "regpuppy last touched",
-   "url": null
-  },
-  {
    "projectId": "drive-cpanel-ben",
    "repo": null,
    "type": "created",
@@ -25017,19 +24695,6 @@
    "url": null
   },
   {
-   "projectId": "drive-design-dislexikfilms",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2008-09-09",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "dislexikfilms last touched",
-   "url": null
-  },
-  {
    "projectId": "drive-cpanel-tightftp",
    "repo": null,
    "type": "archived",
@@ -25073,19 +24738,6 @@
     "design",
     "hosting"
    ]
-  },
-  {
-   "projectId": "drive-web-arzhost",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2008-10-01",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "ArzHost last touched",
-   "url": null
   },
   {
    "projectId": "legacy-portfolio",
@@ -26471,20 +26123,7 @@
    "url": null
   },
   {
-   "projectId": "devin",
-   "repo": "spacedevin/devin",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2010-12-23",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "devin started (creator, 226 commits)",
-   "url": null
-  },
-  {
-   "projectId": "devin",
+   "projectId": "devin-la",
    "repo": "devin-la/devin",
    "type": "created",
    "tag": null,
@@ -26494,6 +26133,19 @@
    "major": false,
    "count": 1,
    "summary": "devin local history starts (226 commits on the drive)",
+   "url": null
+  },
+  {
+   "projectId": "devin-la",
+   "repo": "spacedevin/devin",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2010-12-23",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "devin started (creator, 226 commits)",
    "url": null
   },
   {
@@ -26571,7 +26223,7 @@
    ]
   },
   {
-   "projectId": "devin",
+   "projectId": "devin-la",
    "repo": null,
    "type": "created",
    "tag": null,
@@ -28843,7 +28495,7 @@
    "summary": null,
    "url": "/drink/garden-smash/",
    "tags": [
-    "burbon",
+    "bourbon",
     "whiskey",
     "mint",
     "smash"
@@ -30172,19 +29824,6 @@
    "url": null
   },
   {
-   "projectId": "drive-development-betapet",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2015-03-16",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "betapet (2784 files on the drive)",
-   "url": null
-  },
-  {
    "projectId": "tipsy",
    "repo": null,
    "type": "created",
@@ -30237,7 +29876,7 @@
    "url": null
   },
   {
-   "projectId": "devin",
+   "projectId": "devin-la",
    "repo": null,
    "type": "created",
    "tag": null,
@@ -30250,7 +29889,7 @@
    "url": null
   },
   {
-   "projectId": "devin",
+   "projectId": "devin-la",
    "repo": null,
    "type": "created",
    "tag": null,
@@ -30260,6 +29899,19 @@
    "major": false,
    "count": 1,
    "summary": "null local history starts (8 commits on the drive)",
+   "url": null
+  },
+  {
+   "projectId": "devin-la",
+   "repo": "spacedevin/devin-node-test",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2015-05-22",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "devin-node-test started (creator, 9 commits)",
    "url": null
   },
   {
@@ -32201,7 +31853,7 @@
    "url": null
   },
   {
-   "projectId": "drive-design-dislexikfilms",
+   "projectId": "drive-web-dislexik",
    "repo": null,
    "type": "archived",
    "tag": null,
@@ -32640,19 +32292,6 @@
    "major": false,
    "count": 1,
    "summary": "20x20 started (3 commits)",
-   "url": null
-  },
-  {
-   "projectId": "drive-development-betapet",
-   "repo": null,
-   "type": "archived",
-   "tag": null,
-   "name": null,
-   "date": "2016-04-23",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "betapet last touched",
    "url": null
   },
   {
@@ -34726,7 +34365,7 @@
    "url": "https://github.com/crunchbutton/crunchbutton-landing"
   },
   {
-   "projectId": "devin",
+   "projectId": "devin-la",
    "repo": null,
    "type": "created",
    "tag": null,
@@ -34763,25 +34402,6 @@
    "count": 1,
    "summary": "dontcomeknocking started (2 commits)",
    "url": null
-  },
-  {
-   "projectId": "legacy-portfolio",
-   "repo": null,
-   "type": "project",
-   "tag": null,
-   "name": "Ionic Video Chat 2",
-   "date": "2017-05-10",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "/portfolio/ionic-video-chat-2/",
-   "tags": [
-    "store",
-    "unity",
-    "csharp",
-    "game"
-   ]
   },
   {
    "projectId": "dontcomeknocking",
@@ -36220,7 +35840,7 @@
    "url": null
   },
   {
-   "projectId": "devin",
+   "projectId": "devin-la",
    "repo": null,
    "type": "archived",
    "tag": null,
@@ -37384,32 +37004,6 @@
    "url": null
   },
   {
-   "projectId": "colaby-fauna",
-   "repo": "spacedevin/colaby-fauna",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2021-04-02",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "colaby-fauna started (creator, 8 commits)",
-   "url": null
-  },
-  {
-   "projectId": "colaby-fauna",
-   "repo": "arzynik/colaby-fauna",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2021-04-02",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "colaby-fauna local history starts (8 commits on the drive)",
-   "url": null
-  },
-  {
    "projectId": "darkmodefirst-com",
    "repo": "spacedevin/darkmodefirst.com",
    "type": "created",
@@ -37433,6 +37027,32 @@
    "major": false,
    "count": 1,
    "summary": "darkmodefirst.com local history starts (9 commits on the drive)",
+   "url": null
+  },
+  {
+   "projectId": "drive-sites-colaby",
+   "repo": "arzynik/colaby-fauna",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2021-04-02",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "colaby-fauna local history starts (8 commits on the drive)",
+   "url": null
+  },
+  {
+   "projectId": "drive-sites-colaby",
+   "repo": "spacedevin/colaby-fauna",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2021-04-02",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "colaby-fauna started (creator, 8 commits)",
    "url": null
   },
   {
@@ -37922,6 +37542,19 @@
    "url": null
   },
   {
+   "projectId": "drive-agencyenterprise-grats",
+   "repo": "spacedevin/gratz-archive",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2022-04-01",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "gratz-archive started (creator, 17 commits)",
+   "url": null
+  },
+  {
    "projectId": "moonshyne",
    "repo": null,
    "type": "archived",
@@ -38221,7 +37854,7 @@
    "url": null
   },
   {
-   "projectId": "gratz",
+   "projectId": "drive-agencyenterprise-grats",
    "repo": "spacedevin/gratz-next",
    "type": "created",
    "tag": null,
@@ -38231,6 +37864,19 @@
    "major": false,
    "count": 1,
    "summary": "gratz-next started (creator, 4 commits)",
+   "url": null
+  },
+  {
+   "projectId": "drive-agencyenterprise-grats",
+   "repo": "spacedevin/gratz-next-archive",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2023-02-01",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "gratz-next-archive started (creator, 4 commits)",
    "url": null
   },
   {
@@ -38325,7 +37971,7 @@
    "url": null
   },
   {
-   "projectId": "drive-elioarmato-sunnyswap",
+   "projectId": "sunnyswap",
    "repo": "elioarmato/sunnyswap",
    "type": "created",
    "tag": null,
@@ -38882,19 +38528,6 @@
    "count": 1,
    "summary": "will started (16 commits)",
    "url": null
-  },
-  {
-   "projectId": "lattish",
-   "repo": null,
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2024-01-01",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "lattish.com first captured by the Wayback Machine as \"LATTISH FAMILY HOME PAGE\"",
-   "url": "https://web.archive.org/web/20240101/http://lattish.com/"
   },
   {
    "projectId": "soundsetr",
@@ -50932,6 +50565,19 @@
    ],
    "summary": "agents: no regex literals in orchestration skills (native backend) (#47) (f03e965)",
    "url": "https://github.com/hyperyai/hypery-sdk/releases/tag/v3.1.1"
+  },
+  {
+   "projectId": "tish",
+   "repo": "tishlang/tish-ide-panels",
+   "type": "release",
+   "tag": "v2.0.1",
+   "name": null,
+   "date": "2026-11-03",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "fix(highlight): don't reference undefined in highlightToHtml (#2) (187141f)",
+   "url": "https://github.com/tishlang/tish-ide-panels/releases/tag/v2.0.1"
   }
  ],
  "lines": {

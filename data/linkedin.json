@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-02T20:22:58Z",
+ "generatedAt": "2026-11-03T03:29:42Z",
  "profile": "https://www.linkedin.com/in/spacedevin/",
  "positions": [
   {
@@ -35,7 +35,7 @@
   },
   {
    "id": "3046511809",
-   "title": "Founder & Head of Product",
+   "title": "Founder & Head of Engineering",
    "company": "Dune IDE",
    "type": null,
    "start": "2026-04-01",
@@ -98,7 +98,7 @@
    "end": null,
    "location": "Hybrid",
    "description": [
-    "Tshirts and hoodies don't design themselves you know."
+    "T-shirts and hoodies don't design themselves, you know."
    ]
   },
   {
@@ -110,10 +110,10 @@
    "end": "2023-09-01",
    "location": null,
    "description": [
-    "Regularly engage in super conversations, conferences & retreats, to discover and impliment new technologies and strategies to improve our products and systems.",
-    "Lead our efforts of internal peer to peer rewards, getgratz.com. Design and drop 8 new rewards every month since launching in 2021 with over 85% monthly employee engagement.",
-    "Participate in company hackathons delivering great projects on a tight timeline winning awards several years in a row. Co-won a lobser in a bottle of booze once. It did not end well.",
-    "Chamption new tech, PoC to leads, build and mentor the teams that use it. Support the team and product throught its lifecycle as it grows and evolves. Cry when the product is taken over by the clients new team."
+    "Regularly engage in super conversations, conferences & retreats, to discover and implement new technologies and strategies to improve our products and systems.",
+    "Lead our efforts of internal peer-to-peer rewards, getgratz.com. Design and drop 8 new rewards every month since launching in 2021 with over 85% monthly employee engagement.",
+    "Participate in company hackathons delivering great projects on a tight timeline winning awards several years in a row. Co-won a lobster in a bottle of booze once. It did not end well.",
+    "Champion new tech, PoC to leads, build and mentor the teams that use it. Support the team and product throughout its lifecycle as it grows and evolves. Cry when the product is taken over by the client's new team."
    ]
   },
   {
@@ -128,7 +128,7 @@
     "PoC and stress test client ideas & requirements to rapidly iterate with full platform architecture.",
     "Create & manage internal projects, tools, and skunkworks ideas. Develop full stack products, navigate goals & setbacks, manage business strategies & expectations. Create designs & UX for some of our greatest apps and websites.",
     "Architect and design the company website and oversee some of its changes and evolution as the company evolves; and it has evolved.",
-    "Champion UI/UX initiatives across our spectrum of projects so that end users didnt have to push the \"I dont know what this is\" button."
+    "Champion UI/UX initiatives across our spectrum of projects so that end users didn't have to push the \"I don't know what this is\" button."
    ]
   },
   {
@@ -142,7 +142,7 @@
    "description": [
     "Co-founder and passionate tech lead actively contributing to company success and growth from 4 founding employees to over 150 by 2022.",
     "Stand at the corner flipping a sign that says \"Fractional CTO for hire.\"",
-    "Build and manage dev teams to create the best version of clients visions. Work with clients to create project scope, estimates, roadmaps, sprints, and deliverables. Lead and participate in standups, acceptance meetings, account management meetings, dev discussions, and design/ux discussions.",
+    "Build and manage dev teams to create the best version of clients' visions. Work with clients to create project scope, estimates, roadmaps, sprints, and deliverables. Lead and participate in standups, acceptance meetings, account management meetings, dev discussions, and design/UX discussions.",
     "Work with clients with diverse backgrounds across many industries including healthcare, blockchain, tech, finance, wellness, business management, cannabis, fashion, entertainment, education and media."
    ]
   },
@@ -173,7 +173,7 @@
    "end": "2016-02-01",
    "location": "Marina del Rey, Los Angeles, CA",
    "description": [
-    "Co-founder of a Los Angeles based product team focused on simplifying the online food ordering experience. Joined the startup incubator BetaSpring and had our fully working prototype working the first day, and was profitable from day one, long before uber eats.",
+    "Co-founder of a Los Angeles-based product team focused on simplifying the online food ordering experience. Joined the startup incubator BetaSpring with a fully working prototype on the first day, and was profitable from day one, long before Uber Eats.",
     "Created designs and product roadmap to leadership spec. Developed a PHP + MySQL backend and a responsive AngularJS web frontend with MySQL geospatial queries. Launched two separate apps for customers and drivers built on top of a PhoneGap stack. Built a robust admin system for customer service, restaurants, drivers, and management to track orders in real time, schedule, run payroll, and get restaurants paid."
    ]
   },
@@ -198,7 +198,7 @@
    "end": "2012-08-01",
    "location": "Los Angeles Metropolitan Area",
    "description": [
-    "Created a customizable suite of VFX internal project and resource management tools used by virtually every member of the company and more. Ported hundreds of existing internal tools to a single PHP MVC framework using the existing MySQL database. Built a real time asset and resource scheduler using mootools. Created the front facing company web site. Created a custom ticket integrated with Redmine. Created payroll management with Administaff payroll integration. Built external tools for client and internal deliveries and engagement. Won the company wide mustache march contest."
+    "Created a customizable suite of VFX internal project and resource management tools used by virtually every member of the company and more. Ported hundreds of existing internal tools to a single PHP MVC framework using the existing MySQL database. Built a real-time asset and resource scheduler using MooTools. Created the front-facing company website. Created a custom ticket system integrated with Redmine. Created payroll management with Administaff payroll integration. Built external tools for client and internal deliveries and engagement. Won the company-wide Mustache March contest."
    ]
   },
   {
@@ -210,7 +210,7 @@
    "end": "2009-09-01",
    "location": "Irvine, CA",
    "description": [
-    "Worked on backend architecture to client spec and coding standards using PHP, Zend Framework and Magento. Built a payment management backoffice for the Archdiocese of Chicago. Created sleek front experiences using mootools and jQuery."
+    "Worked on backend architecture to client spec and coding standards using PHP, Zend Framework and Magento. Built a payment management back office for the Archdiocese of Chicago. Created sleek front-end experiences using MooTools and jQuery."
    ]
   },
   {
@@ -223,8 +223,8 @@
    "location": "Remote",
    "description": [
     "Founded and led a product focused tech company to unlock and amplify the potential of social media. Built the first sellable version in Visual Basic and sold it on eBay. Quickly realizing its potential, hired several developers to build out a whole suite of products for MySpace in C# for both Windows and Mac.",
-    "I primarily focused my time on building, marketing and selling a tiered suite of software that had friend request accepting, bulk messages, event notifications, friend finding, etc. This included a remote licensing system which allowed labels to purchase a license per account, shifting sales to B2B, making it much easier on me. And to make it even easier, I created a scalable affiliate & reseller platform with built in analytics, payroll dashboards, and customizable hosted ecommerce stores that only sold our products.",
-    "With more growth I negotiated reseller agreements with competitors and partners to maintain our industry position. Created an aggressive set of Google Ads campaigns. Built a PayPal clone payment platform from scratch to support FriendBot, partners and competitors. Created our largest team, the customer support team. Maintained profitability from day one and a multimillion dollar revenue on year one."
+    "I primarily focused my time on building, marketing and selling a tiered suite of software that had friend request accepting, bulk messages, event notifications, friend finding, etc. This included a remote licensing system which allowed labels to purchase a license per account, shifting sales to B2B, making it much easier on me. And to make it even easier, I created a scalable affiliate & reseller platform with built-in analytics, payroll dashboards, and customizable hosted ecommerce stores that only sold our products.",
+    "With more growth I negotiated reseller agreements with competitors and partners to maintain our industry position. Created an aggressive set of Google Ads campaigns. Built a PayPal clone payment platform from scratch to support FriendBot, partners and competitors. Created our largest team, the customer support team. Maintained profitability from day one and a multimillion-dollar revenue in year one."
    ]
   },
   {
@@ -248,7 +248,7 @@
    "end": "2006-05-01",
    "location": "San Francisco Bay Area",
    "description": [
-    "Created user facing tools for users to view and manage their photos online at photoshow.net. Built smarty templates to design spec for use on our PHP/MySQL as well as developing and integrating multi-lingual localization functionality and implementation into a PHP/Java backend. Created multiple microsites for both Wallgreens and Flickr integrations."
+    "Created user-facing tools for users to view and manage their photos online at photoshow.net. Built Smarty templates to design spec for use on our PHP/MySQL stack, as well as developing and integrating multilingual localization functionality into a PHP/Java backend. Created multiple microsites for both Walgreens and Flickr integrations."
    ]
   },
   {
@@ -260,7 +260,7 @@
    "end": "2005-10-01",
    "location": null,
    "description": [
-    "Develop and manage innovative, dynamic content management system ideas utilizing mainly PHP, MySQL, and DHTML. Create and develop architecturally sound new ideas for the dynamic web content industry with built-in advanced SEO strategic systems. All systems designed to be platform independent on FreeBSD and RedHat Enterprise 3."
+    "Developed and managed innovative, dynamic content management system ideas utilizing mainly PHP, MySQL, and DHTML. Created and developed architecturally sound new ideas for the dynamic web content industry with built-in advanced SEO strategic systems. All systems designed to be platform independent on FreeBSD and Red Hat Enterprise Linux 3."
    ]
   },
   {
@@ -272,7 +272,7 @@
    "end": "2005-02-01",
    "location": "Canada",
    "description": [
-    "Creation of online multiplayer environments with the use of MS VC, mSQL, Bryce 3D, MilkDrop, and PhotoShop. Developed server-client connection classes, server environment, multiplayer engine, and client side world maps for Windows, Mac, and Linux. Managed team responsibilities and day to day activities."
+    "Creation of online multiplayer environments with the use of MS VC, mSQL, Bryce 3D, MilkDrop, and Photoshop. Developed server-client connection classes, server environment, multiplayer engine, and client-side world maps for Windows, Mac, and Linux. Managed team responsibilities and day-to-day activities."
    ]
   },
   {
@@ -284,7 +284,7 @@
    "end": "2005-01-01",
    "location": "Sandy, UT",
    "description": [
-    "Built interactive websites using Flash MX, ActionScript and Javascript. Created backends using PHP to Flash remoting, ColdFusion and MySQL. Work with clients and leadership to develop products and websites to spec and on time. Participate in product design and technical architecture meetings."
+    "Built interactive websites using Flash MX, ActionScript and JavaScript. Created backends using PHP to Flash remoting, ColdFusion and MySQL. Worked with clients and leadership to develop products and websites to spec and on time. Participated in product design and technical architecture meetings."
    ]
   },
   {
@@ -296,7 +296,7 @@
    "end": "2003-01-01",
    "location": "Murray, UT",
    "description": [
-    "Maintained datacenter composed of HPUX, RedHat Linux, Windows 2000 Server, Windows 2003 Server, Cisco Pix, Tandem (HP Nonstop Himalaya Series) and other Cisco infrastructures. Received merchant processing troubleshooting calls and addressed accordingly. Main use of monitor tools included mSQL and in-house developed ColdFusion apps. Daily tasks included fraud prevention / reporting, and server maintenance."
+    "Maintained a datacenter composed of HP-UX, Red Hat Linux, Windows 2000 Server, Windows Server, Cisco PIX, Tandem (HP NonStop Himalaya Series) and other Cisco infrastructure. Received merchant processing troubleshooting calls and addressed them accordingly. Main monitoring tools included mSQL and in-house developed ColdFusion apps. Daily tasks included fraud prevention and reporting, and server maintenance."
    ]
   }
  ]
