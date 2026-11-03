@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-03T00:03:18Z",
+ "generatedAt": "2026-11-03T00:05:17Z",
  "families": [
   "ae-studio",
   "aeg",
@@ -406,6 +406,50 @@
     "deleted": 5310,
     "commits": 58
    }
+  },
+  {
+   "packages": {
+    "npm": [],
+    "cargo": [],
+    "packagist": []
+   },
+   "stars": 0,
+   "languages": [
+    "JavaScript"
+   ],
+   "items": [],
+   "releases": 1,
+   "majors": 0,
+   "latestRelease": {
+    "tag": "v0.1.2",
+    "date": "2026-10-21",
+    "repo": "spacedevin/dune-punk"
+   },
+   "id": "dune-punk",
+   "title": "Dune Punk",
+   "family": "dune",
+   "kind": "app",
+   "status": "shipped",
+   "description": "A Cyberpunk 2077 theme collection for Dune, VS Code, VSCodium and Cursor on the Daemon 2.0 palette: five color themes (Daemon, Netrunner, Arasaka, Samurai, Edgerunner) and two icon themes. In Dune it reskins the whole app as a HUD with chamfered frames, outlined controls, scanlines and motion; published on Open VSX.",
+   "url": "https://open-vsx.org/extension/spacedevin/dune-punk",
+   "repos": [
+    "spacedevin/dune-punk"
+   ],
+   "privateRepos": 0,
+   "start": "2026-10-20",
+   "end": null,
+   "lastActivity": "2026-10-21",
+   "attachTo": null,
+   "descriptionConfidence": 0.95,
+   "tags": [
+    "theme",
+    "vscode",
+    "dune",
+    "cyberpunk",
+    "open-vsx"
+   ],
+   "commits": 39,
+   "source": "github"
   },
   {
    "id": "tish-desktop",
@@ -50611,6 +50655,19 @@
    "url": null
   },
   {
+   "projectId": "dune-punk",
+   "repo": "spacedevin/dune-punk",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-20",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "dune-punk started (creator, 39 commits)",
+   "url": "https://github.com/spacedevin/dune-punk"
+  },
+  {
    "projectId": "zectre-platform",
    "repo": "knoeone/zectre-platform",
    "type": "tag",
@@ -50674,6 +50731,32 @@
    "count": 1,
    "summary": null,
    "url": null
+  },
+  {
+   "projectId": "dune-punk",
+   "repo": "spacedevin/dune-punk",
+   "type": "tag",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-21",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": "https://github.com/spacedevin/dune-punk/releases/tag/undefined"
+  },
+  {
+   "projectId": "dune-punk",
+   "repo": "spacedevin/dune-punk",
+   "type": "release",
+   "tag": "v0.1.2",
+   "name": "v0.1.1",
+   "date": "2026-10-21",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": "https://github.com/spacedevin/dune-punk/releases/tag/v0.1.1"
   },
   {
    "projectId": "tish-desktop",
