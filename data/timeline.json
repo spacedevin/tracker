@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-02T22:35:23Z",
+ "generatedAt": "2026-11-03T00:03:18Z",
  "families": [
   "ae-studio",
   "aeg",
@@ -12,7 +12,6 @@
   "hypery",
   "knoeone",
   "luma",
-  "moo",
   "other",
   "personal",
   "pif",
@@ -47,7 +46,7 @@
    "privateRepos": 0,
    "start": "2023-11-01",
    "end": null,
-   "lastActivity": "2026-11-02",
+   "lastActivity": "2026-11-03",
    "attachTo": null,
    "tags": [
     "aeg",
@@ -58,6 +57,166 @@
    ],
    "commits": 0,
    "source": "manual"
+  },
+  {
+   "id": "work-agency-enterprise-aka-ae-studio",
+   "title": "Agency Enterprise aka ae.studio",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & CTO, Lead Architect, Director of Technology Innovation, Chief Swag Officer",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2014-01-01",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-dune",
+   "title": "Dune IDE",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Head of Engineering",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2026-04-01",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-hypery",
+   "title": "Hypery",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Program Manager",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2023-08-01",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-knoeone",
+   "title": "Knoeone",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Innovator",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2023-03-01",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-my-house",
+   "title": "My House",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Freelance Super Hero",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "1999-12-31",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-nihmbus",
+   "title": "Nihmbus",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Head of Product",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2026-05-01",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-popcraft",
+   "title": "PopCraft",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Founder & Principal UX Architect",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2026-03-01",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
+  },
+  {
+   "id": "work-tishlang",
+   "title": "Tishlang",
+   "family": "career",
+   "kind": "work",
+   "status": "active",
+   "description": "Creator & Lead Systems Architect",
+   "url": null,
+   "repos": [],
+   "packages": {},
+   "start": "2026-02-01",
+   "end": null,
+   "lastActivity": "2026-11-03",
+   "releases": 0,
+   "majors": 0,
+   "latestRelease": null,
+   "stars": 0,
+   "languages": [],
+   "items": []
   },
   {
    "id": "dune",
@@ -149,166 +308,6 @@
     "deleted": 97193,
     "commits": 669
    }
-  },
-  {
-   "id": "work-agency-enterprise-aka-ae-studio",
-   "title": "Agency Enterprise aka ae.studio",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Founder & CTO, Lead Architect, Director of Technology Innovation, Chief Swag Officer",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2014-01-01",
-   "end": null,
-   "lastActivity": "2026-11-02",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-dune",
-   "title": "Dune IDE",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Founder & Head of Engineering",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2026-04-01",
-   "end": null,
-   "lastActivity": "2026-11-02",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-hypery",
-   "title": "Hypery",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Founder & Program Manager",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2023-08-01",
-   "end": null,
-   "lastActivity": "2026-11-02",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-knoeone",
-   "title": "Knoeone",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Founder & Innovator",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2023-03-01",
-   "end": null,
-   "lastActivity": "2026-11-02",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-my-house",
-   "title": "My House",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Freelance Super Hero",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "1999-12-31",
-   "end": null,
-   "lastActivity": "2026-11-02",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-nihmbus",
-   "title": "Nihmbus",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Founder & Head of Product",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2026-05-01",
-   "end": null,
-   "lastActivity": "2026-11-02",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-popcraft",
-   "title": "PopCraft",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Founder & Principal UX Architect",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2026-03-01",
-   "end": null,
-   "lastActivity": "2026-11-02",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
-  },
-  {
-   "id": "work-tishlang",
-   "title": "Tishlang",
-   "family": "career",
-   "kind": "work",
-   "status": "active",
-   "description": "Creator & Lead Systems Architect",
-   "url": null,
-   "repos": [],
-   "packages": {},
-   "start": "2026-02-01",
-   "end": null,
-   "lastActivity": "2026-11-02",
-   "releases": 0,
-   "majors": 0,
-   "latestRelease": null,
-   "stars": 0,
-   "languages": [],
-   "items": []
   },
   {
    "packages": {
@@ -625,7 +624,7 @@
    "title": "scii",
    "family": "sciiio",
    "kind": "app",
-   "status": "shipped",
+   "status": "active",
    "description": "An ascii-native social network, terminal first: posts, colors, avatars and images are all characters. A signed native terminal client for macOS and Linux, installed with Homebrew, and a web client with the same screens and keys. Passwordless sign-in through Hypery by QR code, keyboard-driven feed, inline post colors, palettes made from posts, and images converted to colored ascii with a choice of character ramps. Built entirely in Tish.",
    "url": "https://scii.io",
    "repos": [
@@ -711,19 +710,11 @@
    "repos": [
     "tishlang/tishlang.com",
     "tishlang/tish",
-    "tishlang/tish-apple",
     "tishlang/tish-browser-server",
     "tishlang/tish-ide-panels",
-    "tishlang/tish-tailwind",
-    "tishlang/tish-vscode",
     "tishlang/tish-docs",
     "tishlang/tish-pg",
-    "tishlang/.github",
-    "tishlang/orbit",
-    "tishlang/tish-ms",
-    "tishlang/tish-syntax-highlight",
-    "tishlang/tishdoc-parse",
-    "tishlang/tishdoc-render-html"
+    "tishlang/.github"
    ],
    "packages": {
     "npm": [
@@ -732,17 +723,11 @@
      "@tishlang/cargo-bindgen",
      "@tishlang/pg",
      "@tishlang/tish-ide-panels",
-     "@tishlang/tish-tailwind",
      "@tishlang/tish-browser-server",
      "@tishlang/tish-format",
      "@tishlang/tish-lint",
      "@tishlang/tish-lsp",
-     "@tishlang/vite-plugin-tish",
-     "@tishlang/tish-syntax-highlight",
-     "@tishlang/tishdoc-parse",
-     "@tishlang/tishdoc-render-html",
-     "@tishlang/tish-macos",
-     "@tishlang/tish-ios"
+     "@tishlang/vite-plugin-tish"
     ],
     "cargo": [
      "tishlang",
@@ -777,20 +762,14 @@
      "tishlang_cranelift_runtime",
      "tishlang_fmt",
      "tishlang_lint",
-     "tishlang_test",
-     "tishlang_apple_common",
-     "tishlang_macos",
-     "tishlang_ios"
+     "tishlang_test"
     ]
    },
    "items": [
     "tishlang-com",
     "tish",
-    "tish-apple",
     "tish-browser-server",
     "tish-ide-panels",
-    "tish-tailwind",
-    "tish-vscode",
     "tishlang_build_utils",
     "tishlang_ast",
     "tishlang_lexer",
@@ -827,24 +806,24 @@
    "start": "2026-03-04",
    "end": null,
    "lastActivity": "2026-10-15",
-   "stars": 6,
+   "stars": 4,
    "languages": [
     "TypeScript",
     "Rust",
     "JavaScript",
     "CSS"
    ],
-   "releases": 75,
-   "majors": 17,
+   "releases": 57,
+   "majors": 8,
    "latestRelease": {
     "tag": "v4.2.5",
     "date": "2026-10-14",
     "repo": "tishlang/tish"
    },
    "lines": {
-    "added": 254088,
-    "deleted": 43274,
-    "commits": 866
+    "added": 215812,
+    "deleted": 39051,
+    "commits": 753
    }
   },
   {
@@ -912,7 +891,7 @@
    },
    "id": "moo",
    "title": "Moo",
-   "family": "moo",
+   "family": "personal",
    "kind": "app",
    "status": "active",
    "description": "A native keyboard launcher for macOS: one hotkey, then apps, files, instant math and conversions, clipboard history, window layouts, system commands, snippets, Ask AI and sandboxed Tish plugins in a single search field. One AppKit process written in Tish with no webviews or Electron, on-device Apple Intelligence by default, no telemetry, signed and notarized releases and a Homebrew tap.",
@@ -944,6 +923,44 @@
     "added": 87997,
     "deleted": 37883,
     "commits": 124
+   }
+  },
+  {
+   "id": "tish-ms",
+   "title": "tish-ms",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "Native Windows hosts for Tish: a Win32 UI host for Tish JSX drawn with Direct2D and DirectWrite on a Mica or Acrylic window, plus Windows services (clipboard, shell, credentials, hotkeys, tray, installed apps); the Windows counterpart of tish-apple",
+   "url": "https://github.com/tishlang/tish-ms",
+   "repos": [
+    "tishlang/tish-ms"
+   ],
+   "packages": {
+    "npm": [],
+    "cargo": []
+   },
+   "items": [
+    "tish-ms"
+   ],
+   "start": "2026-10-09",
+   "end": null,
+   "lastActivity": "2026-10-11",
+   "stars": 0,
+   "languages": [
+    "Rust"
+   ],
+   "releases": 2,
+   "majors": 1,
+   "latestRelease": {
+    "tag": "v1.2.0",
+    "date": "2026-10-10",
+    "repo": "tishlang/tish-ms"
+   },
+   "lines": {
+    "added": 8621,
+    "deleted": 163,
+    "commits": 6
    }
   },
   {
@@ -993,6 +1010,91 @@
    }
   },
   {
+   "id": "orbit",
+   "title": "Orbit",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "A hybrid web framework written in Tish: file-based routing, markdown collections, JSX layouts, Tailwind-style utilities, SEO and client islands, with static, server or incremental rendering per route and streaming; builds for Vercel or a Node server",
+   "url": "https://www.npmjs.com/package/@tishlang/orbit",
+   "repos": [
+    "tishlang/orbit"
+   ],
+   "packages": {
+    "npm": [
+     "@tishlang/orbit"
+    ],
+    "cargo": []
+   },
+   "items": [
+    "orbit"
+   ],
+   "start": "2026-10-07",
+   "end": null,
+   "lastActivity": "2026-10-08",
+   "stars": 0,
+   "languages": [
+    "JavaScript"
+   ],
+   "releases": 2,
+   "majors": 1,
+   "latestRelease": {
+    "tag": "v0.1.3",
+    "date": "2026-10-08",
+    "repo": "tishlang/orbit"
+   },
+   "lines": {
+    "added": 3993,
+    "deleted": 925,
+    "commits": 13
+   }
+  },
+  {
+   "id": "tish-apple",
+   "title": "tish-apple",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "Native macOS and iOS hosts for Tish JSX: an AppKit host and a UIKit host on shared tag, style and handler helpers, published as @tishlang/tish-macos and @tishlang/tish-ios",
+   "url": "https://github.com/tishlang/tish-apple",
+   "repos": [
+    "tishlang/tish-apple"
+   ],
+   "packages": {
+    "npm": [
+     "@tishlang/tish-macos",
+     "@tishlang/tish-ios"
+    ],
+    "cargo": [
+     "tishlang_apple_common",
+     "tishlang_macos",
+     "tishlang_ios"
+    ]
+   },
+   "items": [
+    "tish-apple"
+   ],
+   "start": "2026-05-31",
+   "end": null,
+   "lastActivity": "2026-10-08",
+   "stars": 1,
+   "languages": [
+    "Rust"
+   ],
+   "releases": 9,
+   "majors": 2,
+   "latestRelease": {
+    "tag": "v3.1.0",
+    "date": "2026-10-08",
+    "repo": "tishlang/tish-apple"
+   },
+   "lines": {
+    "added": 13755,
+    "deleted": 1556,
+    "commits": 31
+   }
+  },
+  {
    "id": "tishdoc",
    "title": "tishdoc",
    "family": "tish",
@@ -1006,7 +1108,11 @@
     "tishlang/tish-syntax-highlight"
    ],
    "packages": {
-    "npm": [],
+    "npm": [
+     "@tishlang/tish-syntax-highlight",
+     "@tishlang/tishdoc-parse",
+     "@tishlang/tishdoc-render-html"
+    ],
     "cargo": []
    },
    "items": [
@@ -1027,6 +1133,11 @@
     "tag": "v1.1.0",
     "date": "2026-10-08",
     "repo": "tishlang/tish-syntax-highlight"
+   },
+   "lines": {
+    "added": 4668,
+    "deleted": 32,
+    "commits": 25
    }
   },
   {
@@ -1224,6 +1335,84 @@
    "lines": {
     "added": 4850,
     "deleted": 2918,
+    "commits": 35
+   }
+  },
+  {
+   "id": "tish-tailwind",
+   "title": "tish-tailwind",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "Tailwind-style utility CSS for Tish, written in Tish with zero JS dependencies: a curated utility table, a preflight stylesheet, a scanner that emits only the classes you use, and a tw() class-merge helper",
+   "url": "https://github.com/tishlang/tish-tailwind",
+   "repos": [
+    "tishlang/tish-tailwind"
+   ],
+   "packages": {
+    "npm": [
+     "@tishlang/tish-tailwind"
+    ],
+    "cargo": []
+   },
+   "items": [
+    "tish-tailwind"
+   ],
+   "start": "2026-05-31",
+   "end": null,
+   "lastActivity": "2026-10-07",
+   "stars": 0,
+   "languages": [
+    "CSS"
+   ],
+   "releases": 2,
+   "majors": 2,
+   "latestRelease": {
+    "tag": "v2.0.0",
+    "date": "2026-10-07",
+    "repo": "tishlang/tish-tailwind"
+   },
+   "lines": {
+    "added": 1863,
+    "deleted": 16,
+    "commits": 3
+   }
+  },
+  {
+   "id": "tish-vscode",
+   "title": "tish-vscode",
+   "family": "tish",
+   "kind": "company",
+   "status": "shipped",
+   "description": "The Tish extension for VS Code and Cursor: syntax highlighting, snippets, build tasks and problem matchers, with the tish-lsp language server bundled for go-to-definition, hover, references, rename, diagnostics and formatting",
+   "url": "https://github.com/tishlang/tish-vscode",
+   "repos": [
+    "tishlang/tish-vscode"
+   ],
+   "packages": {
+    "npm": [],
+    "cargo": []
+   },
+   "items": [
+    "tish-vscode"
+   ],
+   "start": "2026-03-19",
+   "end": null,
+   "lastActivity": "2026-10-07",
+   "stars": 1,
+   "languages": [
+    "TypeScript"
+   ],
+   "releases": 7,
+   "majors": 5,
+   "latestRelease": {
+    "tag": "v1.0.0",
+    "date": "2026-10-07",
+    "repo": "tishlang/tish-vscode"
+   },
+   "lines": {
+    "added": 5376,
+    "deleted": 1531,
     "commits": 35
    }
   },
@@ -39967,19 +40156,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-vscode",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-03-19",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "tishlang/tish-vscode created",
-   "url": "https://github.com/tishlang/tish-vscode"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish-docs",
    "type": "archived",
    "tag": null,
@@ -40003,6 +40179,19 @@
    "count": 1,
    "summary": "Pre-release. Attach any extra artifacts, then use Set as latest release to publish. That will trigger the npm release workflow.",
    "url": "https://github.com/tishlang/tish/releases/tag/v1.0.6"
+  },
+  {
+   "projectId": "tish-vscode",
+   "repo": "tishlang/tish-vscode",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-03-19",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tishlang/tish-vscode created",
+   "url": "https://github.com/tishlang/tish-vscode"
   },
   {
    "projectId": "tish",
@@ -40212,23 +40401,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-vscode",
-   "type": "first-release",
-   "tag": "v",
-   "name": "v1.0.0",
-   "date": "2026-03-23",
-   "prerelease": false,
-   "major": true,
-   "count": 2,
-   "tags": [
-    "v",
-    "v0.1.0"
-   ],
-   "summary": "feat: vscode release (ffc9021)",
-   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "release",
    "tag": "v1.0.27",
@@ -40245,6 +40417,23 @@
    ],
    "summary": "fix: array param return (6caed4b)",
    "url": "https://github.com/tishlang/tish/releases/tag/v1.0.27"
+  },
+  {
+   "projectId": "tish-vscode",
+   "repo": "tishlang/tish-vscode",
+   "type": "first-release",
+   "tag": "v",
+   "name": "v1.0.0",
+   "date": "2026-03-23",
+   "prerelease": false,
+   "major": true,
+   "count": 2,
+   "tags": [
+    "v",
+    "v0.1.0"
+   ],
+   "summary": "feat: vscode release (ffc9021)",
+   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v"
   },
   {
    "projectId": "lattish",
@@ -40279,19 +40468,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-vscode",
-   "type": "release",
-   "tag": "v0.1.1",
-   "name": null,
-   "date": "2026-03-24",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "fix: vscode release (644e7ca)",
-   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v0.1.1"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "release",
    "tag": "v1.0.29",
@@ -40308,7 +40484,20 @@
    "url": "https://github.com/tishlang/tish/releases/tag/v1.0.29"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-vscode",
+   "repo": "tishlang/tish-vscode",
+   "type": "release",
+   "tag": "v0.1.1",
+   "name": null,
+   "date": "2026-03-24",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "fix: vscode release (644e7ca)",
+   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v0.1.1"
+  },
+  {
+   "projectId": "tish-vscode",
    "repo": "tishlang/tish-vscode",
    "type": "release",
    "tag": "v0.1.8",
@@ -41114,19 +41303,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-apple",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-05-31",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "tishlang/tish-apple created",
-   "url": "https://github.com/tishlang/tish-apple"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish-ide-panels",
    "type": "created",
    "tag": null,
@@ -41137,19 +41313,6 @@
    "count": 1,
    "summary": "tishlang/tish-ide-panels created",
    "url": "https://github.com/tishlang/tish-ide-panels"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-tailwind",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-05-31",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "tishlang/tish-tailwind created",
-   "url": "https://github.com/tishlang/tish-tailwind"
   },
   {
    "projectId": "tish",
@@ -41193,6 +41356,32 @@
    ],
    "summary": "feat: update package release process (a7acb00)",
    "url": "https://github.com/tishlang/tish/releases/tag/v1.12.0"
+  },
+  {
+   "projectId": "tish-apple",
+   "repo": "tishlang/tish-apple",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-05-31",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tishlang/tish-apple created",
+   "url": "https://github.com/tishlang/tish-apple"
+  },
+  {
+   "projectId": "tish-tailwind",
+   "repo": "tishlang/tish-tailwind",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-05-31",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tishlang/tish-tailwind created",
+   "url": "https://github.com/tishlang/tish-tailwind"
   },
   {
    "projectId": "spacekinematics-spacekinematics-com",
@@ -41261,19 +41450,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-tailwind",
-   "type": "publish",
-   "tag": "0.1.0",
-   "name": null,
-   "date": "2026-06-02",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "@tishlang/tish-tailwind first published to npm",
-   "url": "https://www.npmjs.com/package/@tishlang/tish-tailwind"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish-browser-server",
    "type": "publish",
    "tag": "0.1.0",
@@ -41297,19 +41473,6 @@
    "count": 1,
    "summary": "@tishlang/tish-ide-panels first published to npm",
    "url": "https://www.npmjs.com/package/@tishlang/tish-ide-panels"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-tailwind",
-   "type": "publish",
-   "tag": "1.0.0",
-   "name": null,
-   "date": "2026-06-02",
-   "prerelease": false,
-   "major": true,
-   "count": 1,
-   "summary": "@tishlang/tish-tailwind 1.0.0 (major)",
-   "url": "https://www.npmjs.com/package/@tishlang/tish-tailwind"
   },
   {
    "projectId": "tish",
@@ -41391,19 +41554,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-tailwind",
-   "type": "first-release",
-   "tag": "v1.0.0",
-   "name": null,
-   "date": "2026-06-02",
-   "prerelease": false,
-   "major": true,
-   "count": 1,
-   "summary": "feat: publish (e573a6d)",
-   "url": "https://github.com/tishlang/tish-tailwind/releases/tag/v1.0.0"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish-ide-panels",
    "type": "first-release",
    "tag": "v1.1.0",
@@ -41435,6 +41585,45 @@
    ],
    "summary": "fix: create-tish-app updates (#70) (2ce2e4f)",
    "url": "https://github.com/tishlang/tish/releases/tag/v1.13.1"
+  },
+  {
+   "projectId": "tish-tailwind",
+   "repo": "tishlang/tish-tailwind",
+   "type": "publish",
+   "tag": "0.1.0",
+   "name": null,
+   "date": "2026-06-02",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "@tishlang/tish-tailwind first published to npm",
+   "url": "https://www.npmjs.com/package/@tishlang/tish-tailwind"
+  },
+  {
+   "projectId": "tish-tailwind",
+   "repo": "tishlang/tish-tailwind",
+   "type": "publish",
+   "tag": "1.0.0",
+   "name": null,
+   "date": "2026-06-02",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "@tishlang/tish-tailwind 1.0.0 (major)",
+   "url": "https://www.npmjs.com/package/@tishlang/tish-tailwind"
+  },
+  {
+   "projectId": "tish-tailwind",
+   "repo": "tishlang/tish-tailwind",
+   "type": "first-release",
+   "tag": "v1.0.0",
+   "name": null,
+   "date": "2026-06-02",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "feat: publish (e573a6d)",
+   "url": "https://github.com/tishlang/tish-tailwind/releases/tag/v1.0.0"
   },
   {
    "projectId": "tish",
@@ -42088,23 +42277,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-vscode",
-   "type": "release",
-   "tag": "v0.3.0",
-   "name": null,
-   "date": "2026-06-12",
-   "prerelease": false,
-   "major": true,
-   "count": 2,
-   "tags": [
-    "v0.2.2",
-    "v0.3.0"
-   ],
-   "summary": "docs: drop stale tishLsp.releaseTag reference (server is pinned via @tishlang/tish-lsp devDep) (4ae8c36)",
-   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v0.3.0"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "release",
    "tag": "v2.2.0",
@@ -42125,6 +42297,23 @@
    "url": "https://github.com/tishlang/tish/releases/tag/v2.2.0"
   },
   {
+   "projectId": "tish-vscode",
+   "repo": "tishlang/tish-vscode",
+   "type": "release",
+   "tag": "v0.3.0",
+   "name": null,
+   "date": "2026-06-12",
+   "prerelease": false,
+   "major": true,
+   "count": 2,
+   "tags": [
+    "v0.2.2",
+    "v0.3.0"
+   ],
+   "summary": "docs: drop stale tishLsp.releaseTag reference (server is pinned via @tishlang/tish-lsp devDep) (4ae8c36)",
+   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v0.3.0"
+  },
+  {
    "projectId": "tish",
    "repo": "tishlang/.github",
    "type": "created",
@@ -42136,19 +42325,6 @@
    "count": 1,
    "summary": ".github started (creator, 2 commits)",
    "url": "https://github.com/tishlang/.github"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-vscode",
-   "type": "release",
-   "tag": "v0.4.0",
-   "name": null,
-   "date": "2026-06-13",
-   "prerelease": false,
-   "major": true,
-   "count": 1,
-   "summary": "feat: bundle tish-lsp 2.2.3 (rename, symbols, cross-file goto, formatter fixes) (#13) (51d36ad)",
-   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v0.4.0"
   },
   {
    "projectId": "tish",
@@ -42168,6 +42344,19 @@
    ],
    "summary": "fix(native): re-sign macOS binaries with a plain ad-hoc signature (#219) (#222) (198f9b1)",
    "url": "https://github.com/tishlang/tish/releases/tag/v2.2.7"
+  },
+  {
+   "projectId": "tish-vscode",
+   "repo": "tishlang/tish-vscode",
+   "type": "release",
+   "tag": "v0.4.0",
+   "name": null,
+   "date": "2026-06-13",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "feat: bundle tish-lsp 2.2.3 (rename, symbols, cross-file goto, formatter fixes) (#13) (51d36ad)",
+   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v0.4.0"
   },
   {
    "projectId": "create-tish",
@@ -42412,45 +42601,6 @@
    "url": "https://github.com/tishlang/tish/releases/tag/v2.12.0"
   },
   {
-   "projectId": "tish",
-   "repo": "tishlang/tish-syntax-highlight",
-   "type": "publish",
-   "tag": "0.1.0",
-   "name": null,
-   "date": "2026-07-03",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "@tishlang/tish-syntax-highlight first published to npm",
-   "url": "https://www.npmjs.com/package/@tishlang/tish-syntax-highlight"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tishdoc-parse",
-   "type": "publish",
-   "tag": "0.1.0",
-   "name": null,
-   "date": "2026-07-03",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "@tishlang/tishdoc-parse first published to npm",
-   "url": "https://www.npmjs.com/package/@tishlang/tishdoc-parse"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tishdoc-render-html",
-   "type": "publish",
-   "tag": "0.1.0",
-   "name": null,
-   "date": "2026-07-03",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "@tishlang/tishdoc-render-html first published to npm",
-   "url": "https://www.npmjs.com/package/@tishlang/tishdoc-render-html"
-  },
-  {
    "projectId": "tishdoc",
    "repo": "tishlang/tishdoc-render-html",
    "type": "created",
@@ -42488,6 +42638,45 @@
    "count": 1,
    "summary": "tishlang/tish-syntax-highlight created",
    "url": "https://github.com/tishlang/tish-syntax-highlight"
+  },
+  {
+   "projectId": "tishdoc",
+   "repo": "tishlang/tish-syntax-highlight",
+   "type": "publish",
+   "tag": "0.1.0",
+   "name": null,
+   "date": "2026-07-03",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "@tishlang/tish-syntax-highlight first published to npm",
+   "url": "https://www.npmjs.com/package/@tishlang/tish-syntax-highlight"
+  },
+  {
+   "projectId": "tishdoc",
+   "repo": "tishlang/tishdoc-parse",
+   "type": "publish",
+   "tag": "0.1.0",
+   "name": null,
+   "date": "2026-07-03",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "@tishlang/tishdoc-parse first published to npm",
+   "url": "https://www.npmjs.com/package/@tishlang/tishdoc-parse"
+  },
+  {
+   "projectId": "tishdoc",
+   "repo": "tishlang/tishdoc-render-html",
+   "type": "publish",
+   "tag": "0.1.0",
+   "name": null,
+   "date": "2026-07-03",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "@tishlang/tishdoc-render-html first published to npm",
+   "url": "https://www.npmjs.com/package/@tishlang/tishdoc-render-html"
   },
   {
    "projectId": "dune",
@@ -42832,7 +43021,7 @@
    "url": "https://github.com/tishlang/tish-desktop"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "publish",
    "tag": "0.2.0",
@@ -42845,7 +43034,7 @@
    "url": "https://www.npmjs.com/package/@tishlang/tish-macos"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "first-release",
    "tag": "v1.0.0",
@@ -43470,32 +43659,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-apple",
-   "type": "publish",
-   "tag": "1.0.3",
-   "name": null,
-   "date": "2026-07-31",
-   "prerelease": false,
-   "major": true,
-   "count": 4,
-   "summary": "@tishlang/tish-macos 1.0.0 (major)",
-   "url": "https://www.npmjs.com/package/@tishlang/tish-macos"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-apple",
-   "type": "publish",
-   "tag": "1.0.3",
-   "name": null,
-   "date": "2026-07-31",
-   "prerelease": false,
-   "major": true,
-   "count": 4,
-   "summary": "@tishlang/tish-ios 1.0.0 (major)",
-   "url": "https://www.npmjs.com/package/@tishlang/tish-ios"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "publish",
    "tag": "3.1.0",
@@ -43522,6 +43685,45 @@
   },
   {
    "projectId": "tish",
+   "repo": "tishlang/tish",
+   "type": "release",
+   "tag": "v3.1.0",
+   "name": null,
+   "date": "2026-07-31",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "feat: Implement pipe-based streaming for child process management (#555) (cb48cf4)",
+   "url": "https://github.com/tishlang/tish/releases/tag/v3.1.0"
+  },
+  {
+   "projectId": "tish-apple",
+   "repo": "tishlang/tish-apple",
+   "type": "publish",
+   "tag": "1.0.3",
+   "name": null,
+   "date": "2026-07-31",
+   "prerelease": false,
+   "major": true,
+   "count": 4,
+   "summary": "@tishlang/tish-macos 1.0.0 (major)",
+   "url": "https://www.npmjs.com/package/@tishlang/tish-macos"
+  },
+  {
+   "projectId": "tish-apple",
+   "repo": "tishlang/tish-apple",
+   "type": "publish",
+   "tag": "1.0.3",
+   "name": null,
+   "date": "2026-07-31",
+   "prerelease": false,
+   "major": true,
+   "count": 4,
+   "summary": "@tishlang/tish-ios 1.0.0 (major)",
+   "url": "https://www.npmjs.com/package/@tishlang/tish-ios"
+  },
+  {
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "release",
    "tag": "v1.0.2",
@@ -43536,19 +43738,6 @@
    ],
    "summary": "npm: `@tishlang/tish-macos`, `@tishlang/tish-ios`",
    "url": "https://github.com/tishlang/tish-apple/releases/tag/v1.0.2"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish",
-   "type": "release",
-   "tag": "v3.1.0",
-   "name": null,
-   "date": "2026-07-31",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "feat: Implement pipe-based streaming for child process management (#555) (cb48cf4)",
-   "url": "https://github.com/tishlang/tish/releases/tag/v3.1.0"
   },
   {
    "projectId": "tish-desktop",
@@ -43620,7 +43809,7 @@
    "url": null
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "publish",
    "tag": "1.0.3",
@@ -43633,7 +43822,7 @@
    "url": "https://crates.io/crates/tishlang_apple_common"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "release",
    "tag": "v1.0.3",
@@ -44570,19 +44759,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-apple",
-   "type": "release",
-   "tag": "v1.2.0",
-   "name": null,
-   "date": "2026-08-25",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "npm: `@tishlang/tish-macos`, `@tishlang/tish-ios`",
-   "url": "https://github.com/tishlang/tish-apple/releases/tag/v1.2.0"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "release",
    "tag": "v3.9.2",
@@ -44597,6 +44773,19 @@
    ],
    "summary": "fix(native): resolve tishlang crates from the registry for released compilers (#689) (b6d6084)",
    "url": "https://github.com/tishlang/tish/releases/tag/v3.9.2"
+  },
+  {
+   "projectId": "tish-apple",
+   "repo": "tishlang/tish-apple",
+   "type": "release",
+   "tag": "v1.2.0",
+   "name": null,
+   "date": "2026-08-25",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "npm: `@tishlang/tish-macos`, `@tishlang/tish-ios`",
+   "url": "https://github.com/tishlang/tish-apple/releases/tag/v1.2.0"
   },
   {
    "projectId": "chuggie",
@@ -44729,32 +44918,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-apple",
-   "type": "publish",
-   "tag": "1.2.0",
-   "name": null,
-   "date": "2026-08-26",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "summary": null,
-   "url": "https://www.npmjs.com/package/@tishlang/tish-macos"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-apple",
-   "type": "publish",
-   "tag": "1.2.0",
-   "name": null,
-   "date": "2026-08-26",
-   "prerelease": false,
-   "major": false,
-   "count": 3,
-   "summary": null,
-   "url": "https://crates.io/crates/tishlang_apple_common"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "publish",
    "tag": "3.10.9",
@@ -44795,6 +44958,32 @@
    ],
    "summary": "fix: publish excluded crates from their own directory (#695) (14f4468)",
    "url": "https://github.com/tishlang/tish/releases/tag/v3.10.3"
+  },
+  {
+   "projectId": "tish-apple",
+   "repo": "tishlang/tish-apple",
+   "type": "publish",
+   "tag": "1.2.0",
+   "name": null,
+   "date": "2026-08-26",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "summary": null,
+   "url": "https://www.npmjs.com/package/@tishlang/tish-macos"
+  },
+  {
+   "projectId": "tish-apple",
+   "repo": "tishlang/tish-apple",
+   "type": "publish",
+   "tag": "1.2.0",
+   "name": null,
+   "date": "2026-08-26",
+   "prerelease": false,
+   "major": false,
+   "count": 3,
+   "summary": null,
+   "url": "https://crates.io/crates/tishlang_apple_common"
   },
   {
    "projectId": "chuggie",
@@ -45192,7 +45381,7 @@
    "url": null
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "publish",
    "tag": "1.2.1",
@@ -45205,7 +45394,7 @@
    "url": "https://www.npmjs.com/package/@tishlang/tish-macos"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "publish",
    "tag": "1.2.1",
@@ -45218,7 +45407,7 @@
    "url": "https://crates.io/crates/tishlang_apple_common"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "release",
    "tag": "v1.2.1",
@@ -45464,19 +45653,6 @@
    "count": 3,
    "summary": null,
    "url": null
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/orbit",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-09-02",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "orbit started (creator, 13 commits)",
-   "url": "https://github.com/tishlang/orbit"
   },
   {
    "projectId": "tish",
@@ -45749,7 +45925,7 @@
    "url": null
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-vscode",
    "repo": "tishlang/tish-vscode",
    "type": "release",
    "tag": "v0.5.0",
@@ -46430,19 +46606,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-apple",
-   "type": "release",
-   "tag": "v1.3.0",
-   "name": null,
-   "date": "2026-10-05",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "npm: `@tishlang/tish-macos`, `@tishlang/tish-ios`",
-   "url": "https://github.com/tishlang/tish-apple/releases/tag/v1.3.0"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "release",
    "tag": "v3.15.1",
@@ -46458,6 +46621,19 @@
    ],
    "summary": "fix(release): publish tishlang_ffi_guest (#751) (102ec30)",
    "url": "https://github.com/tishlang/tish/releases/tag/v3.15.1"
+  },
+  {
+   "projectId": "tish-apple",
+   "repo": "tishlang/tish-apple",
+   "type": "release",
+   "tag": "v1.3.0",
+   "name": null,
+   "date": "2026-10-05",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "npm: `@tishlang/tish-macos`, `@tishlang/tish-ios`",
+   "url": "https://github.com/tishlang/tish-apple/releases/tag/v1.3.0"
   },
   {
    "projectId": "moo",
@@ -46786,6 +46962,23 @@
   },
   {
    "projectId": "tish",
+   "repo": "tishlang/tish",
+   "type": "release",
+   "tag": "v3.15.3",
+   "name": null,
+   "date": "2026-10-06",
+   "prerelease": false,
+   "major": false,
+   "count": 2,
+   "tags": [
+    "v3.15.2",
+    "v3.15.3"
+   ],
+   "summary": "fix(core): send-values reads can't self-deadlock; JSON.parse keeps surrogate pairs (#753) (b683b32)",
+   "url": "https://github.com/tishlang/tish/releases/tag/v3.15.3"
+  },
+  {
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "release",
    "tag": "v1.6.0",
@@ -46801,23 +46994,6 @@
    ],
    "summary": "npm: `@tishlang/tish-macos`, `@tishlang/tish-ios`",
    "url": "https://github.com/tishlang/tish-apple/releases/tag/v1.6.0"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish",
-   "type": "release",
-   "tag": "v3.15.3",
-   "name": null,
-   "date": "2026-10-06",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "tags": [
-    "v3.15.2",
-    "v3.15.3"
-   ],
-   "summary": "fix(core): send-values reads can't self-deadlock; JSON.parse keeps surrogate pairs (#753) (b683b32)",
-   "url": "https://github.com/tishlang/tish/releases/tag/v3.15.3"
   },
   {
    "projectId": "lattish",
@@ -46870,6 +47046,36 @@
    "count": 4,
    "summary": null,
    "url": null
+  },
+  {
+   "projectId": "orbit",
+   "repo": "tishlang/orbit",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-07",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tishlang/orbit created",
+   "url": "https://github.com/tishlang/orbit"
+  },
+  {
+   "projectId": "orbit",
+   "repo": "tishlang/orbit",
+   "type": "first-release",
+   "tag": "v0.1.2",
+   "name": null,
+   "date": "2026-10-07",
+   "prerelease": false,
+   "major": true,
+   "count": 2,
+   "tags": [
+    "v0.1.1",
+    "v0.1.2"
+   ],
+   "summary": "build with tish 4.0.1 (#3) (93b3ce7)",
+   "url": "https://github.com/tishlang/orbit/releases/tag/v0.1.2"
   },
   {
    "projectId": "popcraft",
@@ -47133,45 +47339,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/orbit",
-   "type": "tag",
-   "tag": null,
-   "name": null,
-   "date": "2026-10-07",
-   "prerelease": false,
-   "major": false,
-   "count": 3,
-   "summary": null,
-   "url": "https://github.com/tishlang/orbit/releases/tag/undefined"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/orbit",
-   "type": "release",
-   "tag": "v0.1.2",
-   "name": "v0.1.1",
-   "date": "2026-10-07",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "summary": null,
-   "url": "https://github.com/tishlang/orbit/releases/tag/v0.1.1"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-vscode",
-   "type": "release",
-   "tag": "v1.0.0",
-   "name": null,
-   "date": "2026-10-07",
-   "prerelease": false,
-   "major": true,
-   "count": 1,
-   "summary": "chore!: license under MIT instead of PIF (#17) (114b7a5)",
-   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v1.0.0"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish-browser-server",
    "type": "release",
    "tag": "v2.0.0",
@@ -47198,36 +47365,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-tailwind",
-   "type": "release",
-   "tag": "v2.0.0",
-   "name": null,
-   "date": "2026-10-07",
-   "prerelease": false,
-   "major": true,
-   "count": 1,
-   "summary": "chore!: license under MIT instead of PIF (#1) (704634b)",
-   "url": "https://github.com/tishlang/tish-tailwind/releases/tag/v2.0.0"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-apple",
-   "type": "release",
-   "tag": "v3.0.0",
-   "name": null,
-   "date": "2026-10-07",
-   "prerelease": false,
-   "major": true,
-   "count": 2,
-   "tags": [
-    "v2.0.0",
-    "v3.0.0"
-   ],
-   "summary": "npm: `@tishlang/tish-macos`, `@tishlang/tish-ios`",
-   "url": "https://github.com/tishlang/tish-apple/releases/tag/v3.0.0"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "release",
    "tag": "v4.0.1",
@@ -47242,6 +47379,23 @@
    ],
    "summary": "fix(cargo): declare the MIT license by its SPDX name (#755) (c998bda)",
    "url": "https://github.com/tishlang/tish/releases/tag/v4.0.1"
+  },
+  {
+   "projectId": "tish-apple",
+   "repo": "tishlang/tish-apple",
+   "type": "release",
+   "tag": "v3.0.0",
+   "name": null,
+   "date": "2026-10-07",
+   "prerelease": false,
+   "major": true,
+   "count": 2,
+   "tags": [
+    "v2.0.0",
+    "v3.0.0"
+   ],
+   "summary": "npm: `@tishlang/tish-macos`, `@tishlang/tish-ios`",
+   "url": "https://github.com/tishlang/tish-apple/releases/tag/v3.0.0"
   },
   {
    "projectId": "tish-desktop",
@@ -47259,6 +47413,32 @@
    ],
    "summary": "npm: `@tishlang/tish-desktop`, `tish-desktop-api`, `tish-app-api`, `tish-desktop-shared`, `tish-desktop-ui-theme`",
    "url": "https://github.com/tishlang/tish-desktop/releases/tag/v3.0.0"
+  },
+  {
+   "projectId": "tish-tailwind",
+   "repo": "tishlang/tish-tailwind",
+   "type": "release",
+   "tag": "v2.0.0",
+   "name": null,
+   "date": "2026-10-07",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "chore!: license under MIT instead of PIF (#1) (704634b)",
+   "url": "https://github.com/tishlang/tish-tailwind/releases/tag/v2.0.0"
+  },
+  {
+   "projectId": "tish-vscode",
+   "repo": "tishlang/tish-vscode",
+   "type": "release",
+   "tag": "v1.0.0",
+   "name": null,
+   "date": "2026-10-07",
+   "prerelease": false,
+   "major": true,
+   "count": 1,
+   "summary": "chore!: license under MIT instead of PIF (#17) (114b7a5)",
+   "url": "https://github.com/tishlang/tish-vscode/releases/tag/v1.0.0"
   },
   {
    "projectId": "tishdoc",
@@ -47402,6 +47582,19 @@
    "count": 2,
    "summary": null,
    "url": "https://github.com/moomoi/moo/releases/tag/v0.8.2"
+  },
+  {
+   "projectId": "orbit",
+   "repo": "tishlang/orbit",
+   "type": "release",
+   "tag": "v0.1.3",
+   "name": null,
+   "date": "2026-10-08",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "mark the compiled server packages as ES modules (#5) (07dc207)",
+   "url": "https://github.com/tishlang/orbit/releases/tag/v0.1.3"
   },
   {
    "projectId": "popcraft",
@@ -47573,33 +47766,7 @@
    "url": "https://github.com/getpopcraft/plugins/releases/tag/v1.1.0"
   },
   {
-   "projectId": "tish",
-   "repo": "tishlang/orbit",
-   "type": "tag",
-   "tag": null,
-   "name": null,
-   "date": "2026-10-08",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "https://github.com/tishlang/orbit/releases/tag/undefined"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/orbit",
-   "type": "release",
-   "tag": "v0.1.3",
-   "name": "v0.1.3",
-   "date": "2026-10-08",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": "https://github.com/tishlang/orbit/releases/tag/v0.1.3"
-  },
-  {
-   "projectId": "tish",
+   "projectId": "tish-apple",
    "repo": "tishlang/tish-apple",
    "type": "release",
    "tag": "v3.1.0",
@@ -47860,45 +48027,6 @@
   },
   {
    "projectId": "tish",
-   "repo": "tishlang/tish-ms",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2026-10-09",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "tish-ms started (creator, 6 commits)",
-   "url": "https://github.com/tishlang/tish-ms"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-ms",
-   "type": "tag",
-   "tag": null,
-   "name": null,
-   "date": "2026-10-09",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "summary": null,
-   "url": "https://github.com/tishlang/tish-ms/releases/tag/undefined"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-ms",
-   "type": "release",
-   "tag": "v1.1.0",
-   "name": "v1.0.0",
-   "date": "2026-10-09",
-   "prerelease": false,
-   "major": false,
-   "count": 2,
-   "summary": null,
-   "url": "https://github.com/tishlang/tish-ms/releases/tag/v1.0.0"
-  },
-  {
-   "projectId": "tish",
    "repo": "tishlang/tish",
    "type": "release",
    "tag": "v4.1.1",
@@ -47913,6 +48041,36 @@
    ],
    "summary": "fix(native): Windows and Linux cross builds keep their capabilities (#759) (b1ead2f)",
    "url": "https://github.com/tishlang/tish/releases/tag/v4.1.1"
+  },
+  {
+   "projectId": "tish-ms",
+   "repo": "tishlang/tish-ms",
+   "type": "created",
+   "tag": null,
+   "name": null,
+   "date": "2026-10-09",
+   "prerelease": false,
+   "major": false,
+   "count": 1,
+   "summary": "tishlang/tish-ms created",
+   "url": "https://github.com/tishlang/tish-ms"
+  },
+  {
+   "projectId": "tish-ms",
+   "repo": "tishlang/tish-ms",
+   "type": "first-release",
+   "tag": "v1.1.0",
+   "name": null,
+   "date": "2026-10-09",
+   "prerelease": false,
+   "major": true,
+   "count": 2,
+   "tags": [
+    "v1.0.0",
+    "v1.1.0"
+   ],
+   "summary": "crates.io: `tishlang_ms_common`, `tishlang_windows`",
+   "url": "https://github.com/tishlang/tish-ms/releases/tag/v1.1.0"
   },
   {
    "projectId": "zectre-platform",
@@ -48175,29 +48333,16 @@
    "url": "https://github.com/getpopcraft/plugins/releases/tag/v1.2.1"
   },
   {
-   "projectId": "tish",
+   "projectId": "tish-ms",
    "repo": "tishlang/tish-ms",
-   "type": "tag",
-   "tag": null,
+   "type": "release",
+   "tag": "v1.2.0",
    "name": null,
    "date": "2026-10-10",
    "prerelease": false,
    "major": false,
    "count": 1,
-   "summary": null,
-   "url": "https://github.com/tishlang/tish-ms/releases/tag/undefined"
-  },
-  {
-   "projectId": "tish",
-   "repo": "tishlang/tish-ms",
-   "type": "release",
-   "tag": "v1.2.0",
-   "name": "v1.2.0",
-   "date": "2026-10-10",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
+   "summary": "crates.io: `tishlang_ms_common`, `tishlang_windows`",
    "url": "https://github.com/tishlang/tish-ms/releases/tag/v1.2.0"
   },
   {

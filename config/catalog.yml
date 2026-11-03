@@ -41,6 +41,30 @@ items:
     project: tish
     kind: company
 
+  - id: orbit
+    title: Orbit
+    url: https://www.npmjs.com/package/@tishlang/orbit
+    github: tishlang/orbit
+    npm: "@tishlang/orbit"
+    cargo: false
+    description: "A hybrid web framework written in Tish: file-based routing, markdown collections, JSX layouts, Tailwind-style utilities, SEO and client islands, with static, server or incremental rendering per route and streaming; builds for Vercel or a Node server"
+    status: shipped
+    family: tish
+    project: orbit
+    kind: company
+
+  - id: tish-ms
+    title: tish-ms
+    url: https://github.com/tishlang/tish-ms
+    github: tishlang/tish-ms
+    npm: false
+    cargo: false
+    description: "Native Windows hosts for Tish: a Win32 UI host for Tish JSX drawn with Direct2D and DirectWrite on a Mica or Acrylic window, plus Windows services (clipboard, shell, credentials, hotkeys, tray, installed apps); the Windows counterpart of tish-apple"
+    status: shipped
+    family: tish
+    project: tish-ms
+    kind: company
+
   - id: tish-desktop
     title: tish-desktop
     url: https://github.com/tishlang/tish-desktop
@@ -59,10 +83,10 @@ items:
     github: tishlang/tish-apple
     npm: false
     cargo: false
-    description: Reusable Apple-platform UI hosts for Tish JSX
+    description: "Native macOS and iOS hosts for Tish JSX: an AppKit host and a UIKit host on shared tag, style and handler helpers, published as @tishlang/tish-macos and @tishlang/tish-ios"
     status: shipped
     family: tish
-    project: tish
+    project: tish-apple
     kind: company
 
   - id: lattish
@@ -179,10 +203,10 @@ items:
     github: tishlang/tish-tailwind
     npm: false
     cargo: false
-    description: Tailwind-inspired CSS preprocessor for web and native tish apps
+    description: "Tailwind-style utility CSS for Tish, written in Tish with zero JS dependencies: a curated utility table, a preflight stylesheet, a scanner that emits only the classes you use, and a tw() class-merge helper"
     status: shipped
     family: tish
-    project: tish
+    project: tish-tailwind
     kind: company
 
   - id: tish-vscode
@@ -191,10 +215,10 @@ items:
     github: tishlang/tish-vscode
     npm: false
     cargo: false
-    description: Dev tools for the tish language
+    description: "The Tish extension for VS Code and Cursor: syntax highlighting, snippets, build tasks and problem matchers, with the tish-lsp language server bundled for go-to-definition, hover, references, rename, diagnostics and formatting"
     status: shipped
     family: tish
-    project: tish
+    project: tish-vscode
     kind: company
 
   - id: tish-audio
