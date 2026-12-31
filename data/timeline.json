@@ -2543,8 +2543,7 @@
    "repos": [
     "spacedevin/devin-la-beta",
     "spacedevin/devin-la",
-    "spacedevin/devin",
-    "spacedevin/devin-node-test"
+    "spacedevin/devin"
    ],
    "privateRepos": 2,
    "start": "2010-12-23",
@@ -7060,9 +7059,7 @@
    "url": null,
    "repos": [
     "agencyenterprise/grats",
-    "spacedevin/gratz-archive",
-    "spacedevin/gratz-next",
-    "spacedevin/gratz-next-archive"
+    "spacedevin/gratz-next"
    ],
    "privateRepos": 1,
    "start": "2021-01-01",
@@ -20393,9 +20390,7 @@
    "status": "archived",
    "description": "The Gemini Portal 3.6 (2004), my PHP+MySQL content management system with users, links, downloads, articles, news, forums, gallery and its own ArzFS database file system; free for non-commercial use with $250 licensed versions sold via arzynik.com.",
    "url": null,
-   "repos": [
-    "spacedevin/gemini-portal"
-   ],
+   "repos": [],
    "privateRepos": 0,
    "start": "2004-02-15",
    "end": "2004-10-17",
@@ -22050,19 +22045,6 @@
    "url": null
   },
   {
-   "projectId": "drive-web-the-gemini-portal",
-   "repo": "spacedevin/gemini-portal",
-   "type": "tag",
-   "tag": null,
-   "name": null,
-   "date": "2004-02-15",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": null,
-   "url": null
-  },
-  {
    "projectId": "drive-web-php-encrypter-decrypter",
    "repo": null,
    "type": "created",
@@ -22112,19 +22094,6 @@
    "major": false,
    "count": 1,
    "summary": "License (4 files on the drive, dated from path years)",
-   "url": null
-  },
-  {
-   "projectId": "drive-web-the-gemini-portal",
-   "repo": "spacedevin/gemini-portal",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2004-02-23",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "gemini-portal started (creator, 2 commits)",
    "url": null
   },
   {
@@ -30214,19 +30183,6 @@
    "url": null
   },
   {
-   "projectId": "devin-la",
-   "repo": "spacedevin/devin-node-test",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2015-05-22",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "devin-node-test started (creator, 9 commits)",
-   "url": null
-  },
-  {
    "projectId": "github-to-slack",
    "repo": "spacedevin/github-to-slack",
    "type": "created",
@@ -37854,19 +37810,6 @@
    "url": null
   },
   {
-   "projectId": "drive-agencyenterprise-grats",
-   "repo": "spacedevin/gratz-archive",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2022-04-01",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "gratz-archive started (creator, 17 commits)",
-   "url": null
-  },
-  {
    "projectId": "moonshyne",
    "repo": null,
    "type": "archived",
@@ -38176,19 +38119,6 @@
    "major": false,
    "count": 1,
    "summary": "gratz-next started (creator, 4 commits)",
-   "url": null
-  },
-  {
-   "projectId": "drive-agencyenterprise-grats",
-   "repo": "spacedevin/gratz-next-archive",
-   "type": "created",
-   "tag": null,
-   "name": null,
-   "date": "2023-02-01",
-   "prerelease": false,
-   "major": false,
-   "count": 1,
-   "summary": "gratz-next-archive started (creator, 4 commits)",
    "url": null
   },
   {
