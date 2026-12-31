@@ -875,3 +875,27 @@ items:
     family: personal
     project: nihmbus
     kind: app
+
+  - id: foldable-sim
+    title: Foldable Sim
+    url: https://getpopcraft.github.io/foldable-sim/
+    github: getpopcraft/foldable-sim
+    npm: false
+    cargo: false
+    description: "Test your web app's responsive and foldable layouts in any browser"
+    status: shipped
+    family: popcraft
+    project: foldable-sim
+    kind: company
+
+  - id: claude-skills
+    title: claude-skills
+    url: https://github.com/spacedevin/claude-skills
+    github: spacedevin/claude-skills
+    npm: false
+    cargo: false
+    description: "Skills for PopCraft, Dune, Hypery and Nihmbus"
+    status: shipped
+    family: other
+    project: claude-skills
+    kind: company
