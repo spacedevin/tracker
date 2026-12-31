@@ -256,6 +256,14 @@ async function main() {
     }
   }
   events.sort((a, b) => a.date.localeCompare(b.date) || a.projectId.localeCompare(b.projectId) || (a.tag || "").localeCompare(b.tag || ""));
+  // Repos that must never be listed (archived copies, throwaways). The list lives beside the site, not in this public repo.
+  const excludedFile = join(ROOT, "../space-la/content/data/excluded-repos.json");
+  const excluded = new Set(existsSync(excludedFile) ? JSON.parse(readFileSync(excludedFile, "utf8")) : []);
+  for (const p of projects.values()) {
+    p.repos = (p.repos || []).filter((r) => !excluded.has(r));
+    if (excluded.has(p.latestRelease?.repo)) p.latestRelease = null;
+  }
+  for (let i = events.length - 1; i >= 0; i--) if (excluded.has(events[i].repo)) events.splice(i, 1);
   const out = {
     generatedAt: new Date().toISOString().slice(0, 19) + "Z",
     families: [...new Set([...projects.values()].map((p) => p.family))].sort(),
